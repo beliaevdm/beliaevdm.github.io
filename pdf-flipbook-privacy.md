@@ -1,0 +1,48 @@
+---
+layout: privacy
+title: "Privacy Policy — Folio: PDF Viewer & Flipbook"
+app: "Folio: PDF Viewer & Flipbook"
+updated: 30 November 2026
+changes:
+  - "30 November 2026 — first version."
+---
+## 3. Information the app processes
+
+**Documents (entered by the site owner):** the document name, the address of the PDF file (a file in the site's
+media or a link the site owner pastes), its page count and page size, and the display, design, email form and text
+settings. Stored in the site's Wix collections.
+
+**Reading a document:** the PDF is downloaded and drawn in the visitor's browser. The app's server only tells the
+browser which document to show; it does not record who reads what or which pages.
+
+**Leads (only if the site owner turns on the email form, Premium):** the email address and, if the site owner asks
+for it, the name the visitor typed, the document it was given for and the time. Stored in the site's Wix collection,
+shown to the site owner in the Leads tab and exportable as a CSV file. The visitor's network address is used only in
+the server's memory for a short time to limit repeated submissions; it is not stored.
+
+**Contacts:** the app adds the visitor's email address (and name, if given) to the site owner's Wix Contacts so the
+lead appears with the owner's other customers.
+
+**Notifications:** the site owner receives a Wix notification for each new lead, with the visitor's email address and
+the document name.
+
+## 4. Cookies and browser storage
+
+The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the
+document's settings for faster loading (cleared when the tab is closed), and `localStorage` to remember that the
+visitor already left an email for a document, so the form is not shown again. In the site owner's dashboard,
+`localStorage` remembers whether a short review request was already shown.
+
+## 5. Third-party services
+
+The app uses **no analytics, tracking or advertising services** of its own. The viewer's code and its font and
+character data load from the app's own address on Wix. A PDF linked from another website is downloaded by the
+visitor's browser from that website, which the site owner chose. Links inside a PDF open only when a visitor clicks
+them.
+
+## 6. How long data is kept, and how to delete it
+
+Documents and leads stay in the site's Wix collections until the site owner deletes them. Leads can be deleted in the
+Leads tab of the app dashboard or in the site's CMS; deleting a document does not delete the leads it collected.
+PDF files stay in the site's media, managed by the site owner. Contacts added to Wix Contacts are managed there by the
+site owner. A visitor can clear the remembered email form state by clearing the site's data in the browser.
