@@ -31,5 +31,6 @@ them; each app's policy adds what that app handles.
 | QuickFind: Site Search Box | [Privacy](site-search-privacy) | [Terms](site-search-terms) |
 | Richly: Schema Markup | [Privacy](schema-markup-privacy) | [Terms](schema-markup-terms) |
 | Folio: PDF Viewer & Flipbook | [Privacy](pdf-flipbook-privacy) | [Terms](pdf-flipbook-terms) |
+| Daywise: Event Calendar & iCal | [Privacy](event-calendar-privacy) | [Terms](event-calendar-terms) |
 
 Contact: bieliaiev.d@gmail.com

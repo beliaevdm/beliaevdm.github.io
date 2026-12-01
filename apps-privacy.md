@@ -34,3 +34,4 @@ policy:
 - [QuickFind: Site Search Box](site-search-privacy)
 - [Richly: Schema Markup](schema-markup-privacy)
 - [Folio: PDF Viewer & Flipbook](pdf-flipbook-privacy)
+- [Daywise: Event Calendar & iCal](event-calendar-privacy)
