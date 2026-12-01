@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Riverside Library//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Riverside Library events
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:storytime@riverside-library.example
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=America/New_York:20261202T103000
+DTEND;TZID=America/New_York:20261202T111500
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Storytime for little ones
+LOCATION:Riverside Library\, Children's room\, 12 Mill Street
+DESCRIPTION:Picture books\, songs and a craft for ages 2–5 with a grown-u
+ p. Free\, no booking.
+END:VEVENT
+BEGIN:VEVENT
+UID:coding@riverside-library.example
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=America/New_York:20261203T160000
+DTEND;TZID=America/New_York:20261203T173000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Teen coding club
+LOCATION:Riverside Library\, Makerspace\, 12 Mill Street
+DESCRIPTION:Build a game or a website with volunteers from the city college
+ . Ages 12–17\, laptops provided.
+URL:https://beliaevdm.github.io/apps/event-calendar/demo/link.html
+END:VEVENT
+BEGIN:VEVENT
+UID:bookclub@riverside-library.example
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=America/New_York:20261208T183000
+DTEND;TZID=America/New_York:20261208T200000
+RRULE:FREQ=MONTHLY;BYDAY=2TU
+SUMMARY:Book club: winter reads
+LOCATION:Riverside Library\, Reading room\, 12 Mill Street
+DESCRIPTION:This month we talk about a novel chosen by last month's group. 
+ Copies are at the front desk.
+END:VEVENT
+BEGIN:VEVENT
+UID:conversation@riverside-library.example
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=America/New_York:20261205T110000
+DTEND;TZID=America/New_York:20261205T120000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:English conversation circle
+LOCATION:Riverside Library\, Room 2\, 12 Mill Street
+DESCRIPTION:Practise everyday English in a friendly group. All levels welco
+ me.
+END:VEVENT
+BEGIN:VEVENT
+UID:history@riverside-library.example
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=America/New_York:20261227T140000
+DTEND;TZID=America/New_York:20261227T153000
+RRULE:FREQ=MONTHLY;BYDAY=-1SU
+SUMMARY:Local history talk
+LOCATION:Riverside Library\, Hall\, 12 Mill Street
+DESCRIPTION:Old maps and photographs of the river towns\, with a guest spea
+ ker from the historical society.
+END:VEVENT
+BEGIN:VEVENT
+UID:booksale@riverside-library.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;INTERVAL=3;BYDAY=1SA
+SUMMARY:Used book sale
+LOCATION:Riverside Library\, Hall\, 12 Mill Street
+DESCRIPTION:Two days of second-hand books from $1. All money goes to the ch
+ ildren's library.
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-xmas@riverside-library.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+RRULE:FREQ=YEARLY
+SUMMARY:Library closed
+DESCRIPTION:Closed for the holiday. The book drop stays open.
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-ny@riverside-library.example
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=YEARLY
+SUMMARY:Library closed
+DESCRIPTION:Closed for New Year's Day. The book drop stays open.
+END:VEVENT
+END:VCALENDAR
