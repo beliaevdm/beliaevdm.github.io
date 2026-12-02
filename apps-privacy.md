@@ -35,3 +35,4 @@ policy:
 - [Richly: Schema Markup](schema-markup-privacy)
 - [Folio: PDF Viewer & Flipbook](pdf-flipbook-privacy)
 - [Daywise: Event Calendar & iCal](event-calendar-privacy)
+- [Formwise: Contact Form Builder](form-builder-privacy)
