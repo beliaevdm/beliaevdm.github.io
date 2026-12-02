@@ -36,3 +36,4 @@ policy:
 - [Folio: PDF Viewer & Flipbook](pdf-flipbook-privacy)
 - [Daywise: Event Calendar & iCal](event-calendar-privacy)
 - [Formwise: Contact Form Builder](form-builder-privacy)
+- [Ratewell: Product Reviews](product-reviews-privacy)

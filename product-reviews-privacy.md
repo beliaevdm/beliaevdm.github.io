@@ -1,0 +1,52 @@
+---
+layout: privacy
+title: "Privacy Policy — Ratewell: Product Reviews"
+app: "Ratewell: Product Reviews"
+updated: 2 December 2026
+changes:
+  - "2 December 2026 — first version."
+---
+## 3. Information the app processes
+
+**What the site owner enters:** design and text settings, moderation choices, review-request email texts, public
+replies to reviews, and reviews imported from a CSV file. Stored in the site's Wix collections.
+
+**Visitors who write a review:** star rating, optional title, review text, name, email address and up to five
+photos. The review, the name and the email are stored in the site's Wix collections; photos are stored in the site's
+Wix Media Manager (folder "Product reviews") and are public once the review is shown. Visitors see the name shortened
+to the first name and the first letter of the last name; **the email address is never shown publicly** — only the
+site owner sees it in the dashboard and in a CSV export. The owner can be told about each new review through a Wix
+dashboard notification (no review text or email in it beyond the name, product and rating).
+
+**Network address:** to limit spam, the app stores a keyed one-way code (HMAC-SHA-256 with the site's own secret) of
+the visitor's network address and the day, next to each review and each photo upload. The address itself is never
+stored, and the code cannot be turned back into it or linked across days.
+
+**Buyers (review-request emails, Premium):** when the site owner turns review requests on, the app reads the store's
+orders placed after that moment (order number, buyer email and first name, the products bought, payment and delivery
+status) and keeps a log of each request: order number, email, first name, products and what was sent. The email is
+sent by Wix through the site's email service and counts toward the site's email quota; its links are signed so that
+only that buyer's review gets the "Verified buyer" badge. A buyer who unsubscribes is kept on an opt-out list as a
+keyed one-way code of the email address only.
+
+## 4. Cookies and browser storage
+
+The app **does not set any cookies**. In the visitor's browser, `sessionStorage` keeps a copy of the product's review
+summary and first page of reviews for the current browser session, so the page shows them at once on the next visit
+in that session. In the site owner's dashboard, `localStorage` remembers whether a short review request for this app
+was already shown.
+
+## 5. Third-party services
+
+The app uses **no analytics, tracking or advertising services** of its own and sends no data outside Wix. Photos are
+uploaded from the visitor's browser straight to the site's Wix Media Manager and shown from Wix's image servers.
+Review-request emails and owner notifications are sent by Wix.
+
+## 6. How long data is kept, and how to delete it
+
+Reviews, replies and photos stay until the site owner deletes them in the app's dashboard (Reviews tab); deleting a
+review also deletes its photos for good, unless another review shows the same photo. Changing plans never deletes or
+hides reviews. The review-request log and the opt-out list stay with the site's data until the app is removed; the
+spam-limit codes of photo uploads are cleared the next day. A visitor who wants their review removed can ask the site
+owner, who can delete it at once. The site owner can export every review to a CSV file at any time, for example
+before removing the app.
