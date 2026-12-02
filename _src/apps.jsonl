@@ -22,3 +22,4 @@
 {"app": "pdf-flipbook", "id": "002371b2-8740-4358-97f4-49afbf8afafa", "name": "Folio: PDF Viewer & Flipbook", "icon": "https://beliaevdm.github.io/apps/pdf-flipbook/img/app-icon.png", "teaser": "PDF viewer and flipbook for menus, catalogs"}
 {"app": "event-calendar", "id": "a4aaaae8-d603-47cd-bf0e-3571d1d61ac9", "name": "Daywise: Event Calendar & iCal", "icon": "https://beliaevdm.github.io/apps/event-calendar/img/app-icon.png", "teaser": "Event calendar with month, week and list views"}
 {"app": "whatsapp-button", "id": "19d670a3-fd82-4172-ac20-f695ee80f924", "name": "Wavo: WhatsApp Chat Button", "icon": "https://beliaevdm.github.io/apps/whatsapp-button/img/app-icon.png", "teaser": "WhatsApp button that turns visitors into chats"}
+{"app": "popup-builder", "id": "7f9b2198-6926-4e9c-87a2-157d1b061aa0", "name": "Popwise: Popup Builder", "icon": "https://beliaevdm.github.io/apps/popup-builder/img/app-icon.png", "teaser": "Popup builder for email sign-ups and coupons"}
