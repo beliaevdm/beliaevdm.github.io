@@ -18,9 +18,10 @@ demo = {
  'schema-markup': 'https://dev-sitex1322616033.wixdev-sites.org/schema-markup',
  'pdf-flipbook': SHOW+'pdf-flipbook',
  'event-calendar': SHOW+'event-calendar',
+ 'whatsapp-button': SHOW+'whatsapp-button',
 }
 groups = [
- ('Engage your visitors', ['polls', 'quiz-maker', 'meme-maker', 'launch-countdown', 'seasonal-effects']),
+ ('Engage your visitors', ['polls', 'quiz-maker', 'meme-maker', 'launch-countdown', 'seasonal-effects', 'whatsapp-button']),
  ('Sell and build trust', ['pricing-tables', 'quote-calculator', 'testimonials-wall', 'before-after', 'qr-codes', 'number-counter', 'logo-carousel']),
  ('Organize information', ['faq-accordion', 'data-tables', 'property-listings', 'accessibility-widget', 'content-protection', 'age-verification', 'cookie-consent', 'site-search', 'schema-markup', 'pdf-flipbook', 'event-calendar']),
 ]
