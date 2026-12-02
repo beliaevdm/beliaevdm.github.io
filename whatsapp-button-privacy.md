@@ -1,0 +1,49 @@
+---
+layout: privacy
+title: "Privacy Policy — Wavo: WhatsApp Chat Button"
+app: "Wavo: WhatsApp Chat Button"
+updated: 2 December 2026
+changes:
+  - "2 December 2026 — first version."
+---
+## 3. Information the app processes
+
+**Settings chosen by the site owner:** the WhatsApp number and its country, the pre-filled message, every text of the
+button, greeting and chat window, the colour, icon, size and position for computers and phones, the language of the
+standard texts, the page rules (page addresses), and — on the paid plan — team members (name, role, a photo chosen
+from the site's media, their own number and working hours), other channels (phone, SMS, email address or the user
+name of a Telegram, Messenger, Instagram or Viber account), working hours with a time zone and the away note. They
+are stored in the parameters of the app's script in the site's Wix settings and are **shown to every visitor** of the
+pages where the button appears — the numbers and user names are part of the chat links. The app reads the site's
+address and plan from Wix to show the "Check my live site" link and to know which features are included.
+
+**Visitors:** the app collects **no personal data from visitors**. A message a visitor types in the chat window is put
+into the link that opens the chat and goes only to the app the visitor chooses (see section 5); it is **never stored
+or sent to us**. When a visitor clicks to start a chat, the app stores one anonymous record in the site's Wix
+collection "WhatsApp button clicks": the time, the channel (for example WhatsApp or email), the team member's place in
+the list, whether it was a computer or a phone, and the page address without its query. It holds no IP address, no
+visitor or member ID, no cookie value and no message text. Only the site owner sees these counts, in the app's
+dashboard.
+
+## 4. Cookies and browser storage
+
+The app **does not set any cookies**. In the visitor's browser it stores only `sessionStorage` key `wavo-g` — that
+the greeting bubble was already shown or closed in this browser tab, so it does not appear again on every page. It is
+removed when the tab is closed. On a shared free-site address the key starts with the site's folder name. In the site
+owner's dashboard, `localStorage` remembers whether a short review request was already shown.
+
+## 5. Third-party services
+
+The app uses **no analytics, tracking or advertising services** of its own. When a visitor clicks to start a chat, the
+browser opens the service the site owner set up for that button — WhatsApp (`wa.me`, `web.whatsapp.com`), Telegram
+(`t.me`), Messenger (`m.me`), Instagram (`ig.me`), Viber, or the device's own phone, SMS or email app — with the
+owner's number or user name and the visitor's message. What happens there is governed by that service's own privacy
+policy. Team photos are served from the site's own media by Wix. If the site uses Google Analytics or Google Tag
+Manager and the owner keeps the option on, the app sends the site's own tag one event, `wavo_click`, with the channel
+name only.
+
+## 6. How long data is kept, and how to delete it
+
+Settings stay until the site owner changes them; turning the button off keeps them, uninstalling the app removes the
+script and its settings. Click records are removed automatically after 120 days. A visitor can delete the stored
+greeting flag at any time by closing the tab or clearing the site's data in their browser.
