@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Shopwise: Upsell & Bundles"
-app: "Shopwise: Upsell & Bundles"
+title: "Privacy Policy — Shopwise Upsell & Trust Badges"
+app: "Shopwise Upsell & Trust Badges"
 updated: 3 December 2026
 changes:
+  - "3 December 2026 — version 2.1: recently viewed products (kept in the visitor's browser), the tab reminder, the results report of what Shopwise brought in (order totals and discounts), the store language for first-run texts."
   - "3 December 2026 — version 2.0: the thank-you page offer (reads which products an order contains), the \"sold recently\" line, the delivery date settings."
   - "3 December 2026 — first version."
 ---
@@ -17,15 +18,23 @@ site's own Wix discounts and records their ids with the settings.
 
 **Store data the app reads:** products (name, price, picture, options, stock and visibility), the store's automatic
 discounts (to show a sale timer only for a real running discount), the visitor's own current cart (to show the
-free-shipping goal and offers), and — only when the site owner turns on recent-sales pop-ups or the "sold recently"
+free-shipping goal and offers, and — with the tab reminder on — how many items it holds; read in the visitor's
+browser), the site's language (so first-run texts match the store), and — only when the site owner turns on recent-sales pop-ups or the "sold recently"
 line — the store's recent paid orders.
 From these orders the app uses only the products bought (for "sold recently": only how many of a product were sold),
 the time (rounded down to 10 minutes), and, if the owner turns them on, the buyer's **first name** and **city**. These are shown to other visitors in the pop-up and kept
 in the app's server memory for a few minutes; the app never stores orders and never shows a surname, email address,
 street or order number. On the store's Thank You page, when the site owner turns on the thank-you offer, the app reads which products the just-placed order contains, only to recommend other products; nothing else of that order is used, and the product list is kept in server memory for a few minutes.
 
+**Results report:** for the site owner's results report, the app reads the store's paid orders of the last 30 days: only their totals,
+currency, the automatic discounts and coupon codes applied, and the amounts saved. It counts them (orders that used a
+Shopwise discount or the thank-you coupon) and shows the sums to the site owner; it does not store orders or any
+buyer details.
+
 **Visitors:** the app collects **no personal data from visitors**. Adding a product to the cart through a Shopwise
-button goes straight into the visitor's Wix cart.
+button goes straight into the visitor's Wix cart. With "Recently viewed" on, the ids of the last products a visitor
+opened are kept in their own browser and sent with the product page request so the app can show those products; the
+app does not store them or link them to anyone.
 
 **Usage counts:** to show the site owner a results page, the app stores anonymous rows of "added to cart through
 module X (product id), day" and "this surface was shown, day". Requests to the counter are limited per network
@@ -36,7 +45,9 @@ address in server memory; the address is never stored.
 The app **does not set any cookies**. In the visitor's browser, `sessionStorage` keeps for the current browser session
 a copy of the app's settings and of each product's offers (so pages show them at once), whether the visitor closed
 the promo bar, and how many sale pop-ups were already shown or whether they were closed. `localStorage` keeps one
-flag per surface and day ("shown today"), so each browser is counted at most once a day. In the site owner's
+flag per surface and day ("shown today"), so each browser is counted at most once a day, and — with "Recently viewed"
+on — the ids of the last 12 products the visitor opened in this store. The tab reminder changes only the browser
+tab's title while the visitor is on another tab and stores nothing. In the site owner's
 dashboard, `localStorage` remembers whether a short review request for this app was already shown.
 
 ## 5. Third-party services
@@ -48,6 +59,8 @@ pictures are shown from Wix's image servers. Discounts are applied by the store'
 
 Settings and the usage counts stay with the site's data until the app is removed. Turning a module off deletes the
 store discounts Shopwise created for it. Discounts created by Shopwise are listed in the store's own Discounts page,
-where the site owner can also delete or turn them off at any time; Shopwise then no longer offers them to shoppers. Recent-sales
-data is never stored by the app. Browser storage is cleared when the visitor closes the tab (session copies) or clears
-the site's data.
+where the site owner can also delete or turn them off at any time; Shopwise then no longer offers them to shoppers.
+Wix keeps an app's automatic discounts after the app is removed, so turn the discount modules off before uninstalling,
+or delete any left over in the store's Discounts page. Recent-sales
+data and order totals are never stored by the app. Browser storage is cleared when the visitor closes the tab (session copies) or clears
+the site's data (recently viewed ids, daily flags).
