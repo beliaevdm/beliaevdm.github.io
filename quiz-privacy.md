@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Quiz Maker: Trivia Quizzes"
 app: "Quiz Maker: Trivia Quizzes"
-updated: 31 October 2026
+updated: 3 December 2026
 changes:
+  - "3 December 2026 — the anonymous usage counts now also record how far into a quiz visitors get and how often each answer is chosen."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
 ## 3. Information the app processes
@@ -11,9 +12,9 @@ changes:
 **Quizzes (entered by the site owner):** questions, answers, results, images, texts, appearance settings and,
 optionally, a webhook address. Stored in the site's Wix collections.
 
-**Playing a quiz:** the visitor's answers are processed in their browser to show the result. When the visitor
-finishes, the answers are sent to the app's server only to update anonymous counters; they are not stored with any
-identifier.
+**Playing a quiz:** the visitor's answers are processed in their browser to show the result. When a new question
+is shown, the app's server is told only its position in the play (for example "question 3"), and when the visitor
+finishes, the answers are sent; both only update anonymous counters and are not stored with any identifier.
 
 **Leads (only if the site owner turns on the lead form):** the name and email address the visitor typed (only the
 fields the site owner asks for), the visitor's answers and result, which the app's server calculates from the quiz.
@@ -24,8 +25,9 @@ appears with the owner's other customers.
 **Webhooks (only if the site owner enters a webhook address):** each lead is also sent to that address; the site
 owner chooses that service and is responsible for it.
 
-**Usage counts:** anonymous counters per quiz and day (views, starts, completions, how often each result was
-reached and how often each question was answered correctly). They contain no personal data.
+**Usage counts:** anonymous counters per quiz and day (views, starts, completions, how many plays reached each question, how often each result was
+reached, how often each answer was chosen and how often each question was answered correctly). They contain no
+personal data.
 
 ## 4. Cookies and browser storage
 
