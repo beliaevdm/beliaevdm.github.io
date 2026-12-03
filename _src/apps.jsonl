@@ -25,3 +25,4 @@
 {"app": "popup-builder", "id": "7f9b2198-6926-4e9c-87a2-157d1b061aa0", "name": "Popwise: Popup Builder", "icon": "https://beliaevdm.github.io/apps/popup-builder/img/app-icon.png", "teaser": "Popup builder for email sign-ups and coupons"}
 {"app": "product-reviews", "id": "309dffdd-ed5e-4d0b-875b-6dda9dfc0d9a", "name": "Ratewell: Product Reviews", "icon": "https://beliaevdm.github.io/apps/product-reviews/img/app-icon.png", "teaser": "Product reviews with photos, stars and replies"}
 {"app": "form-builder", "id": "fe43cedf-d1c1-4e59-8c0a-21dcae1fea7c", "name": "Formwise: Contact Form Builder", "icon": "https://beliaevdm.github.io/apps/form-builder/img/app-icon.png", "teaser": "Form builder for contact, quote and order forms"}
+{"app": "store-booster", "id": "a574e7eb-a763-4c50-9928-d3a356ca5a31", "name": "Shopwise: Upsell & Bundles", "icon": "https://beliaevdm.github.io/apps/store-booster/img/app-icon.png", "teaser": "Bundles, volume discounts, trust badges & more"}
