@@ -4,22 +4,25 @@ title: "Privacy Policy — Shopwise: Upsell & Bundles"
 app: "Shopwise: Upsell & Bundles"
 updated: 3 December 2026
 changes:
+  - "3 December 2026 — version 2.0: the thank-you page offer (reads which products an order contains), the \"sold recently\" line, the delivery date settings."
   - "3 December 2026 — first version."
 ---
 ## 3. Information the app processes
 
 **What the site owner enters:** which modules are on, their texts and colours, discount steps, bundles, picked
-products, the promo message, coupon code and link, and the store language. Stored in the site's Wix collections. The
+products, the promo messages, coupon codes and links, the delivery settings (time zone, shipping days, cutoff, closed
+dates), the thank-you message and code, the look settings, and the store language. Stored in the site's Wix collections. The
 app creates the store's automatic discounts (volume discounts, bundle discounts, the cart-goal discount) in the
 site's own Wix discounts and records their ids with the settings.
 
 **Store data the app reads:** products (name, price, picture, options, stock and visibility), the store's automatic
 discounts (to show a sale timer only for a real running discount), the visitor's own current cart (to show the
-free-shipping goal and offers), and — only when the site owner turns on recent-sales pop-ups — the store's recent
-paid orders. From an order the app uses only the products bought, the time (rounded down to 10 minutes), and, if the
-owner turns them on, the buyer's **first name** and **city**. These are shown to other visitors in the pop-up and kept
+free-shipping goal and offers), and — only when the site owner turns on recent-sales pop-ups or the "sold recently"
+line — the store's recent paid orders.
+From these orders the app uses only the products bought (for "sold recently": only how many of a product were sold),
+the time (rounded down to 10 minutes), and, if the owner turns them on, the buyer's **first name** and **city**. These are shown to other visitors in the pop-up and kept
 in the app's server memory for a few minutes; the app never stores orders and never shows a surname, email address,
-street or order number.
+street or order number. On the store's Thank You page, when the site owner turns on the thank-you offer, the app reads which products the just-placed order contains, only to recommend other products; nothing else of that order is used, and the product list is kept in server memory for a few minutes.
 
 **Visitors:** the app collects **no personal data from visitors**. Adding a product to the cart through a Shopwise
 button goes straight into the visitor's Wix cart.
