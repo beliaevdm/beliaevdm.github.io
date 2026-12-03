@@ -39,3 +39,4 @@ policy:
 - [Formwise: Contact Form Builder](form-builder-privacy)
 - [Popwise: Popup Builder & Email](popup-builder-privacy)
 - [Ratewell: Product Reviews](product-reviews-privacy)
+- [Shopwise: Upsell & Bundles](store-booster-privacy)
