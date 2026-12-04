@@ -2,24 +2,25 @@
 layout: privacy
 title: "Privacy Policy — Shopwise Upsell & Trust Badges"
 app: "Shopwise Upsell & Trust Badges"
-updated: 3 December 2026
+updated: 4 December 2026
 changes:
+  - "4 December 2026 — version 2.3: Buy X get Y offers and the free gift for a cart amount (the ids of the products in a visitor's cart and how many of each go with the request for the cart's offers; they are not stored). Version 2.2: on multilingual sites the page's language code goes with the app's requests."
   - "3 December 2026 — version 2.1: recently viewed products (kept in the visitor's browser), the tab reminder, the results report of what Shopwise brought in (order totals and discounts), the store language for first-run texts."
   - "3 December 2026 — version 2.0: the thank-you page offer (reads which products an order contains), the \"sold recently\" line, the delivery date settings."
   - "3 December 2026 — first version."
 ---
 ## 3. Information the app processes
 
-**What the site owner enters:** which modules are on, their texts and colours, discount steps, bundles, picked
-products, the promo messages, coupon codes and links, the delivery settings (time zone, shipping days, cutoff, closed
+**What the site owner enters:** which modules are on, their texts and colours, discount steps, bundles, Buy X get Y
+offers, the free gift for a cart amount, picked products, the promo messages, coupon codes and links, the delivery settings (time zone, shipping days, cutoff, closed
 dates), the thank-you message and code, the look settings, and the store language. Stored in the site's Wix collections. The
-app creates the store's automatic discounts (volume discounts, bundle discounts, the cart-goal discount) in the
+app creates the store's automatic discounts (volume discounts, bundle discounts, Buy X get Y offers, the cart-goal discount and free gift) in the
 site's own Wix discounts and records their ids with the settings.
 
 **Store data the app reads:** products (name, price, picture, options, stock and visibility), the store's automatic
 discounts (to show a sale timer only for a real running discount), the visitor's own current cart (to show the
 free-shipping goal and offers, and — with the tab reminder on — how many items it holds; read in the visitor's
-browser), the site's language (so first-run texts match the store), and — only when the site owner turns on recent-sales pop-ups or the "sold recently"
+browser), the site's language (so first-run texts match the store; on a multilingual site the language code of the page being viewed goes with the app's requests, so fixed words match the page), and — only when the site owner turns on recent-sales pop-ups or the "sold recently"
 line — the store's recent paid orders.
 From these orders the app uses only the products bought (for "sold recently": only how many of a product were sold),
 the time (rounded down to 10 minutes), and, if the owner turns them on, the buyer's **first name** and **city**. These are shown to other visitors in the pop-up and kept
@@ -34,7 +35,9 @@ buyer details.
 **Visitors:** the app collects **no personal data from visitors**. Adding a product to the cart through a Shopwise
 button goes straight into the visitor's Wix cart. With "Recently viewed" on, the ids of the last products a visitor
 opened are kept in their own browser and sent with the product page request so the app can show those products; the
-app does not store them or link them to anyone.
+app does not store them or link them to anyone. When the side cart shows offers (cart upsell, an earned Buy X get
+Y offer or the free gift), the ids of the products in the visitor's cart and how many of each go with that request,
+only to pick the offers; the app does not store them or link them to anyone.
 
 **Usage counts:** to show the site owner a results page, the app stores anonymous rows of "added to cart through
 module X (product id), day" and "this surface was shown, day". Requests to the counter are limited per network
