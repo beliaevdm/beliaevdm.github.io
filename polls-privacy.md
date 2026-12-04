@@ -27,8 +27,9 @@ allow one vote per member it stores a keyed one-way hash of the member's ID and 
 contains no member information.
 
 **Email addresses (only if the site owner turns on email collection):** a visitor may enter an email address with
-their vote. It is stored in the site's Wix collection and shown only to the site owner, who can export it. The visitor's network address is used only in the server's
-memory for a short time to limit repeated submissions; it is not stored.
+their vote. It is stored in the site's Wix collection and shown only to the site owner, who can export it. To limit
+repeated submissions, the visitor's network address is also kept in the server's memory for a short time; the
+address itself is not stored.
 
 **Webhooks (only if the site owner enters a webhook address):** each vote (poll, question, chosen options and
 current results) and each email address left with a vote is also sent to that address. The site owner chooses
