@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Instant Quote Calculator"
 app: "Instant Quote Calculator"
-updated: 31 October 2026
+updated: 4 December 2026
 changes:
+  - "4 December 2026 (version 10.16) — the number of quote requests one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for a short time and is not stored."
   - "31 October 2026 (version 10) — the online deposit was removed: the app no longer creates payment links or reads payments, and Wix's checkout and the site owner's payment provider are no longer recipients (sections 3 and 5). Photo and PDF uploads stay as described."
   - "31 October 2026 (version 9) — the site owner can let visitors attach photos or PDFs to a request and ask for a deposit paid online. Section 3 describes the files (stored privately in the site's Media Manager) and the deposit (a Wix payment link); section 5 adds Wix's checkout and the payment provider the site owner connected as a new recipient; section 6 says the files are deleted with the request."
   - "31 October 2026 (version 8.14) — the site owner can have each request emailed to addresses they choose, send a branded quote, offer promo codes and ask for a date; these items are now described in section 3. The data goes to the same recipients as before (the site owner, through Wix's email service), so no new recipient was added."
@@ -19,7 +20,8 @@ and promo codes are never sent to visitors' browsers.
 **Quote requests (sent by visitors):** the name, email address, phone number and message the visitor typed (only the
 fields the site owner asks for), the answers they chose and the price breakdown, which the app's server calculates
 from the site owner's settings (including a date the visitor picked and a promo code they applied). The visitor's
-browser also sends its calendar date, used only to price date-based options; it is not stored.
+browser also sends its calendar date, used only to price date-based options; it is not stored. The visitor's network address is used only in the server's
+memory for a short time to limit repeated submissions; it is not stored.
 
 **Photos and PDFs (only if the site owner turns it on):** files the visitor chooses to attach (images or PDF, up to
 10 MB each) are uploaded from the visitor's browser straight to the site's Wix Media Manager, into a private folder

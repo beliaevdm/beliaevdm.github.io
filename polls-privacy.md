@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Poll Maker: Voting & Ratings"
 app: "Poll Maker: Voting & Ratings"
-updated: 31 October 2026
+updated: 4 December 2026
 changes:
+  - "4 December 2026 — the number of email addresses one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for a short time and is not stored."
   - "31 October 2026 — the vote hash is now made with a server-side secret key; before, it was an unkeyed hash of the network address and the poll's ID, which someone with access to the site's votes collection could match by trying every possible address."
   - "31 October 2026 — added members-only voting, webhooks and dashboard storage, which the previous text did not describe. Rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
@@ -26,7 +27,8 @@ allow one vote per member it stores a keyed one-way hash of the member's ID and 
 contains no member information.
 
 **Email addresses (only if the site owner turns on email collection):** a visitor may enter an email address with
-their vote. It is stored in the site's Wix collection and shown only to the site owner, who can export it.
+their vote. It is stored in the site's Wix collection and shown only to the site owner, who can export it. The visitor's network address is used only in the server's
+memory for a short time to limit repeated submissions; it is not stored.
 
 **Webhooks (only if the site owner enters a webhook address):** each vote (poll, question, chosen options and
 current results) and each email address left with a vote is also sent to that address. The site owner chooses

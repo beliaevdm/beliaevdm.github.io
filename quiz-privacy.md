@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Quiz Maker: Trivia Quizzes"
 app: "Quiz Maker: Trivia Quizzes"
-updated: 3 December 2026
+updated: 4 December 2026
 changes:
+  - "4 December 2026 — the number of lead forms one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for a short time and is not stored."
   - "3 December 2026 — the anonymous usage counts now also record how far into a quiz visitors get and how often each answer is chosen."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
@@ -17,7 +18,8 @@ is shown, the app's server is told only its position in the play (for example "q
 finishes, the answers are sent; both only update anonymous counters and are not stored with any identifier.
 
 **Leads (only if the site owner turns on the lead form):** the name and email address the visitor typed (only the
-fields the site owner asks for), the visitor's answers and result, which the app's server calculates from the quiz.
+fields the site owner asks for), the visitor's answers and result, which the app's server calculates from the quiz. The visitor's network address is used only in the server's
+memory for a short time to limit repeated submissions; it is not stored.
 
 **Contacts:** the app adds the visitor's name and email address to the site owner's Wix Contacts so the lead
 appears with the owner's other customers.
