@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Shopwise Upsell & Trust Badges"
 app: "Shopwise Upsell & Trust Badges"
-updated: 4 December 2026
+updated: 5 December 2026
 changes:
+  - "5 December 2026 — version 1.28: the visitor's browser keeps a copy of the store's Shopwise settings and of the offers of the last 12 products the visitor opened, so a repeat view shows them at once; nothing new is sent to or stored by the app."
   - "4 December 2026 — version 2.3: Buy X get Y offers and the free gift for a cart amount (the ids of the products in a visitor's cart and how many of each go with the request for the cart's offers; they are not stored). Version 2.2: on multilingual sites the page's language code goes with the app's requests."
   - "3 December 2026 — version 2.1: recently viewed products (kept in the visitor's browser), the tab reminder, the results report of what Shopwise brought in (order totals and discounts), the store language for first-run texts."
   - "3 December 2026 — version 2.0: the thank-you page offer (reads which products an order contains), the \"sold recently\" line, the delivery date settings."
@@ -49,7 +50,10 @@ The app **does not set any cookies**. In the visitor's browser, `sessionStorage`
 a copy of the app's settings and of each product's offers (so pages show them at once), whether the visitor closed
 the promo bar, and how many sale pop-ups were already shown or whether they were closed. `localStorage` keeps one
 flag per surface and day ("shown today"), so each browser is counted at most once a day, and — with "Recently viewed"
-on — the ids of the last 12 products the visitor opened in this store. The tab reminder changes only the browser
+on — the ids of the last 12 products the visitor opened in this store. `localStorage` also keeps a copy of the app's
+settings for this store and of the offers of the last 12 products the visitor opened: a repeat view shows them at
+once, and each copy is used for at most an hour and is replaced by the store's fresh answer on every view. These
+copies hold only what the store shows to every visitor. The tab reminder changes only the browser
 tab's title while the visitor is on another tab and stores nothing. In the site owner's
 dashboard, `localStorage` remembers whether a short review request for this app was already shown.
 
@@ -66,4 +70,4 @@ where the site owner can also delete or turn them off at any time; Shopwise then
 Wix keeps an app's automatic discounts after the app is removed, so turn the discount modules off before uninstalling,
 or delete any left over in the store's Discounts page. Recent-sales
 data and order totals are never stored by the app. Browser storage is cleared when the visitor closes the tab (session copies) or clears
-the site's data (recently viewed ids, daily flags).
+the site's data (recently viewed ids, daily flags, the copies of settings and offers).
