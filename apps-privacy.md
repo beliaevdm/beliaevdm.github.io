@@ -40,3 +40,4 @@ policy:
 - [Popwise: Popup Builder & Email](popup-builder-privacy)
 - [Ratewell: Product Reviews](product-reviews-privacy)
 - [Shopwise: Upsell & Bundles](store-booster-privacy)
+- [Slideshow, Slider & Gallery](slideshow-privacy)

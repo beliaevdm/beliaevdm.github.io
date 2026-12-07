@@ -37,5 +37,6 @@ them; each app's policy adds what that app handles.
 | Popwise: Popup Builder & Email | [Privacy](popup-builder-privacy) | [Terms](popup-builder-terms) |
 | Ratewell: Product Reviews | [Privacy](product-reviews-privacy) | [Terms](product-reviews-terms) |
 | Shopwise: Upsell & Bundles | [Privacy](store-booster-privacy) | [Terms](store-booster-terms) |
+| Slideshow, Slider & Gallery | [Privacy](slideshow-privacy) | [Terms](slideshow-terms) |
 
 Contact: bieliaiev.d@gmail.com
