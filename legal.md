@@ -38,5 +38,6 @@ them; each app's policy adds what that app handles.
 | Ratewell: Product Reviews | [Privacy](product-reviews-privacy) | [Terms](product-reviews-terms) |
 | Shopwise: Upsell & Bundles | [Privacy](store-booster-privacy) | [Terms](store-booster-terms) |
 | Slideshow, Slider & Gallery | [Privacy](slideshow-privacy) | [Terms](slideshow-terms) |
+| Live Chat & Chatbot: Chatwell | [Privacy](live-chat-privacy) | [Terms](live-chat-terms) |
 
 Contact: bieliaiev.d@gmail.com

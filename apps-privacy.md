@@ -41,3 +41,4 @@ policy:
 - [Ratewell: Product Reviews](product-reviews-privacy)
 - [Shopwise: Upsell & Bundles](store-booster-privacy)
 - [Slideshow, Slider & Gallery](slideshow-privacy)
+- [Live Chat & Chatbot: Chatwell](live-chat-privacy)
