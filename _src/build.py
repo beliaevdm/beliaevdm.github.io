@@ -24,9 +24,10 @@ demo = {
  'store-booster': 'https://dev-sitex-43948409.wixdev-sites.org/product-page/foaming-facial-cleanser',
  'form-builder': SHOW+'form-builder',
  'slideshow': SHOW+'slideshow',
+ 'live-chat': SHOW+'live-chat',
 }
 groups = [
- ('Engage your visitors', ['polls', 'quiz-maker', 'meme-maker', 'launch-countdown', 'seasonal-effects', 'whatsapp-button', 'popup-builder']),
+ ('Engage your visitors', ['polls', 'quiz-maker', 'meme-maker', 'launch-countdown', 'seasonal-effects', 'whatsapp-button', 'popup-builder', 'live-chat']),
  ('Sell and build trust', ['pricing-tables', 'quote-calculator', 'testimonials-wall', 'before-after', 'qr-codes', 'number-counter', 'logo-carousel', 'product-reviews', 'store-booster', 'form-builder', 'slideshow']),
  ('Organize information', ['faq-accordion', 'data-tables', 'property-listings', 'accessibility-widget', 'content-protection', 'age-verification', 'cookie-consent', 'site-search', 'schema-markup', 'pdf-flipbook', 'event-calendar']),
 ]

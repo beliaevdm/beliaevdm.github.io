@@ -27,3 +27,4 @@
 {"app": "form-builder", "id": "fe43cedf-d1c1-4e59-8c0a-21dcae1fea7c", "name": "Formwise: Contact Form Builder", "icon": "https://beliaevdm.github.io/apps/form-builder/img/app-icon.png", "teaser": "Form builder for contact, quote and order forms"}
 {"app": "store-booster", "id": "a574e7eb-a763-4c50-9928-d3a356ca5a31", "name": "Shopwise: Upsell & Bundles", "icon": "https://beliaevdm.github.io/apps/store-booster/img/app-icon.png", "teaser": "Bundles, volume discounts, trust badges & more"}
 {"app": "slideshow", "id": "3223c4b8-da60-4c05-8ec9-a2d11f39410e", "name": "Slideshow, Slider & Gallery", "icon": "https://beliaevdm.github.io/apps/slideshow/img/app-icon.png", "teaser": "Slideshow, image slider and photo gallery"}
+{"app": "live-chat", "id": "e524b8d6-648a-439a-a125-6556a20c5669", "name": "Live Chat & Chatbot: Chatwell", "icon": "https://beliaevdm.github.io/apps/live-chat/img/app-icon.png", "teaser": "Live chat with AI answers for every visitor"}
