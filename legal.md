@@ -39,5 +39,6 @@ them; each app's policy adds what that app handles.
 | Shopwise: Upsell & Bundles | [Privacy](store-booster-privacy) | [Terms](store-booster-terms) |
 | Slideshow, Slider & Gallery | [Privacy](slideshow-privacy) | [Terms](slideshow-terms) |
 | Live Chat & Chatbot: Chatwell | [Privacy](live-chat-privacy) | [Terms](live-chat-terms) |
+| Spin Wheel & Coupons: Spinwise | [Privacy](spin-wheel-privacy) | [Terms](spin-wheel-terms) |
 
 Contact: bieliaiev.d@gmail.com

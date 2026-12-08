@@ -42,3 +42,4 @@ policy:
 - [Shopwise: Upsell & Bundles](store-booster-privacy)
 - [Slideshow, Slider & Gallery](slideshow-privacy)
 - [Live Chat & Chatbot: Chatwell](live-chat-privacy)
+- [Spin Wheel & Coupons: Spinwise](spin-wheel-privacy)
