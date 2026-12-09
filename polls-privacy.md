@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Poll Maker: Voting & Ratings"
 app: "Poll Maker: Voting & Ratings"
-updated: 4 December 2026
+updated: 9 December 2026
 changes:
+  - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
   - "4 December 2026 — the number of email addresses one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for a short time and is not stored."
   - "31 October 2026 — the vote hash is now made with a server-side secret key; before, it was an unkeyed hash of the network address and the poll's ID, which someone with access to the site's votes collection could match by trying every possible address."
   - "31 October 2026 — added members-only voting, webhooks and dashboard storage, which the previous text did not describe. Rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
@@ -41,7 +42,7 @@ visitors.
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. It keeps the random vote token in the visitor's `localStorage` so a visitor is not asked to vote again on
-a device where they already voted; the token leaves the device only as part of a vote. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown.
+a device where they already voted; the token leaves the device only as part of a vote. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only).
 
 ## 5. Third-party services
 

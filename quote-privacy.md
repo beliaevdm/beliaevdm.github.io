@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Instant Quote Calculator"
 app: "Instant Quote Calculator"
-updated: 4 December 2026
+updated: 9 December 2026
 changes:
+  - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
   - "4 December 2026 (version 10.16) — the number of quote requests one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for a short time and is not stored."
   - "31 October 2026 (version 10) — the online deposit was removed: the app no longer creates payment links or reads payments, and Wix's checkout and the site owner's payment provider are no longer recipients (sections 3 and 5). Photo and PDF uploads stay as described."
   - "31 October 2026 (version 9) — the site owner can let visitors attach photos or PDFs to a request and ask for a deposit paid online. Section 3 describes the files (stored privately in the site's Media Manager) and the deposit (a Wix payment link); section 5 adds Wix's checkout and the payment provider the site owner connected as a new recipient; section 6 says the files are deleted with the request."
@@ -47,7 +48,7 @@ of quoted totals). They contain no personal data.
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the calculator for faster loading and
-to count a visit only once per session; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown.
+to count a visit only once per session; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only).
 
 ## 5. Third-party services
 

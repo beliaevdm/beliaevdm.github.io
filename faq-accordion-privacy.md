@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — FAQ Accordion & Help Center"
 app: "FAQ Accordion & Help Center"
-updated: 3 December 2026
+updated: 9 December 2026
 changes:
+  - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
   - "3 December 2026 — two features the site owner can switch on (both off by default): an “Ask us” form, where a visitor can send a question the FAQ does not answer and, if they wish, an email address for the reply (kept in the site's own collection, shown only to the site owner, removed when the owner deletes it or 120 days after it is handled); and “Was this helpful? Yes / No” under answers, counted anonymously like the other FAQ Insights."
   - "2 December 2026 — FAQ Insights: the app counts which questions visitors open and which searches find no answer, stored in the site's own collection without any visitor identifier and removed after 120 days; search words that look like an email address, a phone or other long number, or a web address are never stored."
   - "13 November 2026 — the visitor's browser also keeps the site owner's two error-message texts in `localStorage` (no visitor data)."
@@ -35,7 +36,7 @@ time to limit repeated submissions; it is not stored. No notification or message
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the FAQ for faster loading; it is
 cleared when the tab is closed. `localStorage` keeps the site owner's own "could not be loaded" and "Try again" texts, so a
 visitor sees them in the site's language if the FAQ ever fails to load; it holds no information about the visitor. "Copy link" writes a link to the clipboard only when the visitor clicks it.
-In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown.
+In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only).
 
 ## 5. Third-party services
 
