@@ -43,3 +43,4 @@ policy:
 - [Slideshow, Slider & Gallery](slideshow-privacy)
 - [Live Chat & Chatbot: Chatwell](live-chat-privacy)
 - [Spin Wheel & Coupons: Spinwise](spin-wheel-privacy)
+- [Text Animation: Scrolling Text](text-animation-privacy)

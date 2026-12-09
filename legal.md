@@ -40,5 +40,6 @@ them; each app's policy adds what that app handles.
 | Slideshow, Slider & Gallery | [Privacy](slideshow-privacy) | [Terms](slideshow-terms) |
 | Live Chat & Chatbot: Chatwell | [Privacy](live-chat-privacy) | [Terms](live-chat-terms) |
 | Spin Wheel & Coupons: Spinwise | [Privacy](spin-wheel-privacy) | [Terms](spin-wheel-terms) |
+| Text Animation: Scrolling Text | [Privacy](text-animation-privacy) | [Terms](text-animation-terms) |
 
 Contact: bieliaiev.d@gmail.com
