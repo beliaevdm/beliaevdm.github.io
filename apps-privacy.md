@@ -44,3 +44,4 @@ policy:
 - [Live Chat & Chatbot: Chatwell](live-chat-privacy)
 - [Spin Wheel & Coupons: Spinwise](spin-wheel-privacy)
 - [Text Animation: Scrolling Text](text-animation-privacy)
+- [Job Board & Careers: Hirewise](job-board-privacy)

@@ -30,3 +30,4 @@
 {"app": "live-chat", "id": "e524b8d6-648a-439a-a125-6556a20c5669", "name": "Live Chat & Chatbot: Chatwell", "icon": "https://beliaevdm.github.io/apps/live-chat/img/app-icon.png", "teaser": "Live chat with AI answers for every visitor"}
 {"app": "spin-wheel", "id": "c7a429ab-2a89-4933-96e9-441b50251105", "name": "Spin Wheel & Coupons: Spinwise", "icon": "https://beliaevdm.github.io/apps/spin-wheel/img/app-icon.png", "teaser": "Spin to win wheel that turns visitors into leads"}
 {"app": "text-animation", "id": "52141906-3afe-425e-9752-b3470643468d", "name": "Text Animation: Scrolling Text", "icon": "https://beliaevdm.github.io/apps/text-animation/img/app-icon.png", "teaser": "Typewriter, rotating words and scrolling text"}
+{"app": "job-board", "id": "b19903be-586e-4976-aa2c-7cf9cbfdc346", "name": "Job Board & Careers: Hirewise", "icon": "https://beliaevdm.github.io/apps/job-board/img/app-icon.png", "teaser": "Job board and careers page with an Apply form"}

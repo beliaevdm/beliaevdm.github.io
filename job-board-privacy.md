@@ -1,0 +1,64 @@
+---
+layout: privacy
+title: "Privacy Policy — Job Board & Careers: Hirewise"
+app: "Job Board & Careers: Hirewise"
+updated: 10 December 2026
+changes:
+  - "10 December 2026 — first version."
+---
+## 3. Information the app processes
+
+**Jobs and settings (entered by the site owner):** job titles, departments, locations, job types, workplaces, salaries,
+descriptions, links for applying elsewhere, the questions of each job's apply form, closing dates, the address that
+receives notification emails, the text of the confirmation email to candidates and the consent text and link. Stored in
+the site's Wix collections; the notification address and the confirmation text are never sent to visitors' browsers.
+
+**Applications (sent by visitors):** the name, email address, phone number, message and link (for example to a
+portfolio or a profile) the candidate enters, the answers to the site owner's own questions for that job, whether the
+consent box was ticked, the address of the page the application was sent from, and the job's title and id. Stored in
+the site's Wix collection and shown only to the site owner in the app dashboard, together with the status and private
+note the site owner gives each application. Visitors never see other people's applications.
+
+**CV files (only on the paid plan, if the site owner adds a CV field):** the PDF, Word, text or image file the candidate
+attaches (one file, up to 10 MB) is uploaded from the candidate's browser straight to the site's Wix Media Manager, into
+a private folder "Job applications". Private files can be opened only by the site owner, through short-lived links in
+the app dashboard. The application stores the file's name, type, size and Media Manager id. To cap the number of
+uploads per job and day, the app keeps one row per upload with only the job id and the date.
+
+**Spam protection:** the number of applications (per minute and hour) and CV uploads (per day) from one network is
+limited. The network address is held only in the app server's memory, is never written to any storage and is not used
+after a day. The form also contains a hidden
+field that people do not fill in.
+
+**Emails:** if the site owner keeps notifications on, each application — all answers, the link, the page address and
+the name of an attached CV (the file itself stays in the Media Manager) — is emailed through Wix's email service to the
+site owner's account email or the address the site owner entered, with replies going to the candidate's email address.
+If the site owner turns on the confirmation email (paid plan), the candidate's email address, name and the job's title
+are passed to Wix's email service to send the candidate the site owner's own message; the candidate's answers are not
+repeated in it, and replies go to the site owner.
+
+The app adds **nothing to Wix Contacts** and sends no dashboard notifications.
+
+## 4. Cookies and browser storage
+
+The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the list of
+open jobs (no applications and nothing the visitor typed) so the page shows at once on the next view; it is cleared
+when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short review request and a
+plan offer were already shown.
+
+## 5. Third-party services
+
+The app uses **no analytics, tracking or advertising services** and contacts no outside service of its own: jobs,
+applications, files and emails all stay with Wix's own services described above. Each job page offers share buttons
+for LinkedIn, X and Facebook: only when the visitor presses one, that site opens in a new tab with the job's link. If
+the site owner sets a job to be applied for on another website, the Apply button opens that website, which has its own
+privacy policy.
+
+## 6. How long data is kept, and how to delete it
+
+Jobs, settings and applications stay in the site's Wix collections until the site owner deletes them. Applications can
+be deleted one by one in the Applications tab of the app dashboard; this also deletes their CV file from the Media
+Manager for good. Deleting or closing a job keeps its applications (they stay listed and exportable under the job's
+title). CV files uploaded for an application that was never sent stay in the "Job applications" folder until the site
+owner deletes them. Upload counting rows are removed by the app after their day. Candidates who want their application
+removed can ask the site owner, who can delete it in the dashboard.
