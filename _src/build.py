@@ -28,11 +28,12 @@ demo = {
  'spin-wheel': SHOW+'spin-wheel',
  'text-animation': SHOW+'text-animation',
  'job-board': SHOW+'job-board',
+ 'league-table': SHOW+'league-table',
 }
 groups = [
  ('Engage your visitors', ['polls', 'quiz-maker', 'meme-maker', 'launch-countdown', 'seasonal-effects', 'whatsapp-button', 'popup-builder', 'live-chat', 'spin-wheel', 'text-animation']),
  ('Sell and build trust', ['pricing-tables', 'quote-calculator', 'testimonials-wall', 'before-after', 'qr-codes', 'number-counter', 'logo-carousel', 'product-reviews', 'store-booster', 'form-builder', 'slideshow', 'job-board']),
- ('Organize information', ['faq-accordion', 'data-tables', 'property-listings', 'accessibility-widget', 'content-protection', 'age-verification', 'cookie-consent', 'site-search', 'schema-markup', 'pdf-flipbook', 'event-calendar']),
+ ('Organize information', ['faq-accordion', 'data-tables', 'property-listings', 'accessibility-widget', 'content-protection', 'age-verification', 'cookie-consent', 'site-search', 'schema-markup', 'pdf-flipbook', 'event-calendar', 'league-table']),
 ]
 assert sorted(sum((g[1] for g in groups), [])) == sorted(apps), 'every app in exactly one group'
 e = html.escape
