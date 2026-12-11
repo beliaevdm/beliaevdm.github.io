@@ -46,3 +46,4 @@ policy:
 - [Text Animation: Scrolling Text](text-animation-privacy)
 - [Job Board & Careers: Hirewise](job-board-privacy)
 - [League Table: Sports Standings](league-table-privacy)
+- [Country Blocker & IP Blocker](country-blocker-privacy)

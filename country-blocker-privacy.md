@@ -1,0 +1,63 @@
+---
+layout: privacy
+title: "Privacy Policy — Country Blocker & IP Blocker"
+app: "Country Blocker & IP Blocker"
+updated: 12 December 2026
+changes:
+  - "12 December 2026 — first version."
+---
+## 3. Information the app processes
+
+**Settings chosen by the site owner:** whether blocking is on, the rules (countries, whether they are blocked or the
+only ones allowed, the pages each rule covers, a block page or an address to send visitors to), the block page texts
+and design, and whether visits from cloud servers are blocked. They are stored in the parameters of the app's script
+in the site's Wix settings. The app reads the site's address and plan from Wix to show the "open my site" links and to
+know which features are included.
+
+**IP address lists entered by the site owner (Premium):** the addresses and ranges to block or always allow, with the
+owner's optional notes, and the owner's private pass link. They are stored in the app's own collection on the site
+(readable only by the site's owner and editors). The page that visitors load never contains these addresses: it holds
+only keyed one-way codes made from them with a secret key that only the app's server has.
+
+**Visitors:** to decide whether a visit is allowed, the visitor's browser asks the app's server, which runs on Wix. The
+server reads the visitor's country from the country header Wix's network adds to the request and, only when the owner
+uses IP lists or the cloud-server block, works out from the visitor's network address keyed one-way codes and whether
+the address belongs to a cloud provider's published server ranges. The answer (country, codes, yes or no) goes back to
+the visitor's browser. **The network address itself is not stored and not sent anywhere.** To stop one network from
+flooding a site's activity log, the server keeps the address of a network that reports a blocked visit in its memory
+for up to one hour, then forgets it.
+
+**Blocked visits:** when a visitor is blocked or sent away, the app stores one row: the time, the visitor's country,
+the page path (without any query or fragment), the reason (country, IP list or cloud server) and the rule number. It
+holds no address, no name and no identifier of the visitor. The site owner sees totals of these rows in the dashboard
+and, on Premium, can download them as a CSV file. Visits in the owner's test view are not recorded.
+
+## 4. Cookies and browser storage
+
+The app **does not set any cookies**. In the visitor's browser it stores, for the current browser session only
+(`sessionStorage`):
+
+- `cb-l` — the answer described in section 3 (country, keyed codes, cloud yes or no), so the server is asked once per
+  visit and not on every page;
+- `cb-test` — only in the site owner's test view: the country being previewed.
+
+On the site owner's own devices, `localStorage` key `cb-pass` holds the owner's pass token after they open their
+private pass link, so their own visits are never blocked; making a new link in the dashboard makes the old token
+useless. On a shared free-site address the keys start with the site's folder name. In the site owner's dashboard,
+`localStorage` remembers whether a short review request and a plan offer were already shown.
+
+## 5. Third-party services
+
+The app uses **no analytics, tracking or advertising services** of its own and buys no IP data from anyone: the
+country comes from Wix's network, and the cloud-server ranges are the lists the cloud providers publish, included in
+the app itself. If the site owner sets an address to send visitors to, those visitors go to that address, which is
+chosen by the owner and not controlled by us.
+
+## 6. How long data is kept, and how to delete it
+
+Blocked-visit rows are deleted automatically 90 days after the visit while the app is installed (the Free plan shows
+the last 7 days). Settings and IP lists stay until the site owner changes them; turning blocking off keeps them.
+Uninstalling the app removes its script from the site, so nobody is blocked any more. Wix keeps the app's collections
+(IP lists and blocked-visit rows) out of sight and gives them back if the app is installed again; to remove the IP lists, the
+site owner clears them in the dashboard before uninstalling. A visitor can delete the stored session answer at any time by closing the browser
+session or clearing the site's data in their browser.

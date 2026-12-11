@@ -43,5 +43,6 @@ them; each app's policy adds what that app handles.
 | Text Animation: Scrolling Text | [Privacy](text-animation-privacy) | [Terms](text-animation-terms) |
 | Job Board & Careers: Hirewise | [Privacy](job-board-privacy) | [Terms](job-board-terms) |
 | League Table: Sports Standings | [Privacy](league-table-privacy) | [Terms](league-table-terms) |
+| Country Blocker & IP Blocker | [Privacy](country-blocker-privacy) | [Terms](country-blocker-terms) |
 
 Contact: bieliaiev.d@gmail.com
