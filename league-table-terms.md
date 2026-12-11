@@ -41,9 +41,9 @@ You may not use the App to publish misleading or unlawful content, collect data 
 
 ## 6. Free and Paid Plans
 
-**Free plan:** one live league with unlimited teams and matches, the table with form, zones and point deductions, fixtures and results, every sport's points and tie-break order, the fixture generator, add-to-calendar links, CSV export and no branding.
+**Free plan:** one live league with up to 64 teams and 4,000 matches, the table with form, zones and point deductions, fixtures and results, every sport's points and tie-break order, the fixture generator, add-to-calendar links, CSV export and no branding.
 
-**Premium plan:** any number of live competitions (divisions, age groups, seasons), knockout cups with a bracket, top scorers and importing matches from a CSV file. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. Returning to the Free plan keeps every competition, team and match; the site then shows only the live league that went live first, knockout cups and top scorers are no longer shown to visitors, and a further competition cannot be made live.
+**Premium plan:** up to 200 live competitions (divisions, age groups, seasons), knockout cups with a bracket, top scorers and importing matches from a CSV file. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. Returning to the Free plan keeps every competition, team and match; the site then shows only the live league that went live first, knockout cups and top scorers are no longer shown to visitors, and a further competition cannot be made live.
 
 **Refunds:** subject to Wix's standard refund policy for App Market subscriptions.
 
