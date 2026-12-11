@@ -42,5 +42,6 @@ them; each app's policy adds what that app handles.
 | Spin Wheel & Coupons: Spinwise | [Privacy](spin-wheel-privacy) | [Terms](spin-wheel-terms) |
 | Text Animation: Scrolling Text | [Privacy](text-animation-privacy) | [Terms](text-animation-terms) |
 | Job Board & Careers: Hirewise | [Privacy](job-board-privacy) | [Terms](job-board-terms) |
+| League Table: Sports Standings | [Privacy](league-table-privacy) | [Terms](league-table-terms) |
 
 Contact: bieliaiev.d@gmail.com
