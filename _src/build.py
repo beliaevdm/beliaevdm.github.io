@@ -11,6 +11,7 @@ demo = {
  'accessibility-widget': 'https://dev-sitex-2077286960.wixdev-sites.org/',
  'content-protection': SHOW+'no-copy',
  'age-verification': 'https://dev-sitex1322616033.wixdev-sites.org/age-check',
+ 'country-blocker': 'https://dev-sitex1322616033.wixdev-sites.org/country-blocker',
  'number-counter': SHOW+'number-counter',
  'logo-carousel': SHOW+'logo-carousel',
  'cookie-consent': 'https://dev-sitex1152262229.wix-development-sites.org/',
@@ -34,7 +35,7 @@ demo = {
 groups = [
  ('Engage your visitors', ['polls', 'quiz-maker', 'meme-maker', 'launch-countdown', 'seasonal-effects', 'whatsapp-button', 'popup-builder', 'live-chat', 'spin-wheel', 'text-animation']),
  ('Sell and build trust', ['pricing-tables', 'quote-calculator', 'testimonials-wall', 'before-after', 'qr-codes', 'number-counter', 'logo-carousel', 'product-reviews', 'store-booster', 'form-builder', 'slideshow', 'job-board', 'ai-product-images']),
- ('Organize information', ['faq-accordion', 'data-tables', 'property-listings', 'accessibility-widget', 'content-protection', 'age-verification', 'cookie-consent', 'site-search', 'schema-markup', 'pdf-flipbook', 'event-calendar', 'league-table']),
+ ('Organize information', ['faq-accordion', 'data-tables', 'property-listings', 'accessibility-widget', 'content-protection', 'age-verification', 'cookie-consent', 'country-blocker', 'site-search', 'schema-markup', 'pdf-flipbook', 'event-calendar', 'league-table']),
 ]
 assert sorted(sum((g[1] for g in groups), [])) == sorted(apps), 'every app in exactly one group'
 e = html.escape
