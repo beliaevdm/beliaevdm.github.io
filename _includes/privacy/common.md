@@ -7,13 +7,25 @@ by Wix; we never receive card or bank details.** If you write to us, we receive 
 write. Reviews you publish on the App Market are public under Wix's terms. The app itself reads your site's plan
 from Wix to decide which features are available.
 
+**From 27 December 2026**, in the apps whose own page says so in section 5:
+
+- **Help form.** You can write to us from the "Need a hand with setup?" card in the app's dashboard. We then
+  receive the email address and the message you typed, the app's name and the ID of that app installation (so we
+  can find the site you are asking about). Nothing is sent unless you press Send.
+- **Anonymous counts.** The app's dashboard and its settings panel in the editor tell our server that a Premium
+  trial button, a review request or the help form was shown or used. The request carries the app's name and the
+  name of the event and nothing else: no site, owner or visitor identifier, no cookie. We keep only totals per app,
+  event and day. Your network address is used to deliver the request and, in the server's memory, to stop floods;
+  it is not stored. Visitors of your site are not counted.
+
 ## 8. Why we use information, and the legal basis
 
 - **To provide the app** and the features of your plan, and to answer your support requests — performance of our
   contract with you (GDPR Art. 6(1)(b)).
 - **To keep the app working and safe** — to prevent abuse (for example the spam limits described in section 3),
   fix errors and decide what to improve — our legitimate interests (Art. 6(1)(f)). For this we look at
-  installation-level figures (installs, plans), not at profiles of individual people.
+  installation-level figures (installs, plans) and the anonymous counts described in section 7, not at profiles of
+  individual people.
 - **To keep records required by tax and accounting law** — legal obligation (Art. 6(1)(c)).
 
 Information about visitors is processed only to run the features the site owner turned on, on the site owner's
@@ -26,11 +38,15 @@ legal or similarly significant effect based solely on automated processing.
 ## 9. Where information is stored and who processes it
 
 The apps run on Wix's app hosting and keep their data in the site's own Wix collections and settings. We do not
-run servers or databases of our own for the apps and do not copy site data out of Wix. Service providers involved:
+copy site data out of Wix. Until 27 December 2026 we run no servers or databases of our own for the apps; from that
+date we run one small server of our own for two things only — the help form and the anonymous counts described in
+section 7. Service providers involved:
 
 - **Wix.com** — app hosting, database, email and notification delivery, payments
   ([Wix Privacy Policy](https://www.wix.com/about/privacy)).
 - **Google (Gmail)** — our support mailbox, for the messages you send us.
+- **Cloudflare** — hosts our server for the help form and the anonymous counts and its database, from
+  27 December 2026 ([Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/)).
 - Any other service only where section 5 names it.
 
 Wix and its providers may process data outside your country, including in the United States, under the
@@ -43,7 +59,8 @@ Information an app stores on a site (section 3) stays in that site's Wix collect
 owner deletes it — section 6 explains how. Uninstalling an app may leave its collections in the site's CMS; the
 site owner can delete them there. Installation and billing information stays in our Wix developer account as long
 as Wix provides it; payment records are kept as long as tax law requires. Support emails are kept as long as needed
-to handle your request and its follow-up.
+to handle your request and its follow-up. Messages sent through the dashboard help form are deleted from our server
+no later than 12 months after they were sent. The anonymous counts are totals and are kept as such.
 
 ## 11. Security
 

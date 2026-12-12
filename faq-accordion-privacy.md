@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — FAQ Accordion & Help Center"
 app: "FAQ Accordion & Help Center"
-updated: 9 December 2026
+updated: 12 December 2026
 changes:
+  - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
   - "3 December 2026 — two features the site owner can switch on (both off by default): an “Ask us” form, where a visitor can send a question the FAQ does not answer and, if they wish, an email address for the reply (kept in the site's own collection, shown only to the site owner, removed when the owner deletes it or 120 days after it is handled); and “Was this helpful? Yes / No” under answers, counted anonymously like the other FAQ Insights."
   - "2 December 2026 — FAQ Insights: the app counts which questions visitors open and which searches find no answer, stored in the site's own collection without any visitor identifier and removed after 120 days; search words that look like an email address, a phone or other long number, or a web address are never stored."
@@ -36,14 +37,16 @@ time to limit repeated submissions; it is not stored. No notification or message
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the FAQ for faster loading; it is
 cleared when the tab is closed. `localStorage` keeps the site owner's own "could not be loaded" and "Try again" texts, so a
 visitor sees them in the site's language if the FAQ ever fails to load; it holds no information about the visitor. "Copy link" writes a link to the clipboard only when the visitor clicks it.
-In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only).
+In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only). From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** — FAQ Insights are counted by the app itself and stored
+The app uses **no third-party analytics, tracking or advertising services** — FAQ Insights are counted by the app itself and stored
 only in the site's own collection; they are shown only to the site owner. From visitors' browsers it loads only images the site owner puts in answers; links open only when a
 visitor clicks them. The widget adds FAQ structured data (schema.org) so that search engines can read the questions
 and answers already shown on the page.
+
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

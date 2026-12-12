@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Accessibility Widget"
 app: "Accessibility Widget"
-updated: 31 October 2026
+updated: 12 December 2026
 changes:
+  - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "31 October 2026 — the toolbar no longer sends usage events (\"toolbar loaded\", \"panel opened\", \"tool turned on\") to our server; until version 1.20 they were sent without personal details, but with the visitor's network address visible to the receiving server. Rewritten in the common format used for all our apps."
 ---
 ## 3. Information the app processes
@@ -22,14 +23,16 @@ own email program addressed to the site owner. We are not part of that message a
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. In the visitor's browser it keeps the visitor's toolbar choices in `localStorage` so they apply on every
-page and the next visit. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown and whether the settings were saved at least once.
+page and the next visit. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown and whether the settings were saved at least once. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own. Only when a visitor turns on the dyslexia-friendly font, the browser loads the OpenDyslexic font from
+The app uses **no third-party analytics, tracking or advertising services**. Only when a visitor turns on the dyslexia-friendly font, the browser loads the OpenDyslexic font from
 `fonts.cdnfonts.com`; that request is governed by [cdnfonts.com's privacy policy](https://www.cdnfonts.com/privacy-policy).
 In the site owner's dashboard, the app reports two events to Wix — the dashboard was opened and the settings were
 saved — which Wix shows us only as installation-level statistics.
+
+**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 
