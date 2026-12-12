@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Stats Up: Number Counter"
 app: "Stats Up: Number Counter"
-updated: 9 November 2026
+updated: 12 December 2026
 changes:
+  - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 November 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -22,13 +23,15 @@ does is counted, stored or sent to us or anyone else. The app does not count vis
 The app **does not set any cookies**. In the visitor's browser it keeps a copy of the live counter block in
 `sessionStorage` (keys starting with `nc-block-v1-`), so the numbers appear at once on the next page of the same
 visit; the browser deletes it when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether
-a short review request was already shown.
+a short review request was already shown. From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own and loads no outside fonts or files: the
+The app uses **no third-party analytics, tracking or advertising services** and loads no outside fonts or files: the
 number fonts are fonts already installed on the visitor's device, and the icons are drawn by the app itself. Links in
 the dashboard lead to the app's page on the Wix App Market.
+
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

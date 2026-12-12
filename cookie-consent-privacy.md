@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Crumb: Cookie Consent & CCPA"
 app: "Crumb: Cookie Consent & CCPA"
-updated: 11 November 2026
+updated: 12 December 2026
 changes:
+  - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "11 November 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -33,14 +34,16 @@ cookie, under Wix's privacy policy. In the visitor's browser the app keeps only 
   Privacy Control signal, so the signal is not applied over their own choice.
 
 On a shared free-site address the keys start with the site's folder name. Neither holds personal data. In the site
-owner's dashboard, `localStorage` remembers whether a short review request was already shown.
+owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own and loads no outside files on the site.
+The app uses **no third-party analytics, tracking or advertising services** and loads no outside files on the site.
 When the site owner leaves "Consent Mode" on, the app writes consent signals (granted or denied for analytics and
 advertising) into the page's standard tag data layer, where the site's own analytics and advertising tags, if any,
 read them; those tags are chosen by the site owner and are not controlled by us.
+
+**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

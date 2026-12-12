@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Logo Carousel & Client Logos"
 app: "Logo Carousel & Client Logos"
-updated: 15 November 2026
+updated: 12 December 2026
 changes:
+  - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "15 November 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -22,16 +23,18 @@ does — viewing, pausing, sliding or clicking a logo — is counted, stored or 
 The app **does not set any cookies**. In the visitor's browser it keeps a copy of the live carousel in
 `sessionStorage` (keys starting with `lc-carousel-v1-`), so the logos appear at once on the next page of the same
 visit; the browser deletes it when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether
-a short review request was already shown.
+a short review request was already shown. From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own and loads no outside fonts. Logo images
+The app uses **no third-party analytics, tracking or advertising services** and loads no outside fonts. Logo images
 added from the site's media are served by Wix. If the site owner adds a logo by pasting a link to an image on another
 website, the visitor's browser loads that image from that website, which then receives the usual request data (such
 as the visitor's IP address and browser type) under its own policy. The sample logos of the first-run carousel are
 drawn by the app itself. A logo the owner links to another page opens that page only when the visitor clicks it.
 Links in the dashboard lead to the app's page on the Wix App Market.
+
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

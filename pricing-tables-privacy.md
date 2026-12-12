@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Pricing & Comparison Tables"
 app: "Pricing & Comparison Tables"
-updated: 31 October 2026
+updated: 12 December 2026
 changes:
+  - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
 ## 3. Information the app processes
@@ -20,15 +21,17 @@ totals per plan.
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the table for faster loading and to
-count a click on a plan only once per visit; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown.
+count a click on a plan only once per visit; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own. If the site owner picks a Google font for a table, visitors' browsers load it from Google Fonts, which
+The app uses **no third-party analytics, tracking or advertising services**. If the site owner picks a Google font for a table, visitors' browsers load it from Google Fonts, which
 receives the visitor's network address as with any web request ([Google Privacy Policy](https://policies.google.com/privacy)).
 Links on plan buttons open only when a visitor clicks them and are then governed by those sites' own policies. The
 widget adds structured data (schema.org) describing the plans already shown on the page so that search engines can
 read them.
+
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

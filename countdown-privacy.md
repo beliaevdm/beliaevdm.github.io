@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Launch Countdown & Coming Soon"
 app: "Launch Countdown & Coming Soon"
-updated: 11 November 2026
+updated: 12 December 2026
 changes:
+  - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "11 November 2026 — the optional waitlist (“Notify me”) form: what it stores, who sees it and how it is deleted (sections 3, 4 and 6). The form is off unless the site owner turns it on."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
@@ -35,12 +36,14 @@ The app **does not set any cookies**. In the visitor's browser it uses `sessionS
 (cleared when the tab is closed), and, only when the site owner opens the site with `?skip-countdown`, a flag that
 shows a full-screen countdown as a normal block for the rest of that tab. For "personal" (evergreen) timers only, it keeps one number in `localStorage`: the
 time the visitor first saw that countdown, so reloading the page does not restart it; it never leaves the browser.
-In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown.
+In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown. From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own. From visitors' browsers it loads only the background image the site owner chose (normally from Wix
+The app uses **no third-party analytics, tracking or advertising services**. From visitors' browsers it loads only the background image the site owner chose (normally from Wix
 media); Google Calendar opens only when a visitor clicks that option.
+
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 
