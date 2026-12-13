@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Instant Quote Calculator"
 app: "Instant Quote Calculator"
-updated: 12 December 2026
+updated: 13 December 2026
 changes:
+  - "13 December 2026 — described the answers the app gives Wix's AI assistant in the site owner's dashboard when the owner asks it about their quote requests or calculators (section 5). This is the owner's own data, already stored with Wix, shown to the owner at their request — no new data, recipient or purpose."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
   - "4 December 2026 (version 10.16) — the number of quote requests one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for a short time and is not stored."
@@ -57,6 +58,8 @@ The app uses **no third-party analytics, tracking or advertising services**. If 
 passes them events about its own use (started, price shown, request sent) inside the visitor's browser; it loads
 none of these services itself, and the site owner's settings for them apply. The optional webhook (section 3) sends
 data to the service the site owner chose. The app takes no payments.
+
+**Wix's AI assistant in the dashboard:** when the site owner asks Wix's assistant about their quote requests or calculators (for example "how many quote requests did I get this week?"), the app answers it with the matching requests — name, email address, phone number, status, total and date — or a summary, or the list of calculators. The app answers only the site owner's own questions inside their dashboard, reads nothing it does not already show in the app's dashboard (requests past the Free plan's monthly allowance stay hidden there too) and changes nothing. Wix's handling of what its assistant receives is covered by Wix's own terms with the site owner.
 
 **Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
