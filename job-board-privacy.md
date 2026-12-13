@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Job Board & Careers: Hirewise"
 app: "Job Board & Careers: Hirewise"
-updated: 10 December 2026
+updated: 13 December 2026
 changes:
+  - "13 December 2026 — described the answers the app gives Wix's AI assistant in the site owner's dashboard when the owner asks it about their applications or jobs (section 5). This is the owner's own data, already stored with Wix, shown to the owner at their request — no new data, recipient or purpose."
   - "10 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -53,6 +54,8 @@ applications, files and emails all stay with Wix's own services described above.
 for LinkedIn, X and Facebook: only when the visitor presses one, that site opens in a new tab with the job's link. If
 the site owner sets a job to be applied for on another website, the Apply button opens that website, which has its own
 privacy policy.
+
+**Wix's AI assistant in the dashboard:** when the site owner asks Wix's assistant about their applications or jobs (for example "who applied for the driver job this week?"), the app answers it with the matching applications — name, email address, phone number, link, message, status, the owner's private note and date — or a summary, or the list of jobs. The app answers only the site owner's own questions inside their dashboard, reads nothing it does not already show in the app's dashboard, sends no CV files and changes nothing. Wix's handling of what its assistant receives is covered by Wix's own terms with the site owner.
 
 ## 6. How long data is kept, and how to delete it
 
