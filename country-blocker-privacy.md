@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Country Blocker & IP Blocker"
 app: "Country Blocker & IP Blocker"
-updated: 12 December 2026
+updated: 14 December 2026
 changes:
+  - "14 December 2026 — from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps, announced this on 12 December 2026). Visitors' information is not affected."
   - "12 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -44,7 +45,7 @@ The app **does not set any cookies**. In the visitor's browser it stores, for th
 On the site owner's own devices, `localStorage` key `cb-pass` holds the owner's pass token after they open their
 private pass link, so their own visits are never blocked; making a new link in the dashboard makes the old token
 useless. On a shared free-site address the keys start with the site's folder name. In the site owner's dashboard,
-`localStorage` remembers whether a short review request and a plan offer were already shown.
+`localStorage` remembers whether a short review request and a plan offer were already shown. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
@@ -52,6 +53,8 @@ The app uses **no analytics, tracking or advertising services** of its own and b
 country comes from Wix's network, and the cloud-server ranges are the lists the cloud providers publish, included in
 the app itself. If the site owner sets an address to send visitors to, those visitors go to that address, which is
 chosen by the owner and not controlled by us.
+
+**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 
