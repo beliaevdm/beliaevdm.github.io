@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Daywise: Event Calendar & iCal"
 app: "Daywise: Event Calendar & iCal"
-updated: 12 December 2026
+updated: 15 December 2026
 changes:
+  - "15 December 2026 — a feature the site owner can switch on (off by default, Premium): a “Suggest an event” form, where a visitor sends an event together with their name and email address. It is kept in the site's own collection, shown only to the site owner, and the name and email are removed when the owner approves or rejects the suggestion. To limit abuse, the app's server keeps the sender's network address (IPv6 shortened to its network) in memory for at most an hour. A search box and a print button work only in the visitor's browser."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "1 December 2026 — first version."
 ---
@@ -19,8 +20,16 @@ about every six hours while visitors open the calendar, and stores the events in
 from a CSV file the site owner imports are stored the same way; the file itself is read in the owner's browser and
 not kept.
 
-**Visitors:** the calendar only shows the site owner's events. The app does not ask visitors for any information and
-does not record who views which event. The app's server is asked which calendar to show, nothing more.
+**Visitors:** the calendar only shows the site owner's events and does not record who views which event. The app's
+server is asked which calendar to show. Searching the calendar and printing it happen in the visitor's browser; nothing
+about them is sent.
+
+**Event suggestions (Premium, only when the site owner switches them on — off by default):** a visitor can send an
+event (title, date, times, place, details, a link) with **their name and email address**. The suggestion is stored in
+the site's own Wix collection, is not shown on the site, and is seen only by the site owner in the app dashboard, who
+can write to the visitor at that address. Approving it makes it one of the owner's events without the name and email;
+rejecting it deletes it. To stop abuse, the app's server keeps the sender's network address (an IPv6 address shortened
+to its network) **in memory only, for at most one hour**, to count how many suggestions it sent; it is not stored.
 
 ## 4. Cookies and browser storage
 
@@ -42,6 +51,8 @@ the address the site owner entered.
 ## 6. How long data is kept, and how to delete it
 
 Calendars and events stay in the site's Wix collections until the site owner deletes them in the app dashboard or the
-site's CMS. Removing an iCal feed deletes the events imported from it; deleting a calendar deletes its events. Event
+site's CMS. A visitor's suggestion, with their name and email, stays until the site owner approves it (the name and
+email are then removed) or rejects it (deleted); deleting the calendar deletes its suggestions. A visitor who wants
+their suggestion removed can ask the site owner. Removing an iCal feed deletes the events imported from it; deleting a calendar deletes its events. Event
 images stay in the site's media, managed by the site owner. A visitor can clear the stored copy and texts by clearing
 the site's data in the browser.
