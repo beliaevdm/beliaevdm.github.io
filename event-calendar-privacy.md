@@ -4,7 +4,7 @@ title: "Privacy Policy — Daywise: Event Calendar & iCal"
 app: "Daywise: Event Calendar & iCal"
 updated: 15 December 2026
 changes:
-  - "15 December 2026 — a feature the site owner can switch on (off by default, Premium): a “Suggest an event” form, where a visitor sends an event together with their name and email address. It is kept in the site's own collection, shown only to the site owner, and the name and email are removed when the owner approves or rejects the suggestion. To limit abuse, the app's server keeps the sender's network address (IPv6 shortened to its network) in memory for at most an hour. A search box and a print button work only in the visitor's browser."
+  - "15 December 2026 — a feature the site owner can switch on (off by default, Premium): a “Suggest an event” form, where a visitor sends an event together with their name and email address. It is kept in the site's own collection, shown only to the site owner, and the name and email are removed when the owner approves or rejects the suggestion, or 30 days after the suggested date at the latest. To limit abuse, the app's server keeps the sender's network address (IPv6 shortened to its network) in memory for at most an hour. A search box and a print button work only in the visitor's browser."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "1 December 2026 — first version."
 ---
@@ -52,7 +52,8 @@ the address the site owner entered.
 
 Calendars and events stay in the site's Wix collections until the site owner deletes them in the app dashboard or the
 site's CMS. A visitor's suggestion, with their name and email, stays until the site owner approves it (the name and
-email are then removed) or rejects it (deleted); deleting the calendar deletes its suggestions. A visitor who wants
+email are then removed) or rejects it (deleted), and at most 30 days after the date it suggests — a suggestion nobody
+approved or rejected is then deleted automatically; deleting the calendar deletes its suggestions. A visitor who wants
 their suggestion removed can ask the site owner. Removing an iCal feed deletes the events imported from it; deleting a calendar deletes its events. Event
 images stay in the site's media, managed by the site owner. A visitor can clear the stored copy and texts by clearing
 the site's data in the browser.
