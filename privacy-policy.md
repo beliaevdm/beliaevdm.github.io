@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Accessibility Widget"
 app: "Accessibility Widget"
-updated: 12 December 2026
+updated: 15 December 2026
 changes:
+  - "15 December 2026 — version 1.36: the new Read Aloud tool uses the speech built into the visitor's browser (some browsers send the text to their maker's online voices — section 5); the site owner's page check keeps its open state and report link in that browser tab's sessionStorage (section 4). Nothing new is sent to us."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "31 October 2026 — the toolbar no longer sends usage events (\"toolbar loaded\", \"panel opened\", \"tool turned on\") to our server; until version 1.20 they were sent without personal details, but with the visitor's network address visible to the receiving server. Rewritten in the common format used for all our apps."
 ---
@@ -23,12 +24,16 @@ own email program addressed to the site owner. We are not part of that message a
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. In the visitor's browser it keeps the visitor's toolbar choices in `localStorage` so they apply on every
-page and the next visit. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown and whether the settings were saved at least once. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+page and the next visit. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown and whether the settings were saved at least once. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7). When the site owner opens the accessibility check of their own site from the dashboard, that browser tab keeps in `sessionStorage` that the check is open and the link that shows the full report (a signed site address and an expiry date); both are gone when the tab is closed.
 
 ## 5. Third-party services
 
 The app uses **no third-party analytics, tracking or advertising services**. Only when a visitor turns on the dyslexia-friendly font, the browser loads the OpenDyslexic font from
 `fonts.cdnfonts.com`; that request is governed by [cdnfonts.com's privacy policy](https://www.cdnfonts.com/privacy-policy).
+Only when a visitor turns on **Read Aloud** and clicks a text, the app hands that text to the speech feature built
+into the visitor's own browser. Some browsers produce the voice on their maker's servers (for example Google's online
+voices in Chrome, Microsoft's in Edge), so the text read out goes to that company under the browser's own privacy
+terms; we never receive it.
 In the site owner's dashboard, the app reports two events to Wix — the dashboard was opened and the settings were
 saved — which Wix shows us only as installation-level statistics.
 
