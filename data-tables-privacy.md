@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Data Tables & Sheet Sync"
 app: "Data Tables & Sheet Sync"
-updated: 12 December 2026
+updated: 15 December 2026
 changes:
+  - "15 December 2026 — size guide on store product pages: the page asks the app's server for the size chart of the product shown (the product's ID only); a visitor's choice of centimetres or inches is remembered in their browser. No personal data."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
@@ -19,14 +20,19 @@ hides are not sent to visitors either.
 **Visitors:** the app has no forms and collects **no personal data from visitors**. Searching, filtering and sorting
 happen in the visitor's browser and are not recorded.
 
+**Size guide on store product pages:** to show the right size chart, the product page sends the app's server the ID of
+the product being viewed (a catalogue ID set by the site owner, not information about the visitor). It is used to pick
+the table and is not stored.
+
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the table for faster loading; it is
-cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+cleared when the tab is closed. If a size chart offers a centimetres / inches switch, `localStorage` remembers the
+visitor's choice ("metric" or "imperial") so other size charts on the site start in the same unit. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no third-party analytics, tracking or advertising services**. From visitors' browsers it loads only images the site owner puts in image columns. Links in a table
+The app uses **no third-party analytics, tracking or advertising services**. From visitors' browsers it loads only images the site owner puts in image columns and the "How to measure" image the site owner picks from their Wix Media. Links in a table
 open only when a visitor clicks them. A linked sheet is fetched by the app's server from the address the site owner
 gave; that provider's own terms apply to the sheet.
 
