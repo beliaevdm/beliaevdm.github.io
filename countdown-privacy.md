@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Launch Countdown & Coming Soon"
 app: "Launch Countdown & Coming Soon"
-updated: 12 December 2026
+updated: 16 December 2026
 changes:
+  - "16 December 2026 — the number of waitlist sign-ups one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for up to an hour and is not stored. A visitor who closes the sticky countdown bar keeps it closed for the rest of that browser tab (`sessionStorage`)."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "11 November 2026 — the optional waitlist (“Notify me”) form: what it stores, who sees it and how it is deleted (sections 3, 4 and 6). The form is off unless the site owner turns it on."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
@@ -24,7 +25,8 @@ stored once per countdown. The list is visible only to the site owner and the si
 dashboard and the site's CMS), who can export it as a CSV file to contact the visitors about the launch. We, the app
 developer, do not use these emails, do not send messages to them and do not pass them to anyone; we act as a processor
 for the site owner. The form shows the owner's own note on what visitors sign up for. An invisible "leave empty" field
-in the form is used to stop automated sign-ups; it is not stored.
+in the form is used to stop automated sign-ups; it is not stored. To limit how many sign-ups one visitor can send in a short
+time, the visitor's network address is used in the server's memory for up to an hour; it is not stored.
 
 **Add to calendar:** if a visitor chooses it, the app either opens Google Calendar with the event's title and time
 filled in (the visitor decides whether to save it) or creates a standard `.ics` file on the visitor's device.
@@ -34,7 +36,8 @@ Nothing is sent to us.
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the countdown for faster loading
 (cleared when the tab is closed), and, only when the site owner opens the site with `?skip-countdown`, a flag that
-shows a full-screen countdown as a normal block for the rest of that tab. For "personal" (evergreen) timers only, it keeps one number in `localStorage`: the
+shows a full-screen countdown as a normal block for the rest of that tab; and when the visitor closes a sticky
+countdown bar, a flag (`lc-closed-…`) that keeps it closed for the rest of that tab. For "personal" (evergreen) timers only, it keeps one number in `localStorage`: the
 time the visitor first saw that countdown, so reloading the page does not restart it; it never leaves the browser.
 In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown. From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
