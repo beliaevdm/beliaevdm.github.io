@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Country Blocker & IP Blocker"
 app: "Country Blocker & IP Blocker"
-updated: 14 December 2026
+updated: 16 December 2026
 changes:
+  - "16 December 2026 — the owner's devices keep up to four pass tokens (`cb-passes`) so links opened one after another all keep working; the dashboard shows the owner their own network address (not stored) to warn before an IP list would block them (sections 3 and 4)."
   - "14 December 2026 — from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps, announced this on 12 December 2026). Visitors' information is not affected."
   - "12 December 2026 — first version."
 ---
@@ -28,6 +29,10 @@ the visitor's browser. **The network address itself is not stored and not sent a
 flooding a site's activity log, the server keeps the address of a network that reports a blocked visit in its memory
 for up to one hour, then forgets it.
 
+**The site owner's own address:** in the dashboard, the app's server tells the signed-in site owner the network address
+it sees for them, so the dashboard can warn when an IP list would block the owner too. It goes back only to the owner and
+is not stored or logged.
+
 **Blocked visits:** when a visitor is blocked or sent away, the app stores one row: the time, the visitor's country,
 the page path (without any query or fragment), the reason (country, IP list or cloud server) and the rule number. It
 holds no address, no name and no identifier of the visitor. The site owner sees totals of these rows in the dashboard
@@ -43,7 +48,8 @@ The app **does not set any cookies**. In the visitor's browser it stores, for th
 - `cb-test` — only in the site owner's test view: the country being previewed.
 
 On the site owner's own devices, `localStorage` key `cb-pass` holds the owner's pass token after they open their
-private pass link, so their own visits are never blocked; making a new link in the dashboard makes the old token
+private pass link, so their own visits are never blocked (`cb-pass2` and `cb-passes` keep up to four earlier tokens,
+so several links opened one after another all keep working); making a new link in the dashboard makes the old tokens
 useless. On a shared free-site address the keys start with the site's folder name. In the site owner's dashboard,
 `localStorage` remembers whether a short review request and a plan offer were already shown. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
