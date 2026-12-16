@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Seasonal Effects & Snow"
 app: "Seasonal Effects & Snow"
-updated: 12 December 2026
+updated: 16 December 2026
 changes:
+  - "16 December 2026 — the site owner's dashboard also keeps in `localStorage` the owner's \"Keep it as it is\" choice on the season card (which seasonal effects stay on after their season). Visitors' information is not affected."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "3 December 2026 — treasure hunt (Premium): the visitor's finds are kept in their own browser (`localStorage`); the site owner's reward text and code are part of the settings."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
@@ -25,7 +26,7 @@ The app **does not set any cookies**. In the visitor's browser it uses `sessionS
 stopped the animation and that a "once per visit" effect has already played; both are cleared when the tab is
 closed. If the site runs a treasure hunt, `localStorage` keeps which hidden items this browser has found and a random
 number that places the items, so progress survives a reload; it is never sent to us or anyone else, and the visitor
-can remove it by clearing the site's data in the browser. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+can remove it by clearing the site's data in the browser. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown and which effects the owner chose to keep after their season ("Keep it as it is" on the season card). From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
