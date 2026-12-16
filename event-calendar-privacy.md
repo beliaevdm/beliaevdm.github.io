@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Daywise: Event Calendar & iCal"
 app: "Daywise: Event Calendar & iCal"
-updated: 15 December 2026
+updated: 16 December 2026
 changes:
+  - "16 December 2026 — version 2.0: when a visitor suggests an event, the site owner gets a notification in the Wix dashboard and the Wix app (through Wix's own notification service) with the visitor's name, the event title and the calendar name. Links in what the visitor typed are cut out. Nothing else is sent; the visitor's email address is not in the notification."
   - "15 December 2026 — a feature the site owner can switch on (off by default, Premium): a “Suggest an event” form, where a visitor sends an event together with their name and email address. It is kept in the site's own collection, shown only to the site owner, and the name and email are removed when the owner approves or rejects the suggestion, or 30 days after the suggested date at the latest. To limit abuse, the app's server keeps the sender's network address (IPv6 shortened to its network) in memory for at most an hour. A search box and a print button work only in the visitor's browser."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "1 December 2026 — first version."
@@ -28,7 +29,7 @@ about them is sent.
 event (title, date, times, place, details, a link) with **their name and email address**. The suggestion is stored in
 the site's own Wix collection, is not shown on the site, and is seen only by the site owner in the app dashboard, who
 can write to the visitor at that address. Approving it makes it one of the owner's events without the name and email;
-rejecting it deletes it. To stop abuse, the app's server keeps the sender's network address (an IPv6 address shortened
+rejecting it deletes it. From version 2.0 the site owner is told about each new suggestion by a Wix notification (dashboard and Wix app) that shows the visitor's name, the event title and the calendar name — not the email address. To stop abuse, the app's server keeps the sender's network address (an IPv6 address shortened
 to its network) **in memory only, for at most one hour**, to count how many suggestions it sent; it is not stored.
 
 ## 4. Cookies and browser storage
