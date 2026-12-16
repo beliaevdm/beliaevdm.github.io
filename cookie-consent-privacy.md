@@ -2,7 +2,7 @@
 layout: privacy
 title: "Privacy Policy — Crumb: Cookie Consent & CCPA"
 app: "Crumb: Cookie Consent & CCPA"
-updated: 12 December 2026
+updated: 16 December 2026
 changes:
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "11 November 2026 — first version."
@@ -26,14 +26,22 @@ Privacy Control signal; these are used inside the browser and are not stored or 
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies** of its own. The visitor's consent choice is stored by Wix in Wix's own consent
-cookie, under Wix's privacy policy. In the visitor's browser the app keeps only two small markers in `localStorage`:
+cookie, under Wix's privacy policy. In the visitor's browser the app keeps only these small markers in `localStorage`:
 
 - `crb-implied` — the time when the banner recorded a choice on the visitor's behalf (on the paid plan, a visitor
   outside the owner's chosen regions), so it is not recorded again on every page;
 - `crb-gpc-ok` — that the visitor switched advertising or data sharing on themselves while their browser sent a Global
   Privacy Control signal, so the signal is not applied over their own choice.
+- `crb-gpc-from` — when the banner applied a Global Privacy Control signal and when the visitor had made their own
+  choice, so applying the signal does not count as a new choice when the consent is renewed;
+- `crb-skew` — the difference between the device clock and Wix's clock (a number of milliseconds), so renewal dates
+  follow Wix's time even when the device clock is wrong.
 
-On a shared free-site address the keys start with the site's folder name. Neither holds personal data. In the site
+In `sessionStorage` (cleared when the tab is closed) the app keeps `crb-gpc-reload`: when a Global Privacy Control
+signal switches off advertising or data sharing that was already running on the page, the page is reloaded once so
+those tools stop, and this marker makes sure it happens only once.
+
+On a shared free-site address the keys start with the site's folder name. None of them holds personal data, and none is sent anywhere. In the site
 owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
