@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Pricing & Comparison Tables"
 app: "Pricing & Comparison Tables"
-updated: 12 December 2026
+updated: 16 December 2026
 changes:
+  - "16 December 2026 — deleting a table in the app dashboard now also deletes that table's button-click records."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
@@ -36,4 +37,5 @@ read them.
 ## 6. How long data is kept, and how to delete it
 
 Tables and click records stay in the site's Wix collections until the site owner deletes them in the app dashboard
-or in the site's CMS. Removing the widget from a page does not delete the table.
+or in the site's CMS. Deleting a table in the app dashboard also deletes its click records. Removing the widget from a
+page does not delete the table.
