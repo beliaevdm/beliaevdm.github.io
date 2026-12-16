@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Slideshow, Slider & Gallery"
 app: "Slideshow, Slider & Gallery"
-updated: 7 December 2026
+updated: 16 December 2026
 changes:
+  - "16 December 2026 — announced 15 days ahead: from 31 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."
   - "7 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -21,14 +22,16 @@ which links are clicked.
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the
 slideshow's settings for faster loading (cleared when the tab is closed). In the site owner's dashboard,
-`localStorage` remembers whether a short review request was already shown.
+`localStorage` remembers whether a short review request was already shown. From 31 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own. Images from the site's media load from Wix's
+The app uses **no analytics, tracking or advertising services** and, apart from our own server described below, contacts no outside service of its own. Images from the site's media load from Wix's
 media servers (`static.wixstatic.com`), as for any image on a Wix site; an image linked from another website is
 loaded by the visitor's browser from that website, which the site owner chose. A link or button the site owner adds to an image opens
 only when a visitor clicks it.
+
+**Our own server (from 31 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 
