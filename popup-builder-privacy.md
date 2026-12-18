@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Popwise: Popup Builder & Email"
 app: "Popwise: Popup Builder & Email"
-updated: 2 December 2026
+updated: 18 December 2026
 changes:
+  - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "2 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -38,11 +39,17 @@ remember, for each popup, when it was last shown and whether the visitor already
 site owner's "how often" setting and stops asking after a sign-up; and `sessionStorage` (keys starting with `pw-s:` and
 `pw-ping`) for "once per visit" popups and for a daily check of the site's plan. These keys hold times and popup ids
 only, never the email or name. In the site owner's dashboard, `localStorage` remembers whether a short review request
-was already shown.
+was already shown. From 2 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already
+sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** and contacts no outside service of its own:
+**Our own server (from 2 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
+form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
+in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+
+The app uses **no analytics, tracking or advertising services** and, apart from our own server described below, contacts
+no outside service of its own:
 popups, sign-ups, statistics, notifications and contacts all stay with Wix's own services described above. Popup
 images are loaded from the site's Wix media. If a popup's button or the step after a sign-up opens a link, the visitor
 is taken to the address the site owner chose. On the app's own demo pages only, a demo panel script is loaded from
