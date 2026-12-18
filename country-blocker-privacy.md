@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Country Blocker & IP Blocker"
 app: "Country Blocker & IP Blocker"
-updated: 16 December 2026
+updated: 18 December 2026
 changes:
+  - "18 December 2026 — the anonymous counts and the help form start on 28 December 2026 (not 27 December), so that they come a full 14 days after they were announced here on 14 December."
   - "16 December 2026 — the owner's devices keep up to four pass tokens (`cb-passes`) so links opened one after another all keep working; the dashboard shows the owner their own network address (not stored) to warn before an IP list would block them (sections 3 and 4)."
   - "14 December 2026 — from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps, announced this on 12 December 2026). Visitors' information is not affected."
   - "12 December 2026 — first version."
@@ -51,7 +52,7 @@ On the site owner's own devices, `localStorage` key `cb-pass` holds the owner's 
 private pass link, so their own visits are never blocked (`cb-pass2` and `cb-passes` keep up to four earlier tokens,
 so several links opened one after another all keep working); making a new link in the dashboard makes the old tokens
 useless. On a shared free-site address the keys start with the site's folder name. In the site owner's dashboard,
-`localStorage` remembers whether a short review request and a plan offer were already shown. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+`localStorage` remembers whether a short review request and a plan offer were already shown. From 28 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
@@ -60,7 +61,7 @@ country comes from Wix's network, and the cloud-server ranges are the lists the 
 the app itself. If the site owner sets an address to send visitors to, those visitors go to that address, which is
 chosen by the owner and not controlled by us.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 28 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

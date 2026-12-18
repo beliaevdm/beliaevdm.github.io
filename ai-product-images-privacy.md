@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — AI Product Images & Photos"
 app: "AI Product Images & Photos"
-updated: 14 December 2026
+updated: 18 December 2026
 changes:
+  - "18 December 2026 — the anonymous counts and the help form start on 28 December 2026 (not 27 December), so that they come a full 14 days after they were announced here on 14 December."
   - "14 December 2026 — from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps, announced this on 12 December 2026). Visitors' information is not affected."
   - "12 December 2026 — first version."
 ---
@@ -40,7 +41,7 @@ credits).
 The app **does not set any cookies**. In the site owner's browser, the dashboard keeps: in Cache Storage, the
 background-removal model and its runtime files (so they are downloaded once); in `sessionStorage`, the list of a bulk
 run in progress (so a reload can resume it); in `localStorage`, whether a review request and an upgrade note were
-already shown. A browser setting `shotwise-debug` only turns on timing lines in the console, for support. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+already shown. A browser setting `shotwise-debug` only turns on timing lines in the console, for support. From 28 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
@@ -49,7 +50,7 @@ background-removal model (BiRefNet, open source) from **Hugging Face** and the O
 each checked against a fixed checksum; these downloads carry no store data. AI backdrops are made through **Wix's AI
 models API** (run by **Runware**) as described above. Everything else stays inside Wix.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 28 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 
