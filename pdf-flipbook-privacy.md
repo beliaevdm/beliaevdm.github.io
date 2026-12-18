@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Folio: PDF Viewer & Flipbook"
 app: "Folio: PDF Viewer & Flipbook"
-updated: 30 November 2026
+updated: 18 December 2026
 changes:
+  - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "30 November 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -31,9 +32,13 @@ the document name.
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the
 document's settings for faster loading (cleared when the tab is closed), and `localStorage` to remember that the
 visitor already left an email for a document, so the form is not shown again. In the site owner's dashboard,
-`localStorage` remembers whether a short review request was already shown.
+`localStorage` remembers whether a short review request was already shown. From 2 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
+
+**Our own server (from 2 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
+form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
+in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 The app uses **no analytics, tracking or advertising services** of its own. The viewer's code and its font and
 character data load from the app's own address on Wix. A PDF linked from another website is downloaded by the
