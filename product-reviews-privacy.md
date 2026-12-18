@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Ratewell: Product Reviews"
 app: "Ratewell: Product Reviews"
-updated: 2 December 2026
+updated: 18 December 2026
 changes:
+  - "18 December 2026 — photos a visitor uploaded but never sent with a review are now deleted after about a day (section 6). Announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panels in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not otherwise affected."
   - "2 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -34,18 +35,24 @@ keyed one-way code of the email address only.
 The app **does not set any cookies**. In the visitor's browser, `sessionStorage` keeps a copy of the product's review
 summary and first page of reviews for the current browser session, so the page shows them at once on the next visit
 in that session. In the site owner's dashboard, `localStorage` remembers whether a short review request for this app
-was already shown.
+was already shown. From 2 January 2027 the dashboard and the editor's settings panels also keep in `localStorage` which
+anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own and sends no data outside Wix. Photos are
+**Our own server (from 2 January 2027):** the site owner's dashboard and the settings panels in the editor send anonymous
+counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent
+and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+
+The app uses **no analytics, tracking or advertising services** of its own and sends no visitor data outside Wix. Photos are
 uploaded from the visitor's browser straight to the site's Wix Media Manager and shown from Wix's image servers.
 Review-request emails and owner notifications are sent by Wix.
 
 ## 6. How long data is kept, and how to delete it
 
 Reviews, replies and photos stay until the site owner deletes them in the app's dashboard (Reviews tab); deleting a
-review also deletes its photos for good, unless another review shows the same photo. Changing plans never deletes or
+review also deletes its photos for good, unless another review shows the same photo. A photo uploaded but never sent
+with a review is deleted after about a day. Changing plans never deletes or
 hides reviews. The review-request log and the opt-out list stay with the site's data until the app is removed; the
 spam-limit codes of photo uploads are cleared the next day. A visitor who wants their review removed can ask the site
 owner, who can delete it at once. The site owner can export every review to a CSV file at any time, for example
