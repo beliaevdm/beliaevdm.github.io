@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Text Animation: Scrolling Text"
 app: "Text Animation: Scrolling Text"
-updated: 9 December 2026
+updated: 18 December 2026
 changes:
+  - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."
   - "9 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -23,11 +24,19 @@ a strip, clicking a link) is sent anywhere by the app.
 
 The app **does not set any cookies**. In the visitor's browser it uses `localStorage` to keep the site's plan answer
 for 12 hours, so a repeat view shows the same look at once; it holds no information about the visitor. In the site
-owner's dashboard, `localStorage` remembers whether a short review request was already shown.
+owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 2 January 2027 the
+dashboard and the editor's settings panel also keep in `localStorage` which anonymous counts were already sent today
+(event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own. Fonts chosen from the site's theme or from
+The app uses **no analytics, tracking or advertising services** of its own.
+
+**Our own server (from 2 January 2027):** the site owner's dashboard and the settings panel in the editor send anonymous
+counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent
+and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+
+Fonts chosen from the site's theme or from
 Wix fonts load from Wix's servers, as for any text on a Wix site. A link the site owner adds to a word or a strip item
 opens only when a visitor clicks it.
 
