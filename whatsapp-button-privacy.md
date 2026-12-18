@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Wavo: WhatsApp Chat Button"
 app: "Wavo: WhatsApp Chat Button"
-updated: 2 December 2026
+updated: 18 December 2026
 changes:
+  - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "2 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -30,11 +31,18 @@ dashboard.
 The app **does not set any cookies**. In the visitor's browser it stores only `sessionStorage` key `wavo-g` — that
 the greeting bubble was already shown or closed in this browser tab, so it does not appear again on every page. It is
 removed when the tab is closed. On a shared free-site address the key starts with the site's folder name. In the site
-owner's dashboard, `localStorage` remembers whether a short review request was already shown.
+owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 2 January 2027 the dashboard also keeps
+in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own. When a visitor clicks to start a chat, the
+The app uses **no analytics, tracking or advertising services** of its own.
+
+**Our own server (from 2 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
+form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
+in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+
+When a visitor clicks to start a chat, the
 browser opens the service the site owner set up for that button — WhatsApp (`wa.me`, `web.whatsapp.com`), Telegram
 (`t.me`), Messenger (`m.me`), Instagram (`ig.me`), Viber, or the device's own phone, SMS or email app — with the
 owner's number or user name and the visitor's message. What happens there is governed by that service's own privacy
