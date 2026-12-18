@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — QuickFind: Site Search Box"
 app: "QuickFind: Site Search Box"
-updated: 22 November 2026
+updated: 18 December 2026
 changes:
+  - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."
   - "22 November 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -27,14 +28,16 @@ own browser and is not sent to us, stored or counted. Opening a result simply op
 The app **does not set any cookies**. In the visitor's browser it keeps a copy of the site's search index and of the
 search box settings in `localStorage` (keys starting with `site-search:`), so the search answers at once on the next
 visit; the copy holds only the site's public content and is replaced when the site changes. In the site owner's
-dashboard, `localStorage` remembers whether a short review request was already shown.
+dashboard, `localStorage` remembers whether a short review request was already shown. From 2 January 2027 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own and loads no outside fonts. Result images
+The app uses **no analytics, tracking or advertising services** and loads no outside fonts; apart from our own server described below, it contacts no outside service of its own. Result images
 are served by Wix. On sites on the free plan the search list shows a small "Powered by" line that links to the app's
 page on the Wix App Market; it opens only when the visitor clicks it. Links in the dashboard lead to the app's page on
 the Wix App Market.
+
+**Our own server (from 2 January 2027):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 
