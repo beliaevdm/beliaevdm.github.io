@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Before & After Photo Compare"
 app: "Before & After Photo Compare"
-updated: 31 October 2026
+updated: 18 December 2026
 changes:
+  - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
 ## 3. Information the app processes
@@ -18,9 +19,11 @@ browser.
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. In the visitor's browser the widget uses `sessionStorage` to keep a copy of the comparison for faster
-loading; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown.
+loading; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 2 January 2027 the dashboard and the editor's settings panel also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
+
+**Our own server (from 2 January 2027):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 The app uses **no analytics, tracking or advertising services** of its own. Photos load from the site's own Wix media or from the https addresses the site owner entered. The
 sample comparison shown the first time the app is opened uses two illustrations hosted on GitHub Pages; it is shown
