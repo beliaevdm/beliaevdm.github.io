@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Formwise: Contact Form Builder"
 app: "Formwise: Contact Form Builder"
-updated: 2 December 2026
+updated: 18 December 2026
 changes:
+  - "18 December 2026 — campaign tags (when the site owner turns them on) now also come from the page of this site where the visitor arrived, when the form's own page has none (section 3). Announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not otherwise affected."
   - "2 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -15,7 +16,8 @@ collections; notification addresses and the confirmation text are never sent to 
 **Submissions (sent by visitors):** the answers the visitor gives to the site owner's questions — which may include a
 name, email address, phone number, message, dates, numbers and choices, only as the site owner asks for them — the
 address of the page the form was sent from and, if the site owner turns it on, the campaign tags (`utm_source`,
-`utm_medium`, `utm_campaign`, `utm_term`, `utm_content`) of that page address. Stored in the site's Wix collection and
+`utm_medium`, `utm_campaign`, `utm_term`, `utm_content`) of that page address — or, when it has none, of the address of
+the page of this same site where the visitor arrived (never another website's address). Stored in the site's Wix collection and
 shown only to the site owner in the app dashboard.
 
 **Files (only if the site owner adds a file question):** photos, PDF and Word files the visitor attaches (up to 10 MB
@@ -45,11 +47,18 @@ dashboard and Wix Owner app.
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the form (its
 questions and design, no answers) for faster loading; it is cleared when the tab is closed. In the site owner's
-dashboard, `localStorage` remembers whether a short review request was already shown.
+dashboard, `localStorage` remembers whether a short review request was already shown. From 2 January 2027 the
+dashboard and the editor's settings panel also keep in `localStorage` which anonymous counts were already sent today
+(event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** and contacts no outside service of its own: forms,
+**Our own server (from 2 January 2027):** the site owner's dashboard and the settings panel in the editor send anonymous
+counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent
+and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+
+The app uses **no analytics, tracking or advertising services** and, apart from that server, contacts no outside service
+of its own: forms,
 submissions, files, emails, contacts and notifications all stay with Wix's own services described above. A
 "Made with Formwise" link on the free plan leads to the app's page on the Wix App Market. If the site owner chooses
 to open a page after sending, the visitor is taken to that page.
