@@ -4,7 +4,6 @@ title: "Privacy Policy — Quiz Maker: Trivia Quizzes"
 app: "Quiz Maker: Trivia Quizzes"
 updated: 19 December 2026
 changes:
-  - "19 December 2026 — the quiz also keeps in the visitor's `sessionStorage` whether the site is set up in several languages, so it opens in the page's language (no visitor data, nothing is sent to us)."
   - "19 December 2026 — announced 14 days ahead: from 3 January 2027 each new lead also keeps how the visitor reached the quiz: the page address (without its query), campaign tags (UTM), the referring site's name and whether the visit came from an ad click. The site owner sees it on the Business plan."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
@@ -43,7 +42,7 @@ personal data.
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the quiz for faster loading and to
-count a view only once per session, and (from 19 December 2026) whether the site is set up in several languages, so the quiz is shown in the language of the page; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only). From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+count a view only once per session; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only). From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
