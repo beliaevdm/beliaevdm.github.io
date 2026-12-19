@@ -33,7 +33,7 @@ contains no member information.
 poll):** each vote is stored with the member's Wix member ID, and the name and login email that the member's own
 browser reports for the logged-in member. The poll tells members "Your name is recorded with your vote" above the
 vote form, before they vote. Only the site owner sees this, in the app's dashboard and in the vote log they can
-download (CSV). Votes cast while the setting is off stay anonymous.
+download (CSV). Votes cast while the setting is off, without the notice on screen, or after the site leaves the Business plan stay anonymous.
 
 **Email addresses (only if the site owner turns on email collection):** a visitor may enter an email address with
 their vote. It is stored in the site's Wix collection and shown only to the site owner, who can export it. To limit
