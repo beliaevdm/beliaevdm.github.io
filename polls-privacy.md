@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Poll Maker: Voting & Ratings"
 app: "Poll Maker: Voting & Ratings"
-updated: 12 December 2026
+updated: 19 December 2026
 changes:
+  - "19 December 2026 — announced 14 days ahead: from 3 January 2027, on sites with the Business plan, (1) a members-only poll can keep the member who voted with each vote, if the site owner turns on \"Record who voted\" — members are told so above the vote form; (2) each vote is reported as an event to the Google Analytics, Meta Pixel or Google Tag Manager the site owner connected in Wix. Other plans and other polls are not affected."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
   - "4 December 2026 — the number of email addresses one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for a short time and is not stored."
@@ -28,6 +29,12 @@ site member and, if the site owner limits a poll to members with certain badges,
 allow one vote per member it stores a keyed one-way hash of the member's ID and the poll's ID; the ballot itself
 contains no member information.
 
+**Record who voted (from 3 January 2027; Business plan, only if the site owner turns it on for a members-only
+poll):** each vote is stored with the member's Wix member ID, and the name and login email that the member's own
+browser reports for the logged-in member. The poll tells members "Your name is recorded with your vote" above the
+vote form, before they vote. Only the site owner sees this, in the app's dashboard and in the vote log they can
+download (CSV). Votes cast while the setting is off stay anonymous.
+
 **Email addresses (only if the site owner turns on email collection):** a visitor may enter an email address with
 their vote. It is stored in the site's Wix collection and shown only to the site owner, who can export it. To limit
 repeated submissions, the visitor's network address is also kept in the server's memory for a short time; the
@@ -47,7 +54,15 @@ a device where they already voted; the token leaves the device only as part of a
 
 ## 5. Third-party services
 
-The app uses **no third-party analytics, tracking or advertising services**. If the site owner picks a Google font for a poll, visitors' browsers load it from Google Fonts
+The app uses **no third-party analytics, tracking or advertising services** of its own.
+
+**The site's own analytics (from 3 January 2027; Business plan):** when a vote is counted, the poll reports an event
+(category "Poll", action "Vote", the poll's question) through Wix's analytics interface to the analytics and
+advertising tools the site owner connected in Wix Marketing Integrations — Google Analytics, Meta Pixel or Google
+Tag Manager. The event contains no name, email or answer; those tools work under the site owner's account and
+cookie consent settings and their own privacy policies. If no such tool is connected, nothing is sent.
+
+If the site owner picks a Google font for a poll, visitors' browsers load it from Google Fonts
 (`fonts.googleapis.com`, `fonts.gstatic.com`), which receives the visitor's network address as with any web request
 ([Google Privacy Policy](https://policies.google.com/privacy)). Without a Google font, no request goes to Google.
 The optional webhook (section 3) sends data to the service the site owner chose.
@@ -56,6 +71,7 @@ The optional webhook (section 3) sends data to the service the site owner chose.
 
 ## 6. How long data is kept, and how to delete it
 
-Polls, votes and email addresses stay in the site's Wix collections until the site owner deletes them. Deleting a
+Polls, votes (with the recorded member, where "Record who voted" was on) and email addresses stay in the site's Wix
+collections until the site owner deletes them. Deleting a
 poll in the dashboard also deletes its votes and email addresses; the site owner can also delete rows in the site's
 CMS.

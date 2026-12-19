@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Quiz Maker: Trivia Quizzes"
 app: "Quiz Maker: Trivia Quizzes"
-updated: 12 December 2026
+updated: 19 December 2026
 changes:
+  - "19 December 2026 — announced 14 days ahead: from 3 January 2027 each new lead also keeps how the visitor reached the quiz: the page address (without its query), campaign tags (UTM), the referring site's name and whether the visit came from an ad click. The site owner sees it on the Business plan."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
   - "4 December 2026 — the number of lead forms one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for a short time and is not stored."
@@ -20,7 +21,12 @@ is shown, the app's server is told only its position in the play (for example "q
 finishes, the answers are sent; both only update anonymous counters and are not stored with any identifier.
 
 **Leads (only if the site owner turns on the lead form):** the name and email address the visitor typed (only the
-fields the site owner asks for), the visitor's answers and result, which the app's server calculates from the quiz. The visitor's network address is used only in the server's
+fields the site owner asks for), the visitor's answers and result, which the app's server calculates from the quiz.
+From 3 January 2027 a lead also keeps how the visitor reached the quiz: the address of the page the quiz is on
+(without its query part), campaign tags in that address (`utm_source`, `utm_medium`, `utm_campaign`, `utm_term`,
+`utm_content`), the host name of the site that sent the visitor, and whether the address carried an ad click ID
+(only which network — Google, Meta, Microsoft or TikTok — never the ID itself). It is shown to the site owner on
+the Business plan. The visitor's network address is used only in the server's
 memory for a short time to limit repeated submissions; it is not stored.
 
 **Contacts:** the app adds the visitor's name and email address to the site owner's Wix Contacts so the lead
