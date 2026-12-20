@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Meme Maker: Meme Generator"
 app: "Meme Maker: Meme Generator"
-updated: 31 October 2026
+updated: 20 December 2026
 changes:
+  - "20 December 2026 — announced 14 days ahead: from 3 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
 ## 3. Information the app processes
@@ -25,9 +26,13 @@ template was used). They contain no personal data and no meme content.
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the generator for faster loading, to
 count a view only once per session and to remember that the visitor already left an email in this session; it is
-cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown.
+cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown. From 3 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
+
+**Our own server (from 3 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
+form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
+in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
 The app uses **no analytics, tracking or advertising services** of its own. Its fonts are bundled, not loaded from font services. Template images load from the addresses the
 site owner chose, usually the site's own Wix media. When a visitor taps Share, their device's own share sheet opens;

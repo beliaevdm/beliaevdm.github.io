@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Shopwise Upsell & Trust Badges"
 app: "Shopwise Upsell & Trust Badges"
-updated: 5 December 2026
+updated: 20 December 2026
 changes:
+  - "20 December 2026 — announced 14 days ahead: from 3 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "5 December 2026 — version 1.28: the visitor's browser keeps a copy of the store's Shopwise settings and of the offers of the last 12 products the visitor opened, so a repeat view shows them at once; nothing new is sent to or stored by the app."
   - "4 December 2026 — version 2.3: Buy X get Y offers and the free gift for a cart amount (the ids of the products in a visitor's cart and how many of each go with the request for the cart's offers; they are not stored). Version 2.2: on multilingual sites the page's language code goes with the app's requests."
   - "3 December 2026 — version 2.1: recently viewed products (kept in the visitor's browser), the tab reminder, the results report of what Shopwise brought in (order totals and discounts), the store language for first-run texts."
@@ -55,11 +56,15 @@ settings for this store and of the offers of the last 12 products the visitor op
 once, and each copy is used for at most an hour and is replaced by the store's fresh answer on every view. These
 copies hold only what the store shows to every visitor. The tab reminder changes only the browser
 tab's title while the visitor is on another tab and stores nothing. In the site owner's
-dashboard, `localStorage` remembers whether a short review request for this app was already shown.
+dashboard, `localStorage` remembers whether a short review request for this app was already shown. From 3 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** of its own and sends no data outside Wix. Product
+**Our own server (from 3 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
+form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
+in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+
+The app uses **no analytics, tracking or advertising services** of its own and sends no visitor or store data outside Wix. Product
 pictures are shown from Wix's image servers. Discounts are applied by the store's own checkout.
 
 ## 6. How long data is kept, and how to delete it

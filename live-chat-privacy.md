@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Live Chat & Chatbot: Chatwell"
 app: "Live Chat & Chatbot: Chatwell"
-updated: 8 December 2026
+updated: 20 December 2026
 changes:
+  - "20 December 2026 — announced 14 days ahead: from 3 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "8 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -47,11 +48,15 @@ to keep the visitor's chat id, its key, when the chat was last active and read, 
 answered, so the conversation continues on every page
 and after a reload; and `sessionStorage` to remember, for the open tab, that the greeting bubble was closed. If the
 browser blocks storage, the app keeps these in memory for the page only. In the site owner's dashboard,
-`localStorage` remembers whether a short review request was already shown.
+`localStorage` remembers whether a short review request was already shown. From 3 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
-The app uses **no analytics, tracking or advertising services** and contacts no outside service of its own: chats,
+**Our own server (from 3 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
+form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
+in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+
+The app uses **no analytics, tracking or advertising services** and contacts no outside service of its own for visitors' data: chats,
 emails, Inbox copies, contacts and AI answers all stay with Wix's own services described above. If the site owner
 enters an avatar image address, visitors' browsers load the image from that address. Links the site owner or a
 visitor writes in a message are shown as links and open only when clicked.
