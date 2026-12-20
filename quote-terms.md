@@ -5,7 +5,7 @@ title: Terms of Service — Instant Quote Calculator
 
 # Terms of Service — Instant Quote Calculator
 
-_Last updated: October 2026_
+_Last updated: December 2026_
 
 ---
 
@@ -43,6 +43,11 @@ is binding. You must:
 - have a lawful basis for collecting and processing visitors' details;
 - disclose the collection in your own site's privacy policy;
 - honour data-subject requests using the delete tools in the dashboard and in Wix.
+
+**Payments.** If you add a payment button, it opens your own payment page (for example your PayPal.me page). We never
+take, hold, process or refund payments, and we are not a party to any sale between you and your customers: the payment,
+its amount, refunds and disputes are between you, your customer and the payment provider you chose. You are responsible
+for the payment link you enter and for the amount you ask for.
 
 You may not use the App for unlawful purposes, to collect data from children in violation of
 applicable law, or to send unsolicited messages to the people who contacted you.

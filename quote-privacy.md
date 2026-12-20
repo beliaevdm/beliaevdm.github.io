@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Instant Quote Calculator"
 app: "Instant Quote Calculator"
-updated: 12 December 2026
+updated: 20 December 2026
 changes:
+  - "20 December 2026 (version 10.34) — the site owner can add a \"Pay online\" button to the thank-you screen and the visitor's copy of the estimate, which opens the site owner's own payment page (their PayPal.me page or another link they enter) with the amount to pay. The request stores that amount. The app sends no personal data to that page (the address carries only the amount), takes no payments and sees none; the payment is between the visitor and the site owner. The dashboard's server also reads a public file on our website to tell the site owner when a newer version of the app exists (nothing about the site is sent). No new personal data and no new recipient."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
   - "4 December 2026 (version 10.16) — the number of quote requests one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for a short time and is not stored."
@@ -43,6 +44,13 @@ their own), each request — contact details, answers and price breakdown — is
 Wix's email service, with replies going to the visitor. If the site owner enters a webhook address, each request is
 also sent to that address; the site owner chooses that service and is responsible for it.
 
+**Online payment (only if the site owner turns it on, Premium):** after a request is sent, the thank-you screen and the
+visitor's copy of the estimate show a button to the site owner's own payment page (their PayPal.me page or another
+link the site owner entered), with the amount the site owner chose (the full estimate, a percentage or a fixed sum).
+The page opens only if the visitor clicks it; its address carries the amount and currency, nothing about the visitor.
+The request stores the amount the visitor was asked to pay, and the webhook (if set) receives it. The app does not
+take, process or see the payment.
+
 **Usage counts:** anonymous counters per calculator and day (views, starts, prices shown, requests sent and the sum
 of quoted totals). They contain no personal data.
 
@@ -56,7 +64,7 @@ to count a visit only once per session; it is cleared when the tab is closed. In
 The app uses **no third-party analytics, tracking or advertising services**. If the site itself already uses Google Tag Manager, Google Analytics or a Meta Pixel, the calculator
 passes them events about its own use (started, price shown, request sent) inside the visitor's browser; it loads
 none of these services itself, and the site owner's settings for them apply. The optional webhook (section 3) sends
-data to the service the site owner chose. The app takes no payments.
+data to the service the site owner chose. The app takes no payments: the optional payment button (section 3) only opens the site owner's own payment page, whose provider the site owner chose and is responsible for. The dashboard's server reads one public file on our website (beliaevdm.github.io) to learn the newest version of the app; it sends nothing about the site or its owner.
 
 **Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
 
