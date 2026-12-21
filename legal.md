@@ -47,5 +47,6 @@ them; each app's policy adds what that app handles.
 | AI Product Images & Photos | [Privacy](ai-product-images-privacy) | [Terms](ai-product-images-terms) |
 | AI Blog Writer: SEO Posts | [Privacy](ai-blog-writer-privacy) | [Terms](ai-blog-writer-terms) |
 | Payment Button: PayPal, Stripe | [Privacy](payment-button-privacy) | [Terms](payment-button-terms) |
+| Timeline & Company History | [Privacy](timeline-privacy) | [Terms](timeline-terms) |
 
 Contact: bieliaiev.d@gmail.com
