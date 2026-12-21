@@ -49,3 +49,4 @@ policy:
 - [Country Blocker & IP Blocker](country-blocker-privacy)
 - [AI Product Images & Photos](ai-product-images-privacy)
 - [AI Blog Writer: SEO Posts](ai-blog-writer-privacy)
+- [Payment Button: PayPal, Stripe](payment-button-privacy)
