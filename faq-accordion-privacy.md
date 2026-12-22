@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — FAQ Accordion & Help Center"
 app: "FAQ Accordion & Help Center"
-updated: 12 December 2026
+updated: 22 December 2026
 changes:
+  - "22 December 2026 — the site owner can put a YouTube or Vimeo video in an answer. Nothing is loaded from YouTube or Vimeo until the visitor presses Play. The dashboard also writes a request the site owner can copy into an AI chat of their choice; the app itself sends nothing to any AI service."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
   - "3 December 2026 — two features the site owner can switch on (both off by default): an “Ask us” form, where a visitor can send a question the FAQ does not answer and, if they wish, an email address for the reply (kept in the site's own collection, shown only to the site owner, removed when the owner deletes it or 120 days after it is handled); and “Was this helpful? Yes / No” under answers, counted anonymously like the other FAQ Insights."
@@ -43,7 +44,18 @@ In the site owner's dashboard, `localStorage` remembers whether a short review r
 
 The app uses **no third-party analytics, tracking or advertising services** — FAQ Insights are counted by the app itself and stored
 only in the site's own collection; they are shown only to the site owner. From visitors' browsers it loads only images the site owner puts in answers; links open only when a
-visitor clicks them. The widget adds FAQ structured data (schema.org) so that search engines can read the questions
+visitor clicks them.
+
+**Videos in answers (only if the site owner adds one):** the visitor first sees a plain Play button, and until they press it
+nothing is requested from the video service. After Play, the visitor's browser loads the player directly from YouTube
+(its `youtube-nocookie.com` address) or Vimeo (with its "do not track" setting), and that service receives the visitor's network address and
+may use its own cookies or storage under its own privacy policy ([Google](https://policies.google.com/privacy),
+[Vimeo](https://vimeo.com/privacy)).
+
+**AI chat (dashboard only):** the app writes a request from what the site owner typed about their business. The site
+owner copies it into an AI chat of their choice and pastes the answer back. The app sends nothing to an AI service.
+
+The widget adds FAQ structured data (schema.org) so that search engines can read the questions
 and answers already shown on the page.
 
 **Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
