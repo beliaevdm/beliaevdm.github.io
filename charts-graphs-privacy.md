@@ -17,7 +17,7 @@ that the first-run example chart was already created.
 **CMS collections of the site:** if the site owner connects a chart to one of the site's collections, the app reads
 the names of the site's collections and their fields, and then the items of the chosen collection. It only reads:
 nothing in the collection is changed. It stores, and visitors receive, the labels and numbers of the chart that come
-out of the two or more fields the owner chose, and nothing else of the items. If the chosen fields hold personal data
+out of the fields the owner chose, and nothing else of the items. If the chosen fields hold personal data
 (for example names as labels), these become visible on the page: the owner decides whether they may be public, and the
 dashboard says so when visitors cannot open the collection themselves. With automatic updates the app reads the
 collection again every hour or every day, when a visitor opens a page with the chart.
