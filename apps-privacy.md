@@ -15,7 +15,7 @@ policy:
 - [Accessibility Widget](privacy-policy)
 - [Poll Maker: Voting & Ratings](polls-privacy)
 - [Pricing & Comparison Tables](pricing-tables-privacy)
-- [Instant Quote Calculator](quote-privacy)
+- [Quote Calculator & Estimates](quote-privacy)
 - [Quiz Maker: Trivia Quizzes](quiz-privacy)
 - [Meme Maker: Meme Generator](meme-privacy)
 - [Launch Countdown Timer](countdown-privacy)
