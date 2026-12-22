@@ -12,7 +12,7 @@ them; each app's policy adds what that app handles.
 | Accessibility Widget | [Privacy](privacy-policy) | [Terms](terms-of-service) |
 | Poll Maker: Voting & Ratings | [Privacy](polls-privacy) | [Terms](polls-terms) |
 | Pricing & Comparison Tables | [Privacy](pricing-tables-privacy) | [Terms](pricing-tables-terms) |
-| Instant Quote Calculator | [Privacy](quote-privacy) | [Terms](quote-terms) |
+| Quote Calculator & Estimates | [Privacy](quote-privacy) | [Terms](quote-terms) |
 | Quiz Maker: Trivia Quizzes | [Privacy](quiz-privacy) | [Terms](quiz-terms) |
 | Meme Maker: Meme Generator | [Privacy](meme-privacy) | [Terms](meme-terms) |
 | Launch Countdown Timer | [Privacy](countdown-privacy) | [Terms](countdown-terms) |

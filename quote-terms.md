@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Instant Quote Calculator
+title: Terms of Service — Quote Calculator & Estimates
 ---
 
-# Terms of Service — Instant Quote Calculator
+# Terms of Service — Quote Calculator & Estimates
 
 _Last updated: December 2026_
 
@@ -11,14 +11,14 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Instant Quote Calculator app ("the App") from the Wix App Market,
+By installing or using the Quote Calculator & Estimates app ("the App") from the Wix App Market,
 you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Instant Quote Calculator is a Wix App Market application that lets you build price
+Quote Calculator & Estimates is a Wix App Market application that lets you build price
 calculators, display them on your Wix website through a widget, collect quote requests from
 visitors, add them to your Wix contacts, view them with their price breakdown, and see basic
 usage counts. Some features are available only under a paid subscription.

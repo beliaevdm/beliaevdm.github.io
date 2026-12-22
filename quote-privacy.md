@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Instant Quote Calculator"
-app: "Instant Quote Calculator"
-updated: 20 December 2026
+title: "Privacy Policy — Quote Calculator & Estimates"
+app: "Quote Calculator & Estimates"
+updated: 22 December 2026
 changes:
+  - "22 December 2026 (version 10.39) — a request now carries a random number made in the visitor's browser, so that a second try after a lost connection is not stored twice, and the request notes when the webhook or the email to the site owner did not go through, so that the owner can see it. The number says nothing about the visitor. Section 4 also names two small settings the dashboard remembers. No new personal data and no new recipient. The app is now called Quote Calculator & Estimates (it was Instant Quote Calculator)."
   - "20 December 2026 (version 10.34) — the site owner can add a \"Pay online\" button to the thank-you screen and the visitor's copy of the estimate, which opens the site owner's own payment page (their PayPal.me page or another link they enter) with the amount to pay. The request stores that amount. The app sends no personal data to that page (the address carries only the amount), takes no payments and sees none; the payment is between the visitor and the site owner. The dashboard's server also reads a public file on our website to tell the site owner when a newer version of the app exists (nothing about the site is sent). No new personal data and no new recipient."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
@@ -24,7 +25,9 @@ and promo codes are never sent to visitors' browsers.
 fields the site owner asks for), the answers they chose and the price breakdown, which the app's server calculates
 from the site owner's settings (including a date the visitor picked and a promo code they applied). The visitor's
 browser also sends its calendar date, used only to price date-based options; it is not stored. The visitor's network address is used only in the server's
-memory for a short time to limit repeated submissions; it is not stored.
+memory for a short time to limit repeated submissions; it is not stored. Each request also carries a random number made
+in the browser for that one request (so a second try after a lost connection is not stored twice), and a note when the
+webhook or the email to the site owner did not go through.
 
 **Photos and PDFs (only if the site owner turns it on):** files the visitor chooses to attach (images or PDF, up to
 10 MB each) are uploaded from the visitor's browser straight to the site's Wix Media Manager, into a private folder
@@ -57,7 +60,7 @@ of quoted totals). They contain no personal data.
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the calculator for faster loading and
-to count a visit only once per session; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only). From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+to count a visit only once per session; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers the chosen "no reply after" number of days, whether the offer to translate a calculator was declined, whether the sample content was already added and whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only). From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
