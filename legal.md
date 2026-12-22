@@ -49,5 +49,6 @@ them; each app's policy adds what that app handles.
 | Payment Button: PayPal, Stripe | [Privacy](payment-button-privacy) | [Terms](payment-button-terms) |
 | Timeline & Company History | [Privacy](timeline-privacy) | [Terms](timeline-terms) |
 | Affiliate Program & Partners | [Privacy](affiliate-program-privacy) | [Terms](affiliate-program-terms) |
+| Pie Chart, Bar Chart & Graphs | [Privacy](charts-graphs-privacy) | [Terms](charts-graphs-terms) |
 
 Contact: bieliaiev.d@gmail.com

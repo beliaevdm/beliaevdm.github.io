@@ -52,3 +52,4 @@ policy:
 - [Payment Button: PayPal, Stripe](payment-button-privacy)
 - [Timeline & Company History](timeline-privacy)
 - [Affiliate Program & Partners](affiliate-program-privacy)
+- [Pie Chart, Bar Chart & Graphs](charts-graphs-privacy)

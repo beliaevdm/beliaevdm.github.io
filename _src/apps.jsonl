@@ -37,3 +37,4 @@
 {"app": "ai-blog-writer", "id": "886e156d-0fa5-4337-b93e-d9bef04e02ec", "name": "AI Blog Writer: SEO Posts", "icon": "https://beliaevdm.github.io/apps/ai-blog-writer/img/app-icon.png", "teaser": "Write SEO blog posts with AI, from topic to post"}
 {"app": "payment-button", "id": "7c25b32d-b3ed-4127-bb22-71d8b656f0f4", "name": "Payment Button: PayPal, Stripe", "icon": "https://beliaevdm.github.io/apps/payment-button/img/app-icon.png", "teaser": "Pay and donate buttons with the amount filled in"}
 {"app": "timeline", "id": "0ae1a344-dfb6-47b0-8304-5a9b477bf983", "name": "Timeline & Company History", "icon": "https://beliaevdm.github.io/apps/timeline/img/app-icon.png", "teaser": "History, milestones and roadmaps on a timeline"}
+{"app": "charts-graphs", "id": "59fc6ee7-2815-4824-be07-72da7cf5dd0f", "name": "Pie Chart, Bar Chart & Graphs", "icon": "https://beliaevdm.github.io/apps/charts-graphs/img/app-icon.png", "teaser": "Charts and graphs from a table or your CMS"}
