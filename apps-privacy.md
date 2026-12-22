@@ -51,3 +51,4 @@ policy:
 - [AI Blog Writer: SEO Posts](ai-blog-writer-privacy)
 - [Payment Button: PayPal, Stripe](payment-button-privacy)
 - [Timeline & Company History](timeline-privacy)
+- [Affiliate Program & Partners](affiliate-program-privacy)
