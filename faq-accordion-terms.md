@@ -5,7 +5,7 @@ title: Terms of Service — FAQ Accordion
 
 # Terms of Service — FAQ Accordion
 
-_Last updated: October 2026_
+_Last updated: December 2026_
 
 ---
 
@@ -49,7 +49,7 @@ You may not reverse engineer, decompile, or attempt to extract the source code o
 
 **Free plan:** three live FAQs with up to 300 questions each, four layouts, eight themes, accent color, categories, search, links to single questions, structured data, eight interface languages, import and backups. A small "Made with FAQ Accordion" line is shown under the FAQ.
 
-**Premium plan:** unlimited live FAQs, two additional layouts, custom colors and fonts, a separate FAQ for each language of a multilingual site, and removal of the "Made with" line. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. If you return to the Free plan nothing is deleted. If plans change, existing subscribers keep access to what they already paid for.
+**Premium plan:** up to 200 live FAQs, two additional layouts, custom colors and fonts, the "Ask us" form for visitors' questions, a separate FAQ for each language of a multilingual site, and removal of the "Made with" line. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. If you return to the Free plan nothing is deleted. If plans change, existing subscribers keep access to what they already paid for.
 
 **Refunds:** subject to Wix's standard refund policy for App Market subscriptions.
 
