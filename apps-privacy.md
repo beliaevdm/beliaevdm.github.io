@@ -53,3 +53,4 @@ policy:
 - [Timeline & Company History](timeline-privacy)
 - [Affiliate Program & Partners](affiliate-program-privacy)
 - [Pie Chart, Bar Chart & Graphs](charts-graphs-privacy)
+- [Product Options & Price Add-On](product-options-privacy)

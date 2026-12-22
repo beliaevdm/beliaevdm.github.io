@@ -50,5 +50,6 @@ them; each app's policy adds what that app handles.
 | Timeline & Company History | [Privacy](timeline-privacy) | [Terms](timeline-terms) |
 | Affiliate Program & Partners | [Privacy](affiliate-program-privacy) | [Terms](affiliate-program-terms) |
 | Pie Chart, Bar Chart & Graphs | [Privacy](charts-graphs-privacy) | [Terms](charts-graphs-terms) |
+| Product Options & Price Add-On | [Privacy](product-options-privacy) | [Terms](product-options-terms) |
 
 Contact: bieliaiev.d@gmail.com
