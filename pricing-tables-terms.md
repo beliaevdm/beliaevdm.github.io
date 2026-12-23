@@ -1,23 +1,23 @@
 ---
 layout: default
-title: Terms of Service — Pricing & Comparison Tables
+title: Terms of Service — Pricing Table & Comparison
 ---
 
-# Terms of Service — Pricing & Comparison Tables
+# Terms of Service — Pricing Table & Comparison
 
-_Last updated: October 2026_
+_Last updated: 23 December 2026_
 
 ---
 
 ## 1. Acceptance of Terms
 
-By installing or using the Pricing & Comparison Tables app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Pricing Table & Comparison app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Pricing & Comparison Tables is a Wix App Market application that lets you build pricing cards and comparison grids — from templates or from scratch — and display them on your Wix website through a widget. Some features are available only under a paid subscription.
+Pricing Table & Comparison is a Wix App Market application that lets you build pricing cards and comparison grids — from templates or from scratch — and display them on your Wix website through a widget. Some features are available only under a paid subscription.
 
 ---
 
@@ -47,9 +47,9 @@ You may not reverse engineer, decompile, or attempt to extract the source code o
 
 ## 6. Free and Paid Plans
 
-**Free plan:** one live table with up to three plans and eight rows (archived tables are not limited), pricing cards and comparison grids, all templates, the monthly / yearly switch, section headings, light and dark styles, seven accent colours, structured data, and the total number of button clicks. A small "Made with Pricing & Comparison Tables" line is shown under the table.
+**Free plan:** one live table with up to three plans and eight rows (archived tables are not limited), pricing cards and comparison grids, all templates, pasting a price list, the monthly / yearly switch, section headings, explanations of rows, light and dark styles, seven accent colours, structured data, and the total number of button clicks. A small "Made with Pricing Table & Comparison" line is shown under the table.
 
-**Premium plan:** unlimited live tables, plans and rows, any accent colour and Google Fonts, a separate table for each language of a multilingual site, button clicks per plan, and removal of the "Made with" line. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. If you return to the Free plan nothing is deleted and tables made on Premium stay editable. If plans change, existing subscribers keep access to what they already paid for.
+**Premium plan:** more than one live table, up to 24 plans and 400 rows in a table, any accent colour and Google Fonts, a separate table for each language of a multilingual site, button clicks per plan, and removal of the "Made with" line. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. If you return to the Free plan nothing is deleted and tables made on Premium stay editable. If plans change, existing subscribers keep access to what they already paid for.
 
 **Refunds:** subject to Wix's standard refund policy for App Market subscriptions.
 
