@@ -1,23 +1,23 @@
 ---
 layout: default
-title: Terms of Service — Launch Countdown
+title: Terms of Service — Countdown Timer & Coming Soon
 ---
 
-# Terms of Service — Launch Countdown
+# Terms of Service — Countdown Timer & Coming Soon
 
-_Last updated: October 2026_
+_Last updated: December 2026_
 
 ---
 
 ## 1. Acceptance of Terms
 
-By installing or using the Launch Countdown app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Countdown Timer & Coming Soon app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Launch Countdown is a Wix App Market application that lets you set up countdown timers for launches, product drops, sales and events, display them on your Wix website through a widget, and choose what happens when the timer reaches zero. Some features are available only under a paid subscription.
+Countdown Timer & Coming Soon is a Wix App Market application that lets you set up countdown timers for launches, product drops, sales and events, display them on your Wix website through a widget, and choose what happens when the timer reaches zero. Some features are available only under a paid subscription.
 
 ---
 
@@ -47,9 +47,9 @@ You may not reverse engineer, decompile, or attempt to extract the source code o
 
 ## 6. Free and Paid Plans
 
-**Free plan:** one live countdown, fixed-date and visitor-local launch times, four themes, add to calendar, eight languages, and a message, count-up or hide at zero. A small "Powered by Launch Countdown" line is shown under the widget.
+**Free plan:** one live countdown or coming soon page, fixed-date and visitor-local launch times, the first 50 waitlist sign-ups, four themes, add to calendar, eight languages, and a message, count-up or hide at zero. A small "Powered by Countdown Timer" line is shown under the widget.
 
-**Premium plan:** more live countdowns, daily and personal (evergreen) timers, all themes, custom colors and background images, a sticky bar, confetti and redirects at zero, and removal of the "Powered by" line. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. If plans change, existing subscribers keep access to what they already paid for.
+**Premium plan:** up to 100 countdowns, up to 100,000 waitlist sign-ups, daily and personal (evergreen) timers, all themes, flip board digits, custom colors and background images, a sticky bar, confetti and redirects at zero, and removal of the "Powered by" line. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. If plans change, existing subscribers keep access to what they already paid for.
 
 **Refunds:** subject to Wix's standard refund policy for App Market subscriptions.
 

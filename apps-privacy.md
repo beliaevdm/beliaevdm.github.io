@@ -18,7 +18,7 @@ policy:
 - [Quote Calculator & Estimates](quote-privacy)
 - [Quiz Maker: Trivia Quizzes](quiz-privacy)
 - [Meme Maker: Meme Generator](meme-privacy)
-- [Launch Countdown Timer](countdown-privacy)
+- [Countdown Timer & Coming Soon](countdown-privacy)
 - [Testimonials Wall & Slider](testimonials-privacy)
 - [Property Listings & Search](property-listings-privacy)
 - [Data Tables & Sheet Sync](data-tables-privacy)

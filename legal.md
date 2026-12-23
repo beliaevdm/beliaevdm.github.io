@@ -15,7 +15,7 @@ them; each app's policy adds what that app handles.
 | Quote Calculator & Estimates | [Privacy](quote-privacy) | [Terms](quote-terms) |
 | Quiz Maker: Trivia Quizzes | [Privacy](quiz-privacy) | [Terms](quiz-terms) |
 | Meme Maker: Meme Generator | [Privacy](meme-privacy) | [Terms](meme-terms) |
-| Launch Countdown Timer | [Privacy](countdown-privacy) | [Terms](countdown-terms) |
+| Countdown Timer & Coming Soon | [Privacy](countdown-privacy) | [Terms](countdown-terms) |
 | Testimonials Wall & Slider | [Privacy](testimonials-privacy) | [Terms](testimonials-terms) |
 | Property Listings & Search | [Privacy](property-listings-privacy) | [Terms](property-listings-terms) |
 | Data Tables & Sheet Sync | [Privacy](data-tables-privacy) | [Terms](data-tables-terms) |
