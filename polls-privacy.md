@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Poll Maker: Voting & Ratings"
 app: "Poll Maker: Voting & Ratings"
-updated: 19 December 2026
+updated: 23 December 2026
 changes:
+  - "23 December 2026 — described the choice \"one vote per browser\" (for people who share one network), what the visitor's browser keeps for the visit when the answer to a vote was lost, and what the dashboard remembers for the presenter screen. No new information is collected or sent."
   - "19 December 2026 — announced 14 days ahead: from 3 January 2027, on sites with the Business plan, (1) a members-only poll can keep the member who voted with each vote, if the site owner turns on \"Record who voted\" — members are told so above the vote form; (2) each vote is reported as an event to the Google Analytics, Meta Pixel or Google Tag Manager the site owner connected in Wix. Other plans and other polls are not affected."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
@@ -22,7 +23,8 @@ Wix collections.
 only on the app's server. It is used only to stop the same person voting twice in the same poll; without the key it
 cannot be recomputed or turned back into an address, and it cannot be matched across polls. **The network address
 itself is never stored.** Votes cast before 31 October 2026 carry the earlier unkeyed hash of the address and the
-poll's ID.
+poll's ID. If the site owner chooses "one vote per browser" (for people who share one network), a repeat vote is recognised
+by the token only; the hash is still stored and is used again only if the owner changes the setting back.
 
 **Members-only polls (if the site owner chooses this):** the app asks Wix whether the visitor is logged in as a
 site member and, if the site owner limits a poll to members with certain badges, which badges the member holds. To
@@ -50,7 +52,7 @@ visitors.
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. It keeps the random vote token in the visitor's `localStorage` so a visitor is not asked to vote again on
-a device where they already voted; the token leaves the device only as part of a vote. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only). From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+a device where they already voted; the token leaves the device only as part of a vote. If a vote was sent and no answer came back, the visitor's choice is kept in `sessionStorage` until the vote is settled or the tab is closed, so that voting again is not counted twice. In the site owner's dashboard, `localStorage` remembers whether the sample content was already added and whether a short review request was already shown and when a note about the Premium plan was last shown or closed (dates only), and, for the presenter screen, the page address last used for the QR code of a poll and the poll's earlier results setting. From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
@@ -62,7 +64,7 @@ advertising tools the site owner connected in Wix Marketing Integrations — Goo
 Tag Manager. The event contains no name, email or answer; those tools work under the site owner's account and
 cookie consent settings and their own privacy policies. If no such tool is connected, nothing is sent.
 
-If the site owner picks a Google font for a poll, visitors' browsers load it from Google Fonts
+If the site owner picks a Google font for a poll, visitors' browsers (and the site owner's, in the dashboard preview) load it from Google Fonts
 (`fonts.googleapis.com`, `fonts.gstatic.com`), which receives the visitor's network address as with any web request
 ([Google Privacy Policy](https://policies.google.com/privacy)). Without a Google font, no request goes to Google.
 The optional webhook (section 3) sends data to the service the site owner chose.
