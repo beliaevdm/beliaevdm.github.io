@@ -5,7 +5,7 @@ title: Terms of Service — Testimonials Wall
 
 # Terms of Service — Testimonials Wall
 
-_Last updated: October 2026_
+_Last updated: December 2026_
 
 ---
 
@@ -50,7 +50,7 @@ You may not reverse engineer, decompile, or attempt to extract the source code o
 
 **Free plan:** one live wall showing up to 12 testimonials, grid, carousel and list layouts, three themes, the collect form, spreadsheet import and a rating summary. A small "Powered by Testimonials Wall" line is shown under the widget.
 
-**Premium plan:** unlimited live walls, up to 200 testimonials per wall, masonry, moving ticker and spotlight layouts, all themes, custom colors and fonts, and removal of the "Powered by" line. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. If plans change, existing subscribers keep access to what they already paid for.
+**Premium plan:** up to 50 live walls, up to 200 testimonials per wall, masonry, moving ticker and spotlight layouts, all themes, custom colors and fonts, and removal of the "Powered by" line. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. If plans change, existing subscribers keep access to what they already paid for.
 
 **Refunds:** subject to Wix's standard refund policy for App Market subscriptions.
 
