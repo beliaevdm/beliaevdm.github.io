@@ -29,7 +29,7 @@ policy:
 - [No Copy: Disable Right Click](content-protection-privacy)
 - [Age Check: Age Verification](age-verification-privacy)
 - [Wavo: WhatsApp Chat Button](whatsapp-button-privacy)
-- [Stats Up: Number Counter](number-counter-privacy)
+- [Number Counter &#124; Stats Up](number-counter-privacy)
 - [Crumb: Cookie Consent & CCPA](cookie-consent-privacy)
 - [Logo Carousel & Client Logos](logo-carousel-privacy)
 - [QuickFind: Site Search Box](site-search-privacy)

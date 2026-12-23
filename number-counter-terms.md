@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Stats Up: Number Counter
+title: Terms of Service — Number Counter | Stats Up
 ---
 
-# Terms of Service — Stats Up: Number Counter
+# Terms of Service — Number Counter &#124; Stats Up
 
 _Last updated: November 2026_
 
@@ -11,13 +11,13 @@ _Last updated: November 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Stats Up: Number Counter app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Number Counter &#124; Stats Up app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Stats Up: Number Counter is a Wix App Market application that shows the numbers you enter on your Wix website as animated counters that count up when visitors scroll to them. Some features are available only under a paid subscription.
+Number Counter &#124; Stats Up is a Wix App Market application that shows the numbers you enter on your Wix website as animated counters that count up when visitors scroll to them. Some features are available only under a paid subscription.
 
 ---
 
