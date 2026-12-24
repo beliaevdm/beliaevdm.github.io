@@ -36,7 +36,7 @@ policy:
 - [Richly: Schema Markup](schema-markup-privacy)
 - [Folio: PDF Viewer & Flipbook](pdf-flipbook-privacy)
 - [Daywise: Event Calendar & iCal](event-calendar-privacy)
-- [Formwise: Contact Form Builder](form-builder-privacy)
+- [Form Builder & Contact Forms](form-builder-privacy)
 - [Popwise: Popup Builder & Email](popup-builder-privacy)
 - [Ratewell: Product Reviews](product-reviews-privacy)
 - [Shopwise: Upsell & Bundles](store-booster-privacy)
@@ -54,3 +54,4 @@ policy:
 - [Affiliate Program & Partners](affiliate-program-privacy)
 - [Pie Chart, Bar Chart & Graphs](charts-graphs-privacy)
 - [Product Options & Price Add-On](product-options-privacy)
+- [Translate Website & Languages](site-translation-privacy)

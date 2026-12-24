@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Formwise: Contact Form Builder
+title: Terms of Service — Form Builder & Contact Forms
 ---
 
-# Terms of Service — Formwise: Contact Form Builder
+# Terms of Service — Form Builder & Contact Forms
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Formwise: Contact Form Builder app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Form Builder & Contact Forms app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Formwise: Contact Form Builder is a Wix App Market application that shows forms you build — contact, quote request, order, registration, application and others — on your Wix website, stores every submission in your dashboard, emails it to you and lets you export it. Some features are available only under a paid subscription.
+Form Builder & Contact Forms is a Wix App Market application that shows forms you build — contact, quote request, order, registration, application and others — on your Wix website, stores every submission in your dashboard, emails it to you and lets you export it. Some features are available only under a paid subscription.
 
 ---
 
@@ -43,7 +43,7 @@ You may not use the App to send unsolicited messages, collect data unlawfully, r
 
 **Free plan:** unlimited forms and submissions, 100 notification emails a month to one address (submissions above that are still saved in your dashboard and the emails resume next month), templates, design and text settings, spam protection, Wix Contacts and CSV export, with a small "Made with Formwise" link under the form.
 
-**Premium plan:** unlimited notification emails to up to five addresses, a confirmation email to the visitor, questions shown only when they apply, multi-step forms, file uploads, opening a page after sending, campaign source capture and no "Made with Formwise" link. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. Returning to the Free plan keeps every form and submission; Premium features stop working (rules and steps you already saved keep working), file questions are no longer shown to visitors, and new Premium settings cannot be saved.
+**Premium plan:** unlimited notification emails to up to five addresses, a confirmation email to the visitor, questions shown only when they apply, multi-step forms, file uploads, opening a page after sending, campaign source capture and no "Made with Formwise" link. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. Returning to the Free plan keeps every form and submission; Premium features stop working (rules and steps you already saved keep working), file questions are no longer shown to visitors, and Premium parts added on the Free plan are saved and start to work with Premium.
 
 **Refunds:** subject to Wix's standard refund policy for App Market subscriptions.
 

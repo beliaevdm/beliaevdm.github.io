@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Formwise: Contact Form Builder"
-app: "Formwise: Contact Form Builder"
-updated: 18 December 2026
+title: "Privacy Policy — Form Builder & Contact Forms"
+app: "Form Builder & Contact Forms"
+updated: 24 December 2026
 changes:
+  - "24 December 2026 — the app is named as on the App Market (its brand is still Formwise); the dashboard remembers in the owner's browser which first steps are done. Visitors' information is not affected."
   - "18 December 2026 — campaign tags (when the site owner turns them on) now also come from the page of this site where the visitor arrived, when the form's own page has none (section 3). Announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not otherwise affected."
   - "2 December 2026 — first version."
 ---
@@ -47,7 +48,7 @@ dashboard and Wix Owner app.
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the form (its
 questions and design, no answers) for faster loading; it is cleared when the tab is closed. In the site owner's
-dashboard, `localStorage` remembers whether a short review request was already shown. From 2 January 2027 the
+dashboard, `localStorage` remembers whether a short review request was already shown and which of the first steps the owner has done (a test email sent, the steps closed). From 2 January 2027 the
 dashboard and the editor's settings panel also keep in `localStorage` which anonymous counts were already sent today
 (event names and a date; section 7).
 
