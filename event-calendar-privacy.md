@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Daywise: Event Calendar & iCal"
 app: "Daywise: Event Calendar & iCal"
-updated: 16 December 2026
+updated: 24 December 2026
 changes:
+  - "24 December 2026 — version 2.5: an iCal link is read about every hour while visitors open the calendar (every six hours before), and again when the site owner changes the calendar's time zone. Events marked private in the source calendar are not imported. What is stored about visitors does not change."
   - "16 December 2026 — version 2.0: when a visitor suggests an event, the site owner gets a notification in the Wix dashboard and the Wix app (through Wix's own notification service) with the visitor's name, the event title and the calendar name. Links in what the visitor typed are cut out. Nothing else is sent; the visitor's email address is not in the notification."
   - "15 December 2026 — a feature the site owner can switch on (off by default, Premium): a “Suggest an event” form, where a visitor sends an event together with their name and email address. It is kept in the site's own collection, shown only to the site owner, and the name and email are removed when the owner approves or rejects the suggestion, or 30 days after the suggested date at the latest. To limit abuse, the app's server keeps the sender's network address (IPv6 shortened to its network) in memory for at most an hour. A search box and a print button work only in the visitor's browser."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
@@ -17,7 +18,8 @@ media and a link with its button label. Stored in the site's Wix collections.
 
 **Imported events (Premium):** the address of an iCal feed the site owner pastes, and the events read from it (title,
 time, place, description, link). The app's server downloads that address from the website the site owner chose,
-about every six hours while visitors open the calendar, and stores the events in the site's Wix collections. Events
+about every hour while visitors open the calendar, and stores the events in the site's Wix collections (events marked
+private there are left out). Events
 from a CSV file the site owner imports are stored the same way; the file itself is read in the owner's browser and
 not kept.
 
@@ -37,7 +39,7 @@ to its network) **in memory only, for at most one hour**, to count how many sugg
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the
 calendar's events and settings for faster loading (cleared when the tab is closed), and `localStorage` to remember the
 calendar's three loading and error texts in the site owner's language, so they show before the calendar loads. In the
-site owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+site owner's dashboard, `localStorage` remembers whether a short review request was already shown, the calendar view the owner looked at last and which first steps are done. From 27 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
