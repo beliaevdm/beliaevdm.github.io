@@ -76,6 +76,7 @@ button:focus-visible{outline-offset:-3px}
 *{box-sizing:border-box}
 .p{position:fixed;left:16px;top:50%;transform:translateY(-50%);width:288px;max-width:calc(100vw - 32px);max-height:calc(100vh - 150px);overflow:auto;overscroll-behavior:contain;background:#fff;color:#1f2328;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.28);font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;padding:0 14px 14px;z-index:8900}
 .p.c{width:auto;padding:0;overflow:hidden}
+@media (max-width:999px){.p.c{top:auto;bottom:84px;left:8px;transform:none}}
 .head{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:10px;width:calc(100% + 28px);margin:0 -14px 10px;border:0;background:${we};color:#fff;font:inherit;font-weight:700;padding:10px 14px;cursor:pointer;text-align:start;min-height:44px}
 .p.c .head{width:100%;margin:0}
 .head span{flex:1}
