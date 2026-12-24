@@ -5,7 +5,7 @@ title: Terms of Service — QR Code Generator
 
 # Terms of Service — QR Code Generator
 
-_Last updated: October 2026_
+_Last updated: December 2026_
 
 ---
 
