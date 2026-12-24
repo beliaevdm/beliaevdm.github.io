@@ -26,7 +26,7 @@ policy:
 - [QR Code Generator & Dynamic QR](qr-codes-privacy)
 - [Before & After Photo Compare](before-after-privacy)
 - [Seasonal Effects & Snow](seasonal-effects-privacy)
-- [No Copy: Disable Right Click](content-protection-privacy)
+- [Right Click Copy Protection](content-protection-privacy)
 - [Age Check: Age Verification](age-verification-privacy)
 - [Wavo: WhatsApp Chat Button](whatsapp-button-privacy)
 - [Number Counter &#124; Stats Up](number-counter-privacy)

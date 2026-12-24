@@ -23,7 +23,7 @@ them; each app's policy adds what that app handles.
 | QR Code Generator & Dynamic QR | [Privacy](qr-codes-privacy) | [Terms](qr-codes-terms) |
 | Before & After Photo Compare | [Privacy](before-after-privacy) | [Terms](before-after-terms) |
 | Seasonal Effects & Snow | [Privacy](seasonal-effects-privacy) | [Terms](seasonal-effects-terms) |
-| No Copy: Disable Right Click | [Privacy](content-protection-privacy) | [Terms](content-protection-terms) |
+| Right Click Copy Protection | [Privacy](content-protection-privacy) | [Terms](content-protection-terms) |
 | Age Check: Age Verification | [Privacy](age-verification-privacy) | [Terms](age-verification-terms) |
 | Wavo: WhatsApp Chat Button | [Privacy](whatsapp-button-privacy) | [Terms](whatsapp-button-terms) |
 | Number Counter \| Stats Up | [Privacy](number-counter-privacy) | [Terms](number-counter-terms) |

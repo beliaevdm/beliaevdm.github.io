@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — No Copy: Disable Right Click
+title: Terms of Service — Right Click Copy Protection
 ---
 
-# Terms of Service — No Copy: Disable Right Click
+# Terms of Service — Right Click Copy Protection
 
 _Last updated: November 2026_
 
@@ -11,13 +11,13 @@ _Last updated: November 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the No Copy: Disable Right Click app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Right Click Copy Protection app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-No Copy: Disable Right Click is a Wix App Market application that makes copying content from your Wix website harder for visitors: it can block the right-click menu, text selection and copying, copy shortcuts, image dragging, the long-press menu on phones and video downloads, and, with a paid subscription, show a notice, block printing and developer-tool shortcuts, and apply to chosen pages only. Some features are available only under a paid subscription.
+Right Click Copy Protection is a Wix App Market application that makes copying content from your Wix website harder for visitors: it can block the right-click menu, text selection and copying, copy shortcuts, image dragging, the long-press menu on phones and video downloads, and, with a paid subscription, show a notice, add a source line to copied text, block printing, developer-tool shortcuts and showing your pages in another website's frame, and apply to chosen pages only. Some features are available only under a paid subscription.
 
 ---
 
