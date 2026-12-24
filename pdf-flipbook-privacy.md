@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Folio: PDF Viewer & Flipbook"
-app: "Folio: PDF Viewer & Flipbook"
-updated: 18 December 2026
+title: "Privacy Policy — PDF Viewer & Flipbook | Folio"
+app: "PDF Viewer & Flipbook | Folio"
+updated: 24 December 2026
 changes:
+  - "24 December 2026 — new version: the site owner's dashboard remembers in the owner's own browser that the first steps are done and since when a document has been live; the email form can link to the site owner's own privacy policy; the site's plan and main language kept by the app are named. Visitors' information is not affected."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "30 November 2026 — first version."
 ---
@@ -11,7 +12,9 @@ changes:
 
 **Documents (entered by the site owner):** the document name, the address of the PDF file (a file in the site's
 media or a link the site owner pastes), its page count and page size, and the display, design, email form and text
-settings. Stored in the site's Wix collections.
+settings (they can hold a link to the site owner's own privacy policy). Stored in the site's Wix collections. The app
+also reads the site's plan and main language from Wix, to know which features are available and which language new
+documents start in, and keeps both in the site's Wix collections.
 
 **Reading a document:** the PDF is downloaded and drawn in the visitor's browser. The app's server only tells the
 browser which document to show; it does not record who reads what or which pages.
@@ -32,7 +35,7 @@ the document name.
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the
 document's settings for faster loading (cleared when the tab is closed), and `localStorage` to remember that the
 visitor already left an email for a document, so the form is not shown again. In the site owner's dashboard,
-`localStorage` remembers whether a short review request was already shown. From 2 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+`localStorage` remembers whether a short review request was already shown, whether the owner marked the first steps as done, and since when a document has been live. From 2 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
