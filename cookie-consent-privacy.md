@@ -2,25 +2,26 @@
 layout: privacy
 title: "Privacy Policy — Crumb: Cookie Consent & CCPA"
 app: "Crumb: Cookie Consent & CCPA"
-updated: 16 December 2026
+updated: 24 December 2026
 changes:
+  - "24 December 2026 — new: the banner can follow the language set in the visitor's browser (read in the browser only, not stored or sent), the app reads the languages of the site from Wix to start with the right texts, and the owner's dashboard remembers that the first steps card or the note about the site's languages was closed."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "11 November 2026 — first version."
 ---
 ## 3. Information the app processes
 
 **Settings chosen by the site owner:** whether the banner is on, its layout and position, colours, fonts and other
-design choices, every text and its translations, the privacy and cookie policy links, which buttons and categories
+design choices, the logo (a file from the site's own Wix Media), every text and its translations, the privacy and cookie policy links, which buttons and categories
 visitors see, the cookie button, and (on the paid plan) region rules, pages without the banner and the renewal period.
 They are stored in the parameters of the app's script in the site's Wix settings. When the banner is switched on or
 off, the app also sets the site's default consent policy in Wix (whether optional tools wait for consent). The app
 reads the site's address and plan from Wix to show the "Check my live site" link and to know which features are
-included.
+included, and the languages of the site to start the banner with texts in the right language (the list is not stored).
 
 **Visitors:** the app collects **no personal data from visitors** and sends nothing about them to us. When a visitor
 makes a choice on the banner, the app hands that choice (which cookie categories are allowed) to Wix's own consent
 system on the site; Wix stores it and decides which of the site's tools may run. To pick the right banner, the
-visitor's browser reads the page language, the device's time zone (only for region rules) and the browser's Global
+visitor's browser reads the page language, the browser's own language list (only when the owner lets the banner follow it), the device's time zone (only for region rules) and the browser's Global
 Privacy Control signal; these are used inside the browser and are not stored or sent by the app.
 
 ## 4. Cookies and browser storage
@@ -42,7 +43,7 @@ signal switches off advertising or data sharing that was already running on the 
 those tools stop, and this marker makes sure it happens only once.
 
 On a shared free-site address the keys start with the site's folder name. None of them holds personal data, and none is sent anywhere. In the site
-owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+owner's dashboard, `localStorage` remembers whether a short review request was already shown and whether the first steps card and the note about the site's languages were closed. From 27 December 2026 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
