@@ -33,7 +33,7 @@ them; each app's policy adds what that app handles.
 | Richly: Schema Markup | [Privacy](schema-markup-privacy) | [Terms](schema-markup-terms) |
 | Folio: PDF Viewer & Flipbook | [Privacy](pdf-flipbook-privacy) | [Terms](pdf-flipbook-terms) |
 | Daywise: Event Calendar & iCal | [Privacy](event-calendar-privacy) | [Terms](event-calendar-terms) |
-| Formwise: Contact Form Builder | [Privacy](form-builder-privacy) | [Terms](form-builder-terms) |
+| Form Builder & Contact Forms | [Privacy](form-builder-privacy) | [Terms](form-builder-terms) |
 | Popwise: Popup Builder & Email | [Privacy](popup-builder-privacy) | [Terms](popup-builder-terms) |
 | Ratewell: Product Reviews | [Privacy](product-reviews-privacy) | [Terms](product-reviews-terms) |
 | Shopwise: Upsell & Bundles | [Privacy](store-booster-privacy) | [Terms](store-booster-terms) |

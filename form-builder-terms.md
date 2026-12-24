@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Formwise: Contact Form Builder
+title: Terms of Service — Form Builder & Contact Forms
 ---
 
-# Terms of Service — Formwise: Contact Form Builder
+# Terms of Service — Form Builder & Contact Forms
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Formwise: Contact Form Builder app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Form Builder & Contact Forms app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Formwise: Contact Form Builder is a Wix App Market application that shows forms you build — contact, quote request, order, registration, application and others — on your Wix website, stores every submission in your dashboard, emails it to you and lets you export it. Some features are available only under a paid subscription.
+Form Builder & Contact Forms is a Wix App Market application that shows forms you build — contact, quote request, order, registration, application and others — on your Wix website, stores every submission in your dashboard, emails it to you and lets you export it. Some features are available only under a paid subscription.
 
 ---
 
