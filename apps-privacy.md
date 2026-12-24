@@ -23,7 +23,7 @@ policy:
 - [Property Listings & Search](property-listings-privacy)
 - [Size Charts & Data Tables](data-tables-privacy)
 - [FAQ Accordion & Help Center](faq-accordion-privacy)
-- [Editable QR Code Generator](qr-codes-privacy)
+- [QR Code Generator & Dynamic QR](qr-codes-privacy)
 - [Before & After Photo Compare](before-after-privacy)
 - [Seasonal Effects & Snow](seasonal-effects-privacy)
 - [No Copy: Disable Right Click](content-protection-privacy)

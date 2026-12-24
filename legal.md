@@ -20,7 +20,7 @@ them; each app's policy adds what that app handles.
 | Property Listings & Search | [Privacy](property-listings-privacy) | [Terms](property-listings-terms) |
 | Size Charts & Data Tables | [Privacy](data-tables-privacy) | [Terms](data-tables-terms) |
 | FAQ Accordion & Help Center | [Privacy](faq-accordion-privacy) | [Terms](faq-accordion-terms) |
-| Editable QR Code Generator | [Privacy](qr-codes-privacy) | [Terms](qr-codes-terms) |
+| QR Code Generator & Dynamic QR | [Privacy](qr-codes-privacy) | [Terms](qr-codes-terms) |
 | Before & After Photo Compare | [Privacy](before-after-privacy) | [Terms](before-after-terms) |
 | Seasonal Effects & Snow | [Privacy](seasonal-effects-privacy) | [Terms](seasonal-effects-terms) |
 | No Copy: Disable Right Click | [Privacy](content-protection-privacy) | [Terms](content-protection-terms) |
