@@ -47,9 +47,9 @@ You may not reverse engineer, decompile, or attempt to extract the source code o
 
 ## 6. Free and Paid Plans
 
-**Free plan:** up to 500 codes of every type, all colors, dot, corner and frame styles, PNG downloads up to 1000 px and SVG downloads, two editable codes and the site widget. A small "Made with QR Code Generator" line is shown under the widget.
+**Free plan:** up to 500 codes of every type, all colors, dot, corner and frame styles, PNG downloads up to 1000 px and SVG downloads, a printable poster, two editable codes and the site widget. A small "Made with QR Code Generator" line is shown under the widget.
 
-**Premium plan:** editable codes for all of your codes, a logo in the middle of a code, PNG downloads up to 4000 px, and removal of the "Made with" line. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. Returning to the Free plan deletes nothing and does not stop any code; editable codes beyond the Free allowance keep working but cannot be changed until you upgrade.
+**Premium plan:** up to 500 editable codes, a logo in the middle of a code, print sheets of signs, cards and stickers, PNG downloads up to 4000 px, and removal of the "Made with" line. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. Returning to the Free plan deletes nothing and does not stop any code; editable codes beyond the Free allowance keep working but cannot be changed until you upgrade.
 
 **Refunds:** subject to Wix's standard refund policy for App Market subscriptions.
 
