@@ -51,5 +51,6 @@ them; each app's policy adds what that app handles.
 | Affiliate Program & Partners | [Privacy](affiliate-program-privacy) | [Terms](affiliate-program-terms) |
 | Pie Chart, Bar Chart & Graphs | [Privacy](charts-graphs-privacy) | [Terms](charts-graphs-terms) |
 | Product Options & Price Add-On | [Privacy](product-options-privacy) | [Terms](product-options-terms) |
+| Translate Website & Languages | [Privacy](site-translation-privacy) | [Terms](site-translation-terms) |
 
 Contact: bieliaiev.d@gmail.com
