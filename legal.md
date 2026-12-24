@@ -18,7 +18,7 @@ them; each app's policy adds what that app handles.
 | Countdown Timer & Coming Soon | [Privacy](countdown-privacy) | [Terms](countdown-terms) |
 | Testimonials Wall & Slider | [Privacy](testimonials-privacy) | [Terms](testimonials-terms) |
 | Property Listings & Search | [Privacy](property-listings-privacy) | [Terms](property-listings-terms) |
-| Data Tables & Sheet Sync | [Privacy](data-tables-privacy) | [Terms](data-tables-terms) |
+| Size Charts & Data Tables | [Privacy](data-tables-privacy) | [Terms](data-tables-terms) |
 | FAQ Accordion & Help Center | [Privacy](faq-accordion-privacy) | [Terms](faq-accordion-terms) |
 | Editable QR Code Generator | [Privacy](qr-codes-privacy) | [Terms](qr-codes-terms) |
 | Before & After Photo Compare | [Privacy](before-after-privacy) | [Terms](before-after-terms) |

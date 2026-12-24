@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Data Tables & Sheet Sync"
-app: "Data Tables & Sheet Sync"
-updated: 20 December 2026
+title: "Privacy Policy — Size Charts & Data Tables"
+app: "Size Charts & Data Tables"
+updated: 24 December 2026
 changes:
+  - "24 December 2026 — the app's new name; \"Find your size\": measurements a visitor types into a size chart are compared with the chart in the visitor's own browser, never sent and never stored."
   - "20 December 2026 — a table can show a CMS collection of the site: with the site owner's choice, the app reads that collection's items (inside Wix) and keeps a copy in the site's own app collections to show the columns the owner leaves visible. New Wix permissions: read the site's data items and list its collections. Nothing leaves Wix and nothing is collected from visitors. The dashboard also reads a public file on our own website to tell the owner when a newer version of the app is ready; nothing about the site, the owner or visitors is sent with it."
   - "15 December 2026 — size guide on store product pages: the page asks the app's server for the size chart of the product shown (the product's ID only); a visitor's choice of centimetres or inches is remembered in their browser. No personal data."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
@@ -30,6 +31,10 @@ that data; the app processes it only to show the table the owner set up.
 
 **Visitors:** the app has no forms and collects **no personal data from visitors**. Searching, filtering and sorting
 happen in the visitor's browser and are not recorded.
+
+**"Find your size" in a size chart:** if the site owner turns it on, a visitor can type their own measurements and see
+which size of the chart fits. The numbers are compared with the chart in the visitor's browser: they are **never sent**
+to the app, to the site owner or to anyone else, and they are gone when the page is closed.
 
 **Size guide on store product pages:** to show the right size chart, the product page sends the app's server the ID of
 the product being viewed (a catalogue ID set by the site owner, not information about the visitor). It is used to pick

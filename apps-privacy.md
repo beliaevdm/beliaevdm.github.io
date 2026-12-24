@@ -21,7 +21,7 @@ policy:
 - [Countdown Timer & Coming Soon](countdown-privacy)
 - [Testimonials Wall & Slider](testimonials-privacy)
 - [Property Listings & Search](property-listings-privacy)
-- [Data Tables & Sheet Sync](data-tables-privacy)
+- [Size Charts & Data Tables](data-tables-privacy)
 - [FAQ Accordion & Help Center](faq-accordion-privacy)
 - [Editable QR Code Generator](qr-codes-privacy)
 - [Before & After Photo Compare](before-after-privacy)
