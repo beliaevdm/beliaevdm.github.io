@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — QuickFind: Site Search Box"
-app: "QuickFind: Site Search Box"
-updated: 18 December 2026
+title: "Privacy Policy — Search Bar & Site Search Box"
+app: "Search Bar & Site Search Box"
+updated: 24 December 2026
 changes:
+  - "24 December 2026 — the app's new name (it was QuickFind: Site Search Box); two descriptions made more exact: which pages of the site are read, and what the owner's dashboard remembers in the browser. What is collected has not changed."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."
   - "22 November 2026 — first version."
 ---
@@ -16,7 +17,7 @@ collections. The app reads the site's plan from Wix to know which features are i
 **The search index:** to answer searches, the app's server reads the site's **public** content — product names,
 descriptions, prices, stock, categories, SKUs and images from the site's store, published blog posts (title, excerpt,
 tags and text; for posts sold through a paid plan only title, excerpt and tags), and the text of the site's published
-pages listed in its sitemap. Hidden products, unpublished posts and pages the owner left out or hid from search
+pages listed in its sitemap (also the pages of services, events and other content that the sitemap names). Hidden products, unpublished posts and pages the owner left out or hid from search
 engines are not read. This index is stored in the site's Wix collections and sent to visitors' browsers, because it
 only holds what anyone can already see on the site.
 
@@ -28,7 +29,7 @@ own browser and is not sent to us, stored or counted. Opening a result simply op
 The app **does not set any cookies**. In the visitor's browser it keeps a copy of the site's search index and of the
 search box settings in `localStorage` (keys starting with `site-search:`), so the search answers at once on the next
 visit; the copy holds only the site's public content and is replaced when the site changes. In the site owner's
-dashboard, `localStorage` remembers whether a short review request was already shown. From 2 January 2027 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+dashboard, `localStorage` remembers whether a short review request was already shown and which of the first setup steps are done. From 2 January 2027 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
