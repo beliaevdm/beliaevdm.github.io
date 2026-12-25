@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Terms of Service — Job Board & Careers: Hirewise
+title: "Terms of Service — Job Board & Careers: Hirewise"
 ---
 
 # Terms of Service — Job Board & Careers: Hirewise
