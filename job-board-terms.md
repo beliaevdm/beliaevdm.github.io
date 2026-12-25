@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Job Board & Careers: Hirewise
+title: Terms of Service — Job Board & Careers - Hirewise
 ---
 
-# Terms of Service — Job Board & Careers: Hirewise
+# Terms of Service — Job Board & Careers - Hirewise
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Job Board & Careers: Hirewise app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Job Board & Careers - Hirewise app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Job Board & Careers: Hirewise is a Wix App Market application that shows the jobs you post as a careers page on your Wix website, lets visitors apply through a form, stores every application in your dashboard, emails it to you and lets you export it. Some features are available only under a paid subscription.
+Job Board & Careers - Hirewise is a Wix App Market application that shows the jobs you post as a careers page on your Wix website, lets visitors apply through a form, stores every application in your dashboard, emails it to you and lets you export it. Some features are available only under a paid subscription.
 
 ---
 
@@ -29,7 +29,7 @@ Subject to your compliance with these Terms, we grant you a non-exclusive, non-t
 
 ## 4. Your Responsibilities
 
-You are responsible for the jobs you post, for following employment and anti-discrimination laws where you hire, for the questions you ask candidates, for telling candidates how you use their applications, for having a lawful basis to collect them, and for the replies and confirmation emails you send. **The App stores and forwards what candidates send; it does not check that the answers or files are true or safe, and email delivery depends on the receiving mailbox** — every application stays in your dashboard even when an email is not delivered. Do not ask candidates for payment card numbers, passwords, government ID numbers or other sensitive data. Visitors with scripts turned off do not see the job board.
+You are responsible for the jobs you post, for following employment and anti-discrimination laws where you hire, for the questions you ask candidates, for telling candidates how you use their applications, for having a lawful basis to collect them, and for the replies and confirmation emails you send. **The App stores and forwards what candidates send; it does not check that the answers or files are true or safe, and email delivery depends on the receiving mailbox** — every application stays in your dashboard even when an email is not delivered. A job description written with AI is a draft: read it and check every fact before you publish it. Do not ask candidates for payment card numbers, passwords, government ID numbers or other sensitive data. Visitors with scripts turned off do not see the job board.
 
 ---
 
@@ -41,9 +41,9 @@ You may not use the App to post fake or misleading jobs, send unsolicited messag
 
 ## 6. Free and Paid Plans
 
-**Free plan:** up to 1,000 jobs, unlimited applications, cards or list layouts with search and filters, full job pages with a share link, the apply form, an email to you for each application, CSV export and no branding.
+**Free plan:** up to 1,000 jobs, unlimited applications, cards or list layouts with search and filters, full job pages with a share link, the apply form, an email to you for each application, CSV export, three job descriptions written with AI a month and no branding.
 
-**Premium plan:** a CV upload on the apply form, your own questions for each job, closing dates, candidate statuses and private notes, and a confirmation email to each candidate. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. Returning to the Free plan keeps every job and application, including uploaded CVs, statuses and notes; the CV field and your questions are no longer shown to visitors, a closing date already set still closes its job, and new Premium settings cannot be saved.
+**Premium plan:** a CV upload on the apply form, your own questions for each job, closing dates, candidate statuses and private notes, a confirmation email to each candidate, answers to candidates sent from the dashboard, and job descriptions written with AI without a monthly limit in the App. AI texts use the Wix AI credits of your site; Wix sets their price and limits. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. Returning to the Free plan keeps every job and application, including uploaded CVs, statuses and notes; the CV field and your questions are no longer shown to visitors, a closing date already set still closes its job, and new Premium settings cannot be saved.
 
 **Refunds:** subject to Wix's standard refund policy for App Market subscriptions.
 

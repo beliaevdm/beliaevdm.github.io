@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Job Board & Careers: Hirewise"
-app: "Job Board & Careers: Hirewise"
-updated: 18 December 2026
+title: "Privacy Policy — Job Board & Careers - Hirewise"
+app: "Job Board & Careers - Hirewise"
+updated: 25 December 2026
 changes:
+  - "25 December 2026 — new functions that only the site owner uses: a job description written with AI (the job's title, facts and the owner's notes go to Wix's AI service, nothing about candidates) and answers to a candidate sent from the dashboard (sections 3, 5 and 6). The app's new name."
   - "18 December 2026 — the anonymous counts and the help form start on 28 December 2026 (not 27 December), so that they come a full 14 days after they were announced here on 14 December."
   - "14 December 2026 — from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps, announced this on 12 December 2026). Visitors' information is not affected."
   - "13 December 2026 — described the answers the app gives Wix's AI assistant in the site owner's dashboard when the owner asks it about their applications or jobs (section 5). This is the owner's own data, already stored with Wix, shown to the owner at their request — no new data, recipient or purpose."
@@ -40,6 +41,20 @@ If the site owner turns on the confirmation email (paid plan), the candidate's e
 are passed to Wix's email service to send the candidate the site owner's own message; the candidate's answers are not
 repeated in it, and replies go to the site owner.
 
+**Answers to a candidate (paid plan):** when the site owner presses Send on an answer in the dashboard, the candidate's
+email address and the subject and text the owner wrote are passed to Wix's email service; the candidate's reply goes to
+the site owner's address. The app stores the subject, the kind of answer, the time and whether it was sent next to the
+application, not the text.
+
+If an email about an application could not be sent, the app keeps the application's id and the visitor's language in the
+site's Wix collection and tries again for up to three days.
+
+**Job descriptions written with AI (only when the site owner asks for one):** the job's title, department, location, job
+type, workplace, salary and the notes the site owner types for it are sent to **Wix's AI models service**, which returns
+the text and uses the site's own Wix AI credits. The text goes into the job editor and is stored only when the site
+owner saves the job. Nothing about candidates or applications is ever sent. On the Free plan the app counts the texts of
+the month (a random id and the time of each).
+
 The app adds **nothing to Wix Contacts** and sends no dashboard notifications.
 
 ## 4. Cookies and browser storage
@@ -47,7 +62,7 @@ The app adds **nothing to Wix Contacts** and sends no dashboard notifications.
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the list of
 open jobs (no applications and nothing the visitor typed) so the page shows at once on the next view; it is cleared
 when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short review request and a
-plan offer were already shown. From 28 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+plan offer were already shown, and that the first steps of the setup are done. From 28 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
@@ -65,7 +80,7 @@ privacy policy.
 
 Jobs, settings and applications stay in the site's Wix collections until the site owner deletes them. Applications can
 be deleted one by one in the Applications tab of the app dashboard; this also deletes their CV file from the Media
-Manager for good. Deleting or closing a job keeps its applications (they stay listed and exportable under the job's
+Manager for good and the list of answers sent to that candidate. Deleting or closing a job keeps its applications (they stay listed and exportable under the job's
 title). CV files uploaded for an application that was never sent stay in the "Job applications" folder until the site
 owner deletes them. Upload counting rows are removed by the app after their day. Candidates who want their application
 removed can ask the site owner, who can delete it in the dashboard.
