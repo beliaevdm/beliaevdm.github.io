@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Popwise: Popup Builder & Email
+title: Terms of Service — Popup Builder & Exit Intent
 ---
 
-# Terms of Service — Popwise: Popup Builder & Email
+# Terms of Service — Popup Builder & Exit Intent
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Popwise: Popup Builder & Email app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Popup Builder & Exit Intent app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Popwise: Popup Builder & Email is a Wix App Market application that shows popups you build — newsletter sign-ups, discount codes, exit offers, sales with a countdown, announcement bars and corner messages — on your Wix website, stores every sign-up in your dashboard and lets you export it. Some features are available only under a paid subscription.
+Popup Builder & Exit Intent is a Wix App Market application that shows popups you build — newsletter sign-ups, discount codes, exit offers, sales with a countdown, announcement bars and corner messages — on your Wix website, stores every sign-up in your dashboard and lets you export it. Some features are available only under a paid subscription.
 
 ---
 

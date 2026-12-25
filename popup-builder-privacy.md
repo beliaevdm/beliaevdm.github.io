@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Popwise: Popup Builder & Email"
-app: "Popwise: Popup Builder & Email"
-updated: 18 December 2026
+title: "Privacy Policy — Popup Builder & Exit Intent"
+app: "Popup Builder & Exit Intent"
+updated: 25 December 2026
 changes:
+  - "25 December 2026 — the app is now called Popup Builder & Exit Intent (before: Popwise: Popup Builder & Email). The dashboard remembers in the owner's browser which first steps are done (section 4), and reads the site's address and main language to show links and ready-made texts (section 3). Visitors' data is not affected."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "2 December 2026 — first version."
 ---
@@ -14,6 +15,9 @@ design settings, triggers, page and device rules, dates and countdowns. Stored i
 The published copy the site shows to visitors leaves out the popup's name; for a popup with a sign-up form, its
 coupon code, the link after the sign-up and the thank-you texts reach a visitor's browser only after that visitor
 signs up.
+
+**The site itself:** the dashboard reads the site's address and main language from Wix, to show the address that opens
+a popup from a button or link and to offer ready-made texts in that language. Neither is stored.
 
 **Sign-ups (sent by visitors):** the email address, the name (only if the popup asks for it), whether the consent box
 was ticked, the address of the page the visitor signed up on, the popup and the time. Stored in the site's Wix
@@ -39,7 +43,8 @@ remember, for each popup, when it was last shown and whether the visitor already
 site owner's "how often" setting and stops asking after a sign-up; and `sessionStorage` (keys starting with `pw-s:` and
 `pw-ping`) for "once per visit" popups and for a daily check of the site's plan. These keys hold times and popup ids
 only, never the email or name. In the site owner's dashboard, `localStorage` remembers whether a short review request
-was already shown. From 2 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already
+was already shown and which first steps were done for this site (the popup seen on the site, a test notification sent,
+the steps hidden), together with the id of the app's installation. From 2 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already
 sent today (event names and a date; section 7).
 
 ## 5. Third-party services

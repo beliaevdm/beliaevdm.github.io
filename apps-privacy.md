@@ -37,7 +37,7 @@ policy:
 - [Folio: PDF Viewer & Flipbook](pdf-flipbook-privacy)
 - [Daywise: Event Calendar & iCal](event-calendar-privacy)
 - [Form Builder & Contact Forms](form-builder-privacy)
-- [Popwise: Popup Builder & Email](popup-builder-privacy)
+- [Popup Builder & Exit Intent](popup-builder-privacy)
 - [Ratewell: Product Reviews](product-reviews-privacy)
 - [Shopwise: Upsell & Bundles](store-booster-privacy)
 - [Slideshow, Slider & Gallery](slideshow-privacy)
