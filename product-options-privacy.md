@@ -1,7 +1,7 @@
 ---
 layout: privacy
-title: "Privacy Policy — Product Options & Price Add-On"
-app: "Product Options & Price Add-On"
+title: "Privacy Policy — Product Options & Swatches"
+app: "Product Options & Swatches"
 updated: 22 December 2026
 changes:
   - "22 December 2026 — first version."
