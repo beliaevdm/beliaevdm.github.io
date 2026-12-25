@@ -41,7 +41,7 @@ policy:
 - [Ratewell: Product Reviews](product-reviews-privacy)
 - [Shopwise: Upsell & Bundles](store-booster-privacy)
 - [Slideshow, Slider & Gallery](slideshow-privacy)
-- [Live Chat & Chatbot: Chatwell](live-chat-privacy)
+- [Live Chat & AI Chatbot Widget](live-chat-privacy)
 - [Spin Wheel & Coupons: Spinwise](spin-wheel-privacy)
 - [Text Animation: Scrolling Text](text-animation-privacy)
 - [Job Board & Careers: Hirewise](job-board-privacy)
