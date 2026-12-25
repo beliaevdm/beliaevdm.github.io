@@ -1,7 +1,7 @@
 ---
 layout: privacy
-title: "Privacy Policy — Text Animation: Scrolling Text"
-app: "Text Animation: Scrolling Text"
+title: "Privacy Policy — Text Animation Scrolling Text"
+app: "Text Animation Scrolling Text"
 updated: 18 December 2026
 changes:
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."

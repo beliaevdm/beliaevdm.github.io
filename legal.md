@@ -40,7 +40,7 @@ them; each app's policy adds what that app handles.
 | Slideshow, Slider & Gallery | [Privacy](slideshow-privacy) | [Terms](slideshow-terms) |
 | Live Chat & AI Chatbot Widget | [Privacy](live-chat-privacy) | [Terms](live-chat-terms) |
 | Spin Wheel & Spin to Win Popup | [Privacy](spin-wheel-privacy) | [Terms](spin-wheel-terms) |
-| Text Animation: Scrolling Text | [Privacy](text-animation-privacy) | [Terms](text-animation-terms) |
+| Text Animation Scrolling Text | [Privacy](text-animation-privacy) | [Terms](text-animation-terms) |
 | Job Board & Careers: Hirewise | [Privacy](job-board-privacy) | [Terms](job-board-terms) |
 | League Table Sports Standings | [Privacy](league-table-privacy) | [Terms](league-table-terms) |
 | Country Blocker & IP Blocker | [Privacy](country-blocker-privacy) | [Terms](country-blocker-terms) |

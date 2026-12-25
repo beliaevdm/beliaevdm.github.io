@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Text Animation: Scrolling Text
+title: Terms of Service — Text Animation Scrolling Text
 ---
 
-# Terms of Service — Text Animation: Scrolling Text
+# Terms of Service — Text Animation Scrolling Text
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Text Animation: Scrolling Text app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Text Animation Scrolling Text app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Text Animation: Scrolling Text is a Wix App Market application that shows animated headlines and running text strips on your Wix website — typewriter, rotating words, scramble, wave, word-by-word reveal and a scrolling strip, with highlights, links and your own fonts and colours. Some features are available only under a paid subscription.
+Text Animation Scrolling Text is a Wix App Market application that shows animated headlines and running text strips on your Wix website — typewriter, rotating words, scramble, wave, word-by-word reveal and a scrolling strip, with highlights, links and your own fonts and colours. Some features are available only under a paid subscription.
 
 ---
 
