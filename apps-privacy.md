@@ -24,7 +24,7 @@ policy:
 - [Size Charts & Data Tables](data-tables-privacy)
 - [FAQ Accordion & Help Center](faq-accordion-privacy)
 - [QR Code Generator & Dynamic QR](qr-codes-privacy)
-- [Before & After Photo Compare](before-after-privacy)
+- [Before After Slider & Gallery](before-after-privacy)
 - [Seasonal Effects & Snow](seasonal-effects-privacy)
 - [Right Click Copy Protection](content-protection-privacy)
 - [Age Check: Age Verification](age-verification-privacy)

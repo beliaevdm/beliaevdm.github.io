@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Before & After Photo Compare"
-app: "Before & After Photo Compare"
-updated: 18 December 2026
+title: "Privacy Policy — Before After Slider & Gallery"
+app: "Before After Slider & Gallery"
+updated: 25 December 2026
 changes:
+  - "25 December 2026 — new name of the app (before: Before & After Photo Compare); section 4 names two more notes the dashboard keeps in the site owner's browser. Visitors' data is not affected."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
@@ -19,7 +20,7 @@ browser.
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. In the visitor's browser the widget uses `sessionStorage` to keep a copy of the comparison for faster
-loading; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 2 January 2027 the dashboard and the editor's settings panel also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+loading; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short review request was already shown, since when the site shows a comparison (so that the request does not come too early) and that the steps for placing the slider on a page were finished. From 2 January 2027 the dashboard and the editor's settings panel also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
