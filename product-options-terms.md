@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Product Options & Price Add-On
+title: Terms of Service — Product Options & Swatches
 ---
 
-# Terms of Service — Product Options & Price Add-On
+# Terms of Service — Product Options & Swatches
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Product Options & Price Add-On app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Product Options & Swatches app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Product Options & Price Add-On is a Wix App Market application that adds option fields (texts, numbers, dates, choices, colours and images) to the product pages of a Wix Stores shop and adds the price of the chosen options to the product in the cart. Some features are available only under a paid subscription.
+Product Options & Swatches is a Wix App Market application that adds option fields (texts, numbers, dates, choices, colours and images) to the product pages of a Wix Stores shop and adds the price of the chosen options to the product in the cart. Some features are available only under a paid subscription.
 
 ---
 
