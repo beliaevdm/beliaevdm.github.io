@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — League Table: Sports Standings"
-app: "League Table: Sports Standings"
-updated: 18 December 2026
+title: "Privacy Policy — League Table Sports Standings"
+app: "League Table Sports Standings"
+updated: 25 December 2026
 changes:
+  - "25 December 2026 — the app is now called League Table Sports Standings; section 4 says that a visitor who switches between several competitions has a copy of each opened one in the tab's session storage, and that the dashboard remembers that the setup steps were closed. No new data is collected."
   - "18 December 2026 — the anonymous counts and the help form start on 28 December 2026 (not 27 December), so that they come a full 14 days after they were announced here on 14 December."
   - "14 December 2026 — from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps, announced this on 12 December 2026). Visitors' information is not affected."
   - "11 December 2026 — first version."
@@ -28,9 +29,9 @@ top scorers; they cannot send anything to the app.
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies**. In the visitor's browser it uses `sessionStorage` to keep a copy of the
-competition shown (the same public table, matches and texts the page displays) so the page shows at once on the next
-view; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short
-review request and a plan offer were already shown. From 28 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+competitions the visitor opened (the same public tables, matches and texts the page displays) so the page shows at once on
+the next view; it is cleared when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether a short
+review request and a plan offer were already shown and whether the setup steps were closed. From 28 December 2026 the dashboard and the settings panel in the editor also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 

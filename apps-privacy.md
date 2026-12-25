@@ -45,7 +45,7 @@ policy:
 - [Spin Wheel & Spin to Win Popup](spin-wheel-privacy)
 - [Text Animation: Scrolling Text](text-animation-privacy)
 - [Job Board & Careers: Hirewise](job-board-privacy)
-- [League Table: Sports Standings](league-table-privacy)
+- [League Table Sports Standings](league-table-privacy)
 - [Country Blocker & IP Blocker](country-blocker-privacy)
 - [AI Product Images & Photos](ai-product-images-privacy)
 - [AI Blog Writer: SEO Posts](ai-blog-writer-privacy)
