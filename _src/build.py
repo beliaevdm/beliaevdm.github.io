@@ -49,7 +49,7 @@ e = html.escape
 def card(a):
     d = apps[a]
     return f'''      <article class="app">
-        <img src="img/{a}.png" alt="" width="64" height="64" loading="lazy">
+        <img src="img/{d.get('img', a)}.png" alt="" width="64" height="64" loading="lazy">
         <div>
           <h3>{e(d['name'])}</h3>
           <p>{e(d['teaser'])}</p>
