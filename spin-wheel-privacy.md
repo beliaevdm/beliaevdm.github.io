@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Spin Wheel & Coupons: Spinwise"
-app: "Spin Wheel & Coupons: Spinwise"
-updated: 18 December 2026
+title: "Privacy Policy — Spin Wheel & Spin to Win Popup"
+app: "Spin Wheel & Spin to Win Popup"
+updated: 25 December 2026
 changes:
+  - "25 December 2026 — the app has a new name (it was Spin Wheel & Coupons: Spinwise); section 3 now says that the site owner can create the wheel's coupon codes with one press and that the app checks typed codes in the site's Wix coupons. No visitor information is involved."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."
   - "8 December 2026 — first version."
 ---
@@ -21,6 +22,9 @@ owner in the app dashboard, where they can be exported as CSV. One email spins a
 
 **Unique codes (Premium):** for a winner of a slice set to "a unique code", the app creates a single-use coupon in the
 site's own Wix coupons, named after the slice; it holds no visitor data.
+
+**Coupon codes of the wheel:** when the site owner presses the button for it, the app creates coupons in the site's own Wix
+coupons, and it looks up there whether a code typed by the owner exists and is still active. No visitor data is involved.
 
 **Statistics:** one row per wheel opening with the wheel and the time, used for totals in the dashboard and deleted
 after 120 days. These rows hold no visitor data.

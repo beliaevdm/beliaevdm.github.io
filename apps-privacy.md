@@ -42,7 +42,7 @@ policy:
 - [Shopwise: Upsell & Bundles](store-booster-privacy)
 - [Slideshow, Slider & Gallery](slideshow-privacy)
 - [Live Chat & AI Chatbot Widget](live-chat-privacy)
-- [Spin Wheel & Coupons: Spinwise](spin-wheel-privacy)
+- [Spin Wheel & Spin to Win Popup](spin-wheel-privacy)
 - [Text Animation: Scrolling Text](text-animation-privacy)
 - [Job Board & Careers: Hirewise](job-board-privacy)
 - [League Table: Sports Standings](league-table-privacy)
