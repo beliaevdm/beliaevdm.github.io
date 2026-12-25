@@ -1,10 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Job Board & Careers - Hirewise"
-app: "Job Board & Careers - Hirewise"
+title: "Privacy Policy — Job Board & Careers: Hirewise"
+app: "Job Board & Careers: Hirewise"
 updated: 25 December 2026
 changes:
-  - "25 December 2026 — new functions that only the site owner uses: a job description written with AI (the job's title, facts and the owner's notes go to Wix's AI service, nothing about candidates) and answers to a candidate sent from the dashboard (sections 3, 5 and 6). The app's new name."
+  - "25 December 2026 — new functions that only the site owner uses: a job description written with AI (the job's title, facts and the owner's notes go to Wix's AI service, nothing about candidates) and answers to a candidate sent from the dashboard (sections 3, 5 and 6)."
   - "18 December 2026 — the anonymous counts and the help form start on 28 December 2026 (not 27 December), so that they come a full 14 days after they were announced here on 14 December."
   - "14 December 2026 — from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps, announced this on 12 December 2026). Visitors' information is not affected."
   - "13 December 2026 — described the answers the app gives Wix's AI assistant in the site owner's dashboard when the owner asks it about their applications or jobs (section 5). This is the owner's own data, already stored with Wix, shown to the owner at their request — no new data, recipient or purpose."

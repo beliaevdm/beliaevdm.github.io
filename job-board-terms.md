@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Job Board & Careers - Hirewise
+title: Terms of Service — Job Board & Careers: Hirewise
 ---
 
-# Terms of Service — Job Board & Careers - Hirewise
+# Terms of Service — Job Board & Careers: Hirewise
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Job Board & Careers - Hirewise app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Job Board & Careers: Hirewise app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Job Board & Careers - Hirewise is a Wix App Market application that shows the jobs you post as a careers page on your Wix website, lets visitors apply through a form, stores every application in your dashboard, emails it to you and lets you export it. Some features are available only under a paid subscription.
+Job Board & Careers: Hirewise is a Wix App Market application that shows the jobs you post as a careers page on your Wix website, lets visitors apply through a form, stores every application in your dashboard, emails it to you and lets you export it. Some features are available only under a paid subscription.
 
 ---
 
