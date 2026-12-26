@@ -28,7 +28,7 @@ policy:
 - [Seasonal Effects & Snow](seasonal-effects-privacy)
 - [Right Click Copy Protection](content-protection-privacy)
 - [Age Verification Popup Gate](age-verification-privacy)
-- [Wavo: WhatsApp Chat Button](whatsapp-button-privacy)
+- [WhatsApp Chat Button Messenger](whatsapp-button-privacy)
 - [Number Counter &#124; Stats Up](number-counter-privacy)
 - [Crumb: Cookie Consent & CCPA](cookie-consent-privacy)
 - [Logo Carousel & Client Logos](logo-carousel-privacy)

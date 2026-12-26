@@ -25,7 +25,7 @@ them; each app's policy adds what that app handles.
 | Seasonal Effects & Snow | [Privacy](seasonal-effects-privacy) | [Terms](seasonal-effects-terms) |
 | Right Click Copy Protection | [Privacy](content-protection-privacy) | [Terms](content-protection-terms) |
 | Age Verification Popup Gate | [Privacy](age-verification-privacy) | [Terms](age-verification-terms) |
-| Wavo: WhatsApp Chat Button | [Privacy](whatsapp-button-privacy) | [Terms](whatsapp-button-terms) |
+| WhatsApp Chat Button Messenger | [Privacy](whatsapp-button-privacy) | [Terms](whatsapp-button-terms) |
 | Number Counter \| Stats Up | [Privacy](number-counter-privacy) | [Terms](number-counter-terms) |
 | Crumb: Cookie Consent & CCPA | [Privacy](cookie-consent-privacy) | [Terms](cookie-consent-terms) |
 | Logo Carousel & Client Logos | [Privacy](logo-carousel-privacy) | [Terms](logo-carousel-terms) |

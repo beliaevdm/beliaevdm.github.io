@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Wavo: WhatsApp Chat Button
+title: Terms of Service — WhatsApp Chat Button Messenger
 ---
 
-# Terms of Service — Wavo: WhatsApp Chat Button
+# Terms of Service — WhatsApp Chat Button Messenger
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Wavo: WhatsApp Chat Button app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the WhatsApp Chat Button Messenger app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Wavo: WhatsApp Chat Button is a Wix App Market application that adds a floating chat button to your Wix website: visitors click it and start a chat with you in WhatsApp — or, with a paid subscription, with a team member of their choice or on another channel such as phone, SMS, email, Telegram, Messenger, Instagram or Viber. Some features are available only under a paid subscription.
+WhatsApp Chat Button Messenger is a Wix App Market application that adds a floating chat button to your Wix website: visitors click it and start a chat with you in WhatsApp — or, with a paid subscription, with a team member of their choice or on another channel such as phone, SMS, email, Telegram, Messenger, Instagram or Viber. Some features are available only under a paid subscription.
 
 ---
 
