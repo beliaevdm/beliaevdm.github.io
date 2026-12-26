@@ -44,7 +44,7 @@ them; each app's policy adds what that app handles.
 | Job Board & Careers: Hirewise | [Privacy](job-board-privacy) | [Terms](job-board-terms) |
 | League Table Sports Standings | [Privacy](league-table-privacy) | [Terms](league-table-terms) |
 | Country Blocker & IP Blocker | [Privacy](country-blocker-privacy) | [Terms](country-blocker-terms) |
-| AI Product Images & Photos | [Privacy](ai-product-images-privacy) | [Terms](ai-product-images-terms) |
+| Product Image Background AI | [Privacy](ai-product-images-privacy) | [Terms](ai-product-images-terms) |
 | AI Blog Writer SEO Blog Posts | [Privacy](ai-blog-writer-privacy) | [Terms](ai-blog-writer-terms) |
 | Payment Button PayPal & Stripe | [Privacy](payment-button-privacy) | [Terms](payment-button-terms) |
 | Timeline & Company History | [Privacy](timeline-privacy) | [Terms](timeline-terms) |

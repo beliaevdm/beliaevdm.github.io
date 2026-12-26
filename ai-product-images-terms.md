@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — AI Product Images & Photos
+title: Terms of Service — Product Image Background AI
 ---
 
-# Terms of Service — AI Product Images & Photos
+# Terms of Service — Product Image Background AI
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the AI Product Images & Photos app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Product Image Background AI app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-AI Product Images & Photos is a Wix App Market application for Wix Stores that turns your products' existing photos into new product images: it removes the background in your browser and places the product, with its own pixels, on white, a colour, a gradient, a transparent background (download) or an AI scene backdrop. Finished images can be added to the product as a new photo or downloaded. AI backdrops are made with your site's own Wix AI credits.
+Product Image Background AI is a Wix App Market application for Wix Stores that turns your products' existing photos into new product images: it removes the background in your browser and places the product, with its own pixels, on white, a colour, a gradient, a transparent background (download), one of the ready scenes or an AI backdrop described in your own words. Finished images can be added to the product as its main or last photo, or downloaded. AI backdrops are made with your site's own Wix AI credits.
 
 ---
 
@@ -41,7 +41,7 @@ You may not reverse engineer, decompile, or attempt to extract the source code o
 
 ## 6. Free and Paid Plans
 
-**Free plan:** every look and AI scene, one photo at a time, 10 finished images a month (added to a product or downloaded; previews are free), one saved style.
+**Free plan:** every look and ready scene, one AI backdrop at a time, one photo at a time, 10 finished images a month (added to a product or downloaded; previews are free), one saved style.
 
 **Premium plan:** unlimited finished images, bulk runs over many products or a whole category, up to 20 saved styles and up to 4 AI backdrops to choose from at once. Payments are processed by Wix through the Wix Billing System. Subscriptions renew automatically unless cancelled. Returning to the Free plan keeps your images and history.
 
