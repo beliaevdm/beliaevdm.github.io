@@ -48,7 +48,7 @@ policy:
 - [League Table Sports Standings](league-table-privacy)
 - [Country Blocker & IP Blocker](country-blocker-privacy)
 - [AI Product Images & Photos](ai-product-images-privacy)
-- [AI Blog Writer: SEO Posts](ai-blog-writer-privacy)
+- [AI Blog Writer SEO Blog Posts](ai-blog-writer-privacy)
 - [Payment Button PayPal & Stripe](payment-button-privacy)
 - [Timeline & Company History](timeline-privacy)
 - [Affiliate Program & Partners](affiliate-program-privacy)

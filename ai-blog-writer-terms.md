@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — AI Blog Writer: SEO Posts
+title: Terms of Service — AI Blog Writer SEO Blog Posts
 ---
 
-# Terms of Service — AI Blog Writer: SEO Posts
+# Terms of Service — AI Blog Writer SEO Blog Posts
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the AI Blog Writer: SEO Posts app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the AI Blog Writer SEO Blog Posts app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-AI Blog Writer: SEO Posts is a Wix App Market application for Wix Blog that writes blog posts with AI: from a topic and a keyword it writes an outline you can edit, then the post with headings, an SEO title and description and an optional FAQ, and saves it into your site's Wix Blog as a draft, published or scheduled — as you choose. The AI runs on your site's own Wix AI credits.
+AI Blog Writer SEO Blog Posts is a Wix App Market application for Wix Blog that writes blog posts with AI: from a topic and a keyword it writes an outline you can edit, then the post with headings, an SEO title and description and an optional FAQ, and saves it into your site's Wix Blog as a draft, published or scheduled — as you choose. The AI runs on your site's own Wix AI credits.
 
 ---
 
