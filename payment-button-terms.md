@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Payment Button: PayPal, Stripe
+title: Terms of Service — Payment Button PayPal & Stripe
 ---
 
-# Terms of Service — Payment Button: PayPal, Stripe
+# Terms of Service — Payment Button PayPal & Stripe
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Payment Button: PayPal, Stripe app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Payment Button PayPal & Stripe app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Payment Button: PayPal, Stripe is a Wix App Market application that shows pay, book and donate buttons on your Wix website and opens the payment page of the service you choose (such as PayPal, Venmo, Cash App, Stripe, Square or a link of your own) with the amount you set. Payments are made on that service, between your visitor and your own account there. Some features are available only under a paid subscription.
+Payment Button PayPal & Stripe is a Wix App Market application that shows pay, book and donate buttons on your Wix website and opens the payment page of the service you choose (such as PayPal, Venmo, Cash App, Stripe, Square or a link of your own) with the amount you set. Payments are made on that service, between your visitor and your own account there. Some features are available only under a paid subscription.
 
 ---
 

@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Payment Button: PayPal, Stripe"
-app: "Payment Button: PayPal, Stripe"
-updated: 21 December 2026
+title: "Privacy Policy — Payment Button PayPal & Stripe"
+app: "Payment Button PayPal & Stripe"
+updated: 26 December 2026
 changes:
+  - "26 December 2026 — a payment link can belong to one price; a click row has a random number, so one press is counted once; the app's new name."
   - "21 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -11,13 +12,13 @@ changes:
 **Buttons and settings (entered by the site owner):** the names of the button blocks, titles, prices and price cards,
 descriptions, amount buttons, the donation goal and the amount raised, the messages shown after a click, the look and
 the texts, and the payment services of each block: public usernames or links (for example a PayPal.Me name, a Venmo or
-Cash App username, a Stripe, Square or PayPal payment link, or a link of the owner's choice) and, if the site owner adds
+Cash App username, a Stripe, Square or PayPal payment link, or a link of the owner's choice; one for the whole block or one for each price) and, if the site owner adds
 them, payment details such as bank or transfer details. Stored in the site's Wix collections and shown on the site as
 the site owner sets them. The app never asks for passwords, API keys or access to any payment account, and it never
 sees, handles or stores a payment: the payment happens on the payment service's own page.
 
 **Visitors:** the app collects **no personal data from visitors**. When a visitor presses a payment button, the app
-stores one click row: which block, price and service was pressed and the time — no name, address, network address,
+stores one click row: which block, price and service was pressed, the time and a random number made for that press (so a repeated request is counted once) — no name, address, network address,
 member id or device id. The site owner sees the click counts in the dashboard. To limit repeated clicks, the app's
 server keeps the visitor's network address (IPv6 shortened to its network) in its memory for up to one hour; it is
 never written to storage. An amount the visitor types or picks is used only to build the payment link in the
