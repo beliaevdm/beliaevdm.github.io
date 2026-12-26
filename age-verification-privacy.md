@@ -1,20 +1,21 @@
 ---
 layout: privacy
-title: "Privacy Policy — Age Check: Age Verification"
-app: "Age Check: Age Verification"
-updated: 18 December 2026
+title: "Privacy Policy — Age Verification Popup Gate"
+app: "Age Verification Popup Gate"
+updated: 26 December 2026
 changes:
+  - "26 December 2026 — the app's new name; new settings of the site owner are named (small print with a link, the language of the words), and the app reads the languages of the site from Wix (section 3). Visitors' data is not affected."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "8 November 2026 — first version."
 ---
 ## 3. Information the app processes
 
 **Settings chosen by the site owner:** whether the gate is on, the minimum age, how visitors answer (Yes/No buttons,
-date of birth or year of birth), every text of the gate and its translations, what happens to someone too young (a
+date of birth or year of birth), every text of the gate, its language and its translations, a line of small print with the address it links to, what happens to someone too young (a
 message or an address to send them to), how many days an answer is remembered, the colours and design, the logo and
 background image chosen from the site's media, and the page rules (page addresses). They are stored in the parameters
-of the app's script in the site's Wix settings. The app reads the site's address and plan from Wix to show the "Check
-my live site" link and to know which features are included.
+of the app's script in the site's Wix settings. The app reads the site's address, languages and plan from Wix to show the "Check
+my live site" link, to offer words in the site's language and to know which features are included.
 
 **Visitors:** the app collects **no personal data from visitors**. A date or year of birth that a visitor types is
 checked inside the visitor's browser against the minimum age and is **never stored or sent anywhere**; the app keeps

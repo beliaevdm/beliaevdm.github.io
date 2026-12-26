@@ -27,7 +27,7 @@ policy:
 - [Before After Slider & Gallery](before-after-privacy)
 - [Seasonal Effects & Snow](seasonal-effects-privacy)
 - [Right Click Copy Protection](content-protection-privacy)
-- [Age Check: Age Verification](age-verification-privacy)
+- [Age Verification Popup Gate](age-verification-privacy)
 - [Wavo: WhatsApp Chat Button](whatsapp-button-privacy)
 - [Number Counter &#124; Stats Up](number-counter-privacy)
 - [Crumb: Cookie Consent & CCPA](cookie-consent-privacy)

@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Age Check: Age Verification
+title: Terms of Service — Age Verification Popup Gate
 ---
 
-# Terms of Service — Age Check: Age Verification
+# Terms of Service — Age Verification Popup Gate
 
 _Last updated: November 2026_
 
@@ -11,13 +11,13 @@ _Last updated: November 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Age Check: Age Verification app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Age Verification Popup Gate app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Age Check: Age Verification is a Wix App Market application that asks visitors to confirm their age before they see your Wix website: with Yes and No buttons on every plan, and, with a paid subscription, by typing their date or year of birth. Visitors who are too young see your message or are sent to an address you choose. Some features are available only under a paid subscription.
+Age Verification Popup Gate is a Wix App Market application that asks visitors to confirm their age before they see your Wix website: with Yes and No buttons on every plan, and, with a paid subscription, by typing their date or year of birth. Visitors who are too young see your message or are sent to an address you choose. Some features are available only under a paid subscription.
 
 ---
 
