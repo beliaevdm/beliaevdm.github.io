@@ -1,7 +1,7 @@
 ---
 layout: privacy
-title: "Privacy Policy — Slideshow, Slider & Gallery"
-app: "Slideshow, Slider & Gallery"
+title: "Privacy Policy — Image Slider Slideshow Gallery"
+app: "Image Slider Slideshow Gallery"
 updated: 26 December 2026
 changes:
   - "26 December 2026 — slides can show YouTube and Vimeo videos when the site owner adds them: what is loaded from these sites, and when (sections 3, 4 and 5). The dashboard also remembers that the first steps are done."

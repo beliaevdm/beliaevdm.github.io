@@ -40,7 +40,7 @@ policy:
 - [Popup Builder & Exit Intent](popup-builder-privacy)
 - [Ratewell: Product Reviews](product-reviews-privacy)
 - [Shopwise: Upsell & Bundles](store-booster-privacy)
-- [Slideshow, Slider & Gallery](slideshow-privacy)
+- [Image Slider Slideshow Gallery](slideshow-privacy)
 - [Live Chat & AI Chatbot Widget](live-chat-privacy)
 - [Spin Wheel & Spin to Win Popup](spin-wheel-privacy)
 - [Text Animation Scrolling Text](text-animation-privacy)

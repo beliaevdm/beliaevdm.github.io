@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Slideshow, Slider & Gallery
+title: Terms of Service — Image Slider Slideshow Gallery
 ---
 
-# Terms of Service — Slideshow, Slider & Gallery
+# Terms of Service — Image Slider Slideshow Gallery
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Slideshow, Slider & Gallery app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Image Slider Slideshow Gallery app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Slideshow, Slider & Gallery is a Wix App Market application that shows the images you choose on your Wix website as a slideshow, a carousel, a grid or a masonry gallery, with captions, links and a full-screen view. Some features are available only under a paid subscription.
+Image Slider Slideshow Gallery is a Wix App Market application that shows the images and videos you choose on your Wix website as a slideshow, a carousel, a grid or a masonry gallery, with captions, links and a full-screen view. Some features are available only under a paid subscription.
 
 ---
 

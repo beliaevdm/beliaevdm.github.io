@@ -37,7 +37,7 @@ them; each app's policy adds what that app handles.
 | Popup Builder & Exit Intent | [Privacy](popup-builder-privacy) | [Terms](popup-builder-terms) |
 | Ratewell: Product Reviews | [Privacy](product-reviews-privacy) | [Terms](product-reviews-terms) |
 | Shopwise: Upsell & Bundles | [Privacy](store-booster-privacy) | [Terms](store-booster-terms) |
-| Slideshow, Slider & Gallery | [Privacy](slideshow-privacy) | [Terms](slideshow-terms) |
+| Image Slider Slideshow Gallery | [Privacy](slideshow-privacy) | [Terms](slideshow-terms) |
 | Live Chat & AI Chatbot Widget | [Privacy](live-chat-privacy) | [Terms](live-chat-terms) |
 | Spin Wheel & Spin to Win Popup | [Privacy](spin-wheel-privacy) | [Terms](spin-wheel-terms) |
 | Text Animation Scrolling Text | [Privacy](text-animation-privacy) | [Terms](text-animation-terms) |
