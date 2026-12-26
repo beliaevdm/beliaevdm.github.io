@@ -55,3 +55,4 @@ policy:
 - [Pie Chart, Bar Chart & Graphs](charts-graphs-privacy)
 - [Product Options & Swatches](product-options-privacy)
 - [Translate Website & Languages](site-translation-privacy)
+- [Vacation Rental Booking](rental-calendar-privacy)

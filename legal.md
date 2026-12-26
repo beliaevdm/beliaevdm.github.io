@@ -52,5 +52,6 @@ them; each app's policy adds what that app handles.
 | Pie Chart, Bar Chart & Graphs | [Privacy](charts-graphs-privacy) | [Terms](charts-graphs-terms) |
 | Product Options & Swatches | [Privacy](product-options-privacy) | [Terms](product-options-terms) |
 | Translate Website & Languages | [Privacy](site-translation-privacy) | [Terms](site-translation-terms) |
+| Vacation Rental Booking | [Privacy](rental-calendar-privacy) | [Terms](rental-calendar-terms) |
 
 Contact: bieliaiev.d@gmail.com
