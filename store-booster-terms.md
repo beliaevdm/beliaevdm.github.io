@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Shopwise: Upsell & Bundles
+title: Terms of Service — Trust Badges BOGO & Bundles
 ---
 
-# Terms of Service — Shopwise: Upsell & Bundles
+# Terms of Service — Trust Badges BOGO & Bundles
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Shopwise: Upsell & Bundles app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Trust Badges BOGO & Bundles app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Shopwise: Upsell & Bundles is a Wix App Market application for Wix Stores that adds sales boosters to your store: product bundles and volume discounts, a free-shipping goal bar and upsell offers in the side cart, trust and payment badges, a sticky add-to-cart bar, a promo bar, a sale timer, a low-stock line and recent-sales pop-ups. Discounts are created as your store's own automatic discounts and are applied by your store's checkout.
+Trust Badges BOGO & Bundles is a Wix App Market application for Wix Stores that adds sales boosters to your store: product bundles and volume discounts, a free-shipping goal bar and upsell offers in the side cart, trust and payment badges, a sticky add-to-cart bar, a promo bar, a sale timer, a low-stock line and recent-sales pop-ups. Discounts are created as your store's own automatic discounts and are applied by your store's checkout.
 
 ---
 

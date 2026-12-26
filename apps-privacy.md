@@ -39,7 +39,7 @@ policy:
 - [Form Builder & Contact Forms](form-builder-privacy)
 - [Popup Builder & Exit Intent](popup-builder-privacy)
 - [Product Reviews Star Rating](product-reviews-privacy)
-- [Shopwise: Upsell & Bundles](store-booster-privacy)
+- [Trust Badges BOGO & Bundles](store-booster-privacy)
 - [Image Slider Slideshow Gallery](slideshow-privacy)
 - [Live Chat & AI Chatbot Widget](live-chat-privacy)
 - [Spin Wheel & Spin to Win Popup](spin-wheel-privacy)

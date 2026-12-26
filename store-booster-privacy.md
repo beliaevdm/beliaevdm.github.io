@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Shopwise Upsell & Trust Badges"
-app: "Shopwise Upsell & Trust Badges"
-updated: 20 December 2026
+title: "Privacy Policy — Trust Badges BOGO & Bundles"
+app: "Trust Badges BOGO & Bundles"
+updated: 26 December 2026
 changes:
+  - "26 December 2026 — the app is now called Trust Badges BOGO & Bundles (its dashboard still says Shopwise). What it reads, keeps and sends did not change."
   - "20 December 2026 — announced 14 days ahead: from 3 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "5 December 2026 — version 1.28: the visitor's browser keeps a copy of the store's Shopwise settings and of the offers of the last 12 products the visitor opened, so a repeat view shows them at once; nothing new is sent to or stored by the app."
   - "4 December 2026 — version 2.3: Buy X get Y offers and the free gift for a cart amount (the ids of the products in a visitor's cart and how many of each go with the request for the cart's offers; they are not stored). Version 2.2: on multilingual sites the page's language code goes with the app's requests."
