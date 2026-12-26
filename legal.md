@@ -30,7 +30,7 @@ them; each app's policy adds what that app handles.
 | Crumb: Cookie Consent & CCPA | [Privacy](cookie-consent-privacy) | [Terms](cookie-consent-terms) |
 | Logo Carousel & Client Logos | [Privacy](logo-carousel-privacy) | [Terms](logo-carousel-terms) |
 | Search Bar & Site Search Box | [Privacy](site-search-privacy) | [Terms](site-search-terms) |
-| Richly: Schema Markup | [Privacy](schema-markup-privacy) | [Terms](schema-markup-terms) |
+| Schema Markup Structured Data | [Privacy](schema-markup-privacy) | [Terms](schema-markup-terms) |
 | Folio: PDF Viewer & Flipbook | [Privacy](pdf-flipbook-privacy) | [Terms](pdf-flipbook-terms) |
 | Daywise: Event Calendar & iCal | [Privacy](event-calendar-privacy) | [Terms](event-calendar-terms) |
 | Form Builder & Contact Forms | [Privacy](form-builder-privacy) | [Terms](form-builder-terms) |

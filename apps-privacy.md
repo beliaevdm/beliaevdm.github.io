@@ -33,7 +33,7 @@ policy:
 - [Crumb: Cookie Consent & CCPA](cookie-consent-privacy)
 - [Logo Carousel & Client Logos](logo-carousel-privacy)
 - [Search Bar & Site Search Box](site-search-privacy)
-- [Richly: Schema Markup](schema-markup-privacy)
+- [Schema Markup Structured Data](schema-markup-privacy)
 - [Folio: PDF Viewer & Flipbook](pdf-flipbook-privacy)
 - [Daywise: Event Calendar & iCal](event-calendar-privacy)
 - [Form Builder & Contact Forms](form-builder-privacy)

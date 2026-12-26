@@ -1,9 +1,10 @@
 ---
 layout: privacy
-title: "Privacy Policy — Richly: Schema Markup"
-app: "Richly: Schema Markup"
-updated: 18 December 2026
+title: "Privacy Policy — Schema Markup Structured Data"
+app: "Schema Markup Structured Data"
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — the app is now called Schema Markup Structured Data; changes the site owner has not published yet are kept in the owner's own browser (section 4); section 3 says that publishing also reads the site's own pages. Visitors' information is not affected."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."
   - "23 November 2026 — first version."
 ---
@@ -19,7 +20,7 @@ are included.
 **What the app writes to the site:** the published details become structured data (JSON-LD) in the SEO settings of
 the site's pages, where search engines read them. These are public by design: the owner chooses what to publish. To
 avoid duplicate data the app reads the site's page list and SEO settings, and reads the site's own published pages
-the way a search engine sees them (the Check tab).
+the way a search engine sees them (when the owner publishes, and on the Check tab).
 
 **Visitors:** the app collects **no data from visitors**. Nothing of the app runs in visitors' browsers; the markup is
 part of the page as the site serves it.
@@ -27,7 +28,10 @@ part of the page as the site serves it.
 ## 4. Cookies and browser storage
 
 The app **does not set any cookies** and stores nothing in visitors' browsers. In the site owner's dashboard,
-`localStorage` remembers whether a short review request was already shown. From 2 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
+`localStorage` remembers whether a short review request was already shown and which first steps the owner has done, and
+keeps the changes the owner has not published yet (business details and page blocks), so they are not lost when the
+page is closed. They stay in that browser until they are published or discarded, and are not sent anywhere before
+the owner publishes. From 2 January 2027 the dashboard also keeps in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
 
