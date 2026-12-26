@@ -1,16 +1,18 @@
 ---
 layout: privacy
-title: "Privacy Policy — Ratewell: Product Reviews"
-app: "Ratewell: Product Reviews"
-updated: 18 December 2026
+title: "Privacy Policy — Product Reviews Star Rating"
+app: "Product Reviews Star Rating"
+updated: 26 December 2026
 changes:
+  - "26 December 2026 — the app is now called Product Reviews Star Rating (before: Ratewell). A site owner can also ask people who bought in the last 14, 30 or 60 days for a review, and photos of imported reviews are copied to the owner's own site (section 3)."
   - "18 December 2026 — photos a visitor uploaded but never sent with a review are now deleted after about a day (section 6). Announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panels in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not otherwise affected."
   - "2 December 2026 — first version."
 ---
 ## 3. Information the app processes
 
 **What the site owner enters:** design and text settings, moderation choices, review-request email texts, public
-replies to reviews, and reviews imported from a CSV file. Stored in the site's Wix collections.
+replies to reviews, and reviews imported from a CSV file. Stored in the site's Wix collections. When the file has links
+to review photos, Wix copies these photos from the addresses in the file into the site's Wix Media Manager.
 
 **Visitors who write a review:** star rating, optional title, review text, name, email address and up to five
 photos. The review, the name and the email are stored in the site's Wix collections; photos are stored in the site's
@@ -25,7 +27,8 @@ stored, and the code cannot be turned back into it or linked across days.
 
 **Buyers (review-request emails, Premium):** when the site owner turns review requests on, the app reads the store's
 orders placed after that moment (order number, buyer email and first name, the products bought, payment and delivery
-status) and keeps a log of each request: order number, email, first name, products and what was sent. The email is
+status). If the owner chooses to ask past buyers too, it also reads the orders of the last 14, 30 or 60 days before that
+choice; before the choice the dashboard only shows the owner how many buyers that would be. The app keeps a log of each request: order number, email, first name, products and what was sent. The email is
 sent by Wix through the site's email service and counts toward the site's email quota; its links are signed so that
 only that buyer's review gets the "Verified buyer" badge. A buyer who unsubscribes is kept on an opt-out list as a
 keyed one-way code of the email address only.

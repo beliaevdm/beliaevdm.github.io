@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Terms of Service — Ratewell: Product Reviews
+title: Terms of Service — Product Reviews Star Rating
 ---
 
-# Terms of Service — Ratewell: Product Reviews
+# Terms of Service — Product Reviews Star Rating
 
 _Last updated: December 2026_
 
@@ -11,13 +11,13 @@ _Last updated: December 2026_
 
 ## 1. Acceptance of Terms
 
-By installing or using the Ratewell: Product Reviews app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
+By installing or using the Product Reviews Star Rating app ("the App") from the Wix App Market, you ("Site Owner") agree to these Terms of Service. If you do not agree, do not install the App.
 
 ---
 
 ## 2. Description of Service
 
-Ratewell: Product Reviews is a Wix App Market application that lets buyers rate products and write reviews with photos on the product pages of your Wix store, shows star ratings and reviews to your visitors, and lets you moderate, reply to, import and export reviews. Some features, such as review-request emails, are available only under a paid subscription.
+Product Reviews Star Rating is a Wix App Market application that lets buyers rate products and write reviews with photos on the product pages of your Wix store, shows star ratings and reviews to your visitors, and lets you moderate, reply to, import and export reviews. Some features, such as review-request emails, are available only under a paid subscription.
 
 ---
 

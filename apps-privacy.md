@@ -38,7 +38,7 @@ policy:
 - [Daywise: Event Calendar & iCal](event-calendar-privacy)
 - [Form Builder & Contact Forms](form-builder-privacy)
 - [Popup Builder & Exit Intent](popup-builder-privacy)
-- [Ratewell: Product Reviews](product-reviews-privacy)
+- [Product Reviews Star Rating](product-reviews-privacy)
 - [Shopwise: Upsell & Bundles](store-booster-privacy)
 - [Image Slider Slideshow Gallery](slideshow-privacy)
 - [Live Chat & AI Chatbot Widget](live-chat-privacy)
