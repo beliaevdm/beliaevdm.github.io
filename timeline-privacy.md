@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Timeline & Company History"
 app: "Timeline & Company History"
-updated: 21 December 2026
+updated: 26 December 2026
 changes:
+  - "26 December 2026 — the dashboard remembers in the owner's browser which setup steps are done (section 4)."
   - "21 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -26,7 +27,8 @@ the editor (section 5); none from visitors.
 The app **does not set any cookies**. In the visitor's browser it keeps a copy of the live timeline in
 `sessionStorage` (keys starting with `tlc-timeline-v2-`), so the timeline appears at once on the next page of the same
 visit; the browser deletes it when the tab is closed. In the site owner's dashboard, `localStorage` remembers whether
-a short review request was already shown. From 27 December 2026 the dashboard and the settings panel in the editor
+a short review request was already shown, whether a timeline has been placed on a page and when one first went live
+(so the setup steps are not shown again). From 27 December 2026 the dashboard and the settings panel in the editor
 also keep in `localStorage` which anonymous counts were already sent today (event names and a date; section 7).
 
 ## 5. Third-party services
@@ -34,8 +36,8 @@ also keep in `localStorage` which anonymous counts were already sent today (even
 The app uses **no third-party analytics, tracking or advertising services** and loads no outside fonts. Images added
 from the site's media are served by Wix. If the site owner adds an image by pasting a link to a picture on another
 website, the visitor's browser loads that picture from that website, which then receives the usual request data (such
-as the visitor's IP address and browser type) under its own policy. The pictures of the first-run sample timeline are
-drawn by the app itself. A link the owner adds to an event opens its page only when the visitor clicks it. Links in
+as the visitor's IP address and browser type) under its own policy. The pictures of the first-run sample timeline and
+of the ready stories are drawn by the app itself. A link the owner adds to an event opens its page only when the visitor clicks it. Links in
 the dashboard lead to the app's page on the Wix App Market.
 
 **Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send
