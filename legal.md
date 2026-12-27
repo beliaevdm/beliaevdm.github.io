@@ -51,6 +51,7 @@ them; each app's policy adds what that app handles.
 | Affiliate Program & Partners | [Privacy](affiliate-program-privacy) | [Terms](affiliate-program-terms) |
 | Pie Chart, Bar Chart & Graphs | [Privacy](charts-graphs-privacy) | [Terms](charts-graphs-terms) |
 | Product Options & Swatches | [Privacy](product-options-privacy) | [Terms](product-options-terms) |
+| Product Personalizer & Upload | [Privacy](product-personalizer-privacy) | [Terms](product-personalizer-terms) |
 | Translate Website & Languages | [Privacy](site-translation-privacy) | [Terms](site-translation-terms) |
 | Vacation Rental Booking | [Privacy](rental-calendar-privacy) | [Terms](rental-calendar-terms) |
 

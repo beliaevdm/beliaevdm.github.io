@@ -54,5 +54,6 @@ policy:
 - [Affiliate Program & Partners](affiliate-program-privacy)
 - [Pie Chart, Bar Chart & Graphs](charts-graphs-privacy)
 - [Product Options & Swatches](product-options-privacy)
+- [Product Personalizer & Upload](product-personalizer-privacy)
 - [Translate Website & Languages](site-translation-privacy)
 - [Vacation Rental Booking](rental-calendar-privacy)
