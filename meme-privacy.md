@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Meme Maker: Meme Generator"
 app: "Meme Maker: Meme Generator"
-updated: 20 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 10 January 2027, when the site owner's email form has a consent box, the words of that box are kept together with the email address of the visitor who ticked it, so the owner can show what was agreed to (section 3)."
   - "20 December 2026 — announced 14 days ahead: from 3 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
 ---
@@ -17,7 +18,7 @@ from their own device are **never uploaded** to the app's server or to the site.
 happen on the visitor's device.
 
 **Email before download (only if the site owner turns it on):** the email address, the name if the site owner asks
-for it, and which template was used. The app also adds the visitor to the site owner's Wix Contacts.
+for it, and which template was used. From 10 January 2027, if the form has a consent box, also the words of the box the visitor ticked. The app also adds the visitor to the site owner's Wix Contacts.
 
 **Usage counts:** anonymous counters per generator and day (views, memes started, downloads, shares and how often each
 template was used). They contain no personal data and no meme content.
