@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Popup Builder & Exit Intent"
 app: "Popup Builder & Exit Intent"
-updated: 25 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — the page address kept with a sign-up no longer includes a site member's name or an order or booking number (section 3). Less is stored than before."
   - "25 December 2026 — the app is now called Popup Builder & Exit Intent (before: Popwise: Popup Builder & Email). The dashboard remembers in the owner's browser which first steps are done (section 4), and reads the site's address and main language to show links and ready-made texts (section 3). Visitors' data is not affected."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "2 December 2026 — first version."
@@ -20,7 +21,8 @@ signs up.
 a popup from a button or link and to offer ready-made texts in that language. Neither is stored.
 
 **Sign-ups (sent by visitors):** the email address, the name (only if the popup asks for it), whether the consent box
-was ticked, the address of the page the visitor signed up on, the popup and the time. Stored in the site's Wix
+was ticked, the address of the page the visitor signed up on (without a site member's name or an order or booking number: such an
+address is cut before it is stored), the popup and the time. Stored in the site's Wix
 collection and shown only to the site owner in the app dashboard, where they can be exported as CSV. One email signs
 up to one popup once; a repeat sign-up is not stored again.
 
