@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Age Verification Popup Gate"
 app: "Age Verification Popup Gate"
-updated: 26 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "26 December 2026 — the app's new name; new settings of the site owner are named (small print with a link, the language of the words), and the app reads the languages of the site from Wix (section 3). Visitors' data is not affected."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "8 November 2026 — first version."
@@ -19,7 +20,7 @@ my live site" link, to offer words in the site's language and to know which feat
 
 **Visitors:** the app collects **no personal data from visitors**. A date or year of birth that a visitor types is
 checked inside the visitor's browser against the minimum age and is **never stored or sent anywhere**; the app keeps
-only the outcome described in section 4. Nothing about the visitor is sent to us or anyone else.
+only the outcome described in section 4. Nothing about the visitor is sent to us or anyone else (if the app itself fails: section 5).
 
 ## 4. Cookies and browser storage
 
@@ -41,7 +42,7 @@ in `localStorage` which anonymous counts were already sent today (event names an
 
 **Our own server (from 2 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
 form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
-in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 The app uses **no analytics, tracking or advertising services** of its own. The only files the gate loads are the logo
 and background image the site owner picked from the site's own media, served by Wix (as a copy scaled to the screen). If the site owner sets an address

@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Country Blocker & IP Blocker"
 app: "Country Blocker & IP Blocker"
-updated: 24 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "24 December 2026 — the ready block page text can be shown in the visitor's own language, chosen inside their browser and sent nowhere; the owner can put their own network address on a list with one press; the dashboard remembers that the first steps are finished (sections 3 and 4)."
   - "18 December 2026 — the anonymous counts and the help form start on 28 December 2026 (not 27 December), so that they come a full 14 days after they were announced here on 14 December."
   - "16 December 2026 — the owner's devices keep up to four pass tokens (`cb-passes`) so links opened one after another all keep working; the dashboard shows the owner their own network address (not stored) to warn before an IP list would block them (sections 3 and 4)."
@@ -65,7 +66,7 @@ country comes from Wix's network, and the cloud-server ranges are the lists the 
 the app itself. If the site owner sets an address to send visitors to, those visitors go to that address, which is
 chosen by the owner and not controlled by us.
 
-**Our own server (from 28 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 28 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

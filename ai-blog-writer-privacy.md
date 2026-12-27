@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — AI Blog Writer SEO Blog Posts"
 app: "AI Blog Writer SEO Blog Posts"
-updated: 26 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's dashboard can tell our own server that it failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies). Visitors' information is not affected."
   - "26 December 2026 — new app name; topic ideas can be asked for a subject and for a list of posts (what is sent to the AI models is described below); the site's name is offered as the business name; the page address of a post you publish is read to link to it; a writing sample is not stored."
   - "14 December 2026 — first version."
 ---
@@ -53,7 +54,7 @@ Runware's image server into the site owner's browser.
 
 **Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's
 help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is
-described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+described in sections 7, 9 and 10. From 11 January 2027 the app's dashboard can also send this server an anonymous signal when it fails: the app's name, its version and the kind of error (section 7). Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

@@ -4,6 +4,7 @@ title: "Privacy Policy — Popup Builder & Exit Intent"
 app: "Popup Builder & Exit Intent"
 updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "27 December 2026 — the page address kept with a sign-up no longer includes a site member's name or an order or booking number (section 3). Less is stored than before."
   - "25 December 2026 — the app is now called Popup Builder & Exit Intent (before: Popwise: Popup Builder & Email). The dashboard remembers in the owner's browser which first steps are done (section 4), and reads the site's address and main language to show links and ready-made texts (section 3). Visitors' data is not affected."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
@@ -53,7 +54,7 @@ sent today (event names and a date; section 7).
 
 **Our own server (from 2 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
 form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
-in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 The app uses **no analytics, tracking or advertising services** and, apart from our own server described below, contacts
 no outside service of its own:

@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — League Table Sports Standings"
 app: "League Table Sports Standings"
-updated: 25 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "25 December 2026 — the app is now called League Table Sports Standings; section 4 says that a visitor who switches between several competitions has a copy of each opened one in the tab's session storage, and that the dashboard remembers that the setup steps were closed. No new data is collected."
   - "18 December 2026 — the anonymous counts and the help form start on 28 December 2026 (not 27 December), so that they come a full 14 days after they were announced here on 14 December."
   - "14 December 2026 — from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps, announced this on 12 December 2026). Visitors' information is not affected."
@@ -41,7 +42,7 @@ stored in and served from Wix's own services, and crest images are served from W
 date, time and venue, or a calendar file is made in the visitor's own browser. Team links the site owner adds open
 the pages the site owner chose, which have their own privacy policies.
 
-**Our own server (from 28 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 28 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

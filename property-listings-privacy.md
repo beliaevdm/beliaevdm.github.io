@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Property Listings & Search"
 app: "Property Listings & Search"
-updated: 23 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "23 December 2026 — a property page can have a “Show map” button (only for properties the site owner gave a position on the map): the map comes from OpenStreetMap and is loaded only when a visitor presses the button. In the dashboard, “Find on the map” sends the typed property address to OpenStreetMap's search, only when the site owner presses it. A link to the site owner's own booking page can be added. Nothing else changes for visitors."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "31 October 2026 — the spam-limit hash is now made with a server-side secret key; before, it was an unkeyed hash of the network address, the board and the date, which could be matched by trying every possible address."
@@ -44,7 +45,7 @@ opened in a browser does ([OpenStreetMap Foundation privacy policy](https://osmf
 OpenStreetMap. In the dashboard, when the site owner presses “Find on the map”, the owner's browser sends the address and town typed for that property to
 OpenStreetMap's search service (nominatim.openstreetmap.org).
 
-**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Crumb: Cookie Consent & CCPA"
 app: "Crumb: Cookie Consent & CCPA"
-updated: 24 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's dashboard can tell our own server that it failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies). Visitors' information is not affected."
   - "24 December 2026 — new: the banner can follow the language set in the visitor's browser (read in the browser only, not stored or sent), the app reads the languages of the site from Wix to start with the right texts, and the owner's dashboard remembers that the first steps card or the note about the site's languages was closed."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "11 November 2026 — first version."
@@ -52,7 +53,7 @@ When the site owner leaves "Consent Mode" on, the app writes consent signals (gr
 advertising) into the page's standard tag data layer, where the site's own analytics and advertising tags, if any,
 read them; those tags are chosen by the site owner and are not controlled by us.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's dashboard can also send this server an anonymous signal when it fails: the app's name, its version and the kind of error (section 7). Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

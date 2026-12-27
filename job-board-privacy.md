@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Job Board & Careers: Hirewise"
 app: "Job Board & Careers: Hirewise"
-updated: 25 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "25 December 2026 — new functions that only the site owner uses: a job description written with AI (the job's title, facts and the owner's notes go to Wix's AI service, nothing about candidates) and answers to a candidate sent from the dashboard (sections 3, 5 and 6)."
   - "18 December 2026 — the anonymous counts and the help form start on 28 December 2026 (not 27 December), so that they come a full 14 days after they were announced here on 14 December."
   - "14 December 2026 — from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps, announced this on 12 December 2026). Visitors' information is not affected."
@@ -74,7 +75,7 @@ privacy policy.
 
 **Wix's AI assistant in the dashboard:** when the site owner asks Wix's assistant about their applications or jobs (for example "who applied for the driver job this week?"), the app answers it with the matching applications — name, email address, phone number, link, message, status, the owner's private note and date — or a summary, or the list of jobs. The app answers only the site owner's own questions inside their dashboard, reads nothing it does not already show in the app's dashboard, sends no CV files and changes nothing. Wix's handling of what its assistant receives is covered by Wix's own terms with the site owner.
 
-**Our own server (from 28 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 28 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

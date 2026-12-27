@@ -4,6 +4,7 @@ title: "Privacy Policy — Seasonal Effects & Snow"
 app: "Seasonal Effects & Snow"
 updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "27 December 2026 — the site owner's dashboard also remembers in `localStorage` that the first-steps card was closed, and reads the browser's time zone and language to suggest the holidays of the owner's country (nothing is sent). Visitors' information is not affected."
   - "16 December 2026 — the site owner's dashboard also keeps in `localStorage` the owner's \"Keep it as it is\" choice on the season card (which seasonal effects stay on after their season). Visitors' information is not affected."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
@@ -19,7 +20,7 @@ app's script in the site's Wix settings. The app reads the site's address and pl
 may show and which features are included.
 
 **Visitors:** the app collects **no personal data from visitors**. The effect is drawn in the visitor's browser from
-the settings delivered with the page; nothing about the visitor is sent to us or anyone else.
+the settings delivered with the page; nothing about the visitor is sent to us or anyone else (if the app itself fails: section 5).
 
 ## 4. Cookies and browser storage
 
@@ -33,7 +34,7 @@ can remove it by clearing the site's data in the browser. In the site owner's da
 
 The app uses **no third-party analytics, tracking or advertising services**. Images chosen for an effect load from the site's own Wix media.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

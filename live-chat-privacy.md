@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Live Chat & AI Chatbot Widget"
 app: "Live Chat & AI Chatbot Widget"
-updated: 25 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "25 December 2026 — new name (before: Live Chat & Chatbot: Chatwell). New-chat emails can carry a link that opens that one chat on the site owner's website for 7 days, so the owner can answer from a phone; the site owner can try the AI answers in the dashboard on every plan. Corrected: replies written in Wix Inbox are not brought back into the chat (sections 3, 4 and 6)."
   - "20 December 2026 — announced 14 days ahead: from 3 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "8 December 2026 — first version."
@@ -65,7 +66,7 @@ the sound for new messages is on. From 3 January 2027 the dashboard also keeps i
 
 **Our own server (from 3 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
 form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
-in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 The app uses **no analytics, tracking or advertising services** and contacts no outside service of its own for visitors' data: chats,
 emails, Inbox copies, contacts and AI answers all stay with Wix's own services described above. If the site owner

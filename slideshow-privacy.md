@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Image Slider Slideshow Gallery"
 app: "Image Slider Slideshow Gallery"
-updated: 26 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "26 December 2026 — slides can show YouTube and Vimeo videos when the site owner adds them: what is loaded from these sites, and when (sections 3, 4 and 5). The dashboard also remembers that the first steps are done."
   - "16 December 2026 — announced 15 days ahead: from 31 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."
   - "7 December 2026 — first version."
@@ -40,7 +41,7 @@ visitor's network address, browser details and the address of the site, and may 
 [Google](https://policies.google.com/privacy), [Vimeo](https://vimeo.com/privacy). When the owner pastes a video link in the dashboard, the
 owner's browser asks YouTube or Vimeo for the title and picture of that video.
 
-**Our own server (from 31 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 31 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

@@ -2,8 +2,9 @@
 layout: privacy
 hub: true
 title: "Privacy Policy"
-updated: 31 October 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "31 October 2026 — first version: the general policy for all our apps, with links to what each app handles."
 ---
 ## 3–6. What each app handles

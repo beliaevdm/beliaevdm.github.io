@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Quote Calculator & Estimates"
 app: "Quote Calculator & Estimates"
-updated: 22 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "22 December 2026 (version 10.39) — a request now carries a random number made in the visitor's browser, so that a second try after a lost connection is not stored twice, and the request notes when the webhook or the email to the site owner did not go through, so that the owner can see it. The number says nothing about the visitor. Section 4 also names two small settings the dashboard remembers. No new personal data and no new recipient. The app is now called Quote Calculator & Estimates (it was Instant Quote Calculator)."
   - "20 December 2026 (version 10.34) — the site owner can add a \"Pay online\" button to the thank-you screen and the visitor's copy of the estimate, which opens the site owner's own payment page (their PayPal.me page or another link they enter) with the amount to pay. The request stores that amount. The app sends no personal data to that page (the address carries only the amount), takes no payments and sees none; the payment is between the visitor and the site owner. The dashboard's server also reads a public file on our website to tell the site owner when a newer version of the app exists (nothing about the site is sent). No new personal data and no new recipient."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
@@ -69,7 +70,7 @@ passes them events about its own use (started, price shown, request sent) inside
 none of these services itself, and the site owner's settings for them apply. The optional webhook (section 3) sends
 data to the service the site owner chose. The app takes no payments: the optional payment button (section 3) only opens the site owner's own payment page, whose provider the site owner chose and is responsible for. The dashboard's server reads one public file on our website (beliaevdm.github.io) to learn the newest version of the app; it sends nothing about the site or its owner.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — WhatsApp Chat Button Messenger"
 app: "WhatsApp Chat Button Messenger"
-updated: 26 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "26 December 2026 — the app is now called WhatsApp Chat Button Messenger. The record of a click gets a random number of its own (so that a click sent twice is counted once), and the page address in it is shortened on member, order and booking pages, so that no member name or order number is kept (section 3)."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "2 December 2026 — first version."
@@ -45,7 +46,7 @@ The app uses **no analytics, tracking or advertising services** of its own.
 
 **Our own server (from 2 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
 form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
-in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 When a visitor clicks to start a chat, the
 browser opens the service the site owner set up for that button — WhatsApp (`wa.me`, `web.whatsapp.com`), Telegram

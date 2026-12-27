@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Daywise: Event Calendar & iCal"
 app: "Daywise: Event Calendar & iCal"
-updated: 24 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "24 December 2026 — version 2.5: an iCal link is read about every hour while visitors open the calendar (every six hours before), and again when the site owner changes the calendar's time zone. Events marked private in the source calendar are not imported. What is stored about visitors does not change."
   - "16 December 2026 — version 2.0: when a visitor suggests an event, the site owner gets a notification in the Wix dashboard and the Wix app (through Wix's own notification service) with the visitor's name, the event title and the calendar name. Links in what the visitor typed are cut out. Nothing else is sent; the visitor's email address is not in the notification."
   - "15 December 2026 — a feature the site owner can switch on (off by default, Premium): a “Suggest an event” form, where a visitor sends an event together with their name and email address. It is kept in the site's own collection, shown only to the site owner, and the name and email are removed when the owner approves or rejects the suggestion, or 30 days after the suggested date at the latest. To limit abuse, the app's server keeps the sender's network address (IPv6 shortened to its network) in memory for at most an hour. A search box and a print button work only in the visitor's browser."
@@ -49,7 +50,7 @@ and "add to calendar" either saves a calendar file made in the visitor's browser
 service with the event filled in — only when the visitor clicks. An iCal feed is downloaded by the app's server from
 the address the site owner entered.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

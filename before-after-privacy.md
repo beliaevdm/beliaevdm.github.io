@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Before After Slider & Gallery"
 app: "Before After Slider & Gallery"
-updated: 25 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "25 December 2026 — new name of the app (before: Before & After Photo Compare); section 4 names two more notes the dashboard keeps in the site owner's browser. Visitors' data is not affected."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
@@ -24,7 +25,7 @@ loading; it is cleared when the tab is closed. In the site owner's dashboard, `l
 
 ## 5. Third-party services
 
-**Our own server (from 2 January 2027):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 2 January 2027):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 The app uses **no analytics, tracking or advertising services** of its own. Photos load from the site's own Wix media or from the https addresses the site owner entered. The
 sample comparison shown the first time the app is opened uses two illustrations hosted on GitHub Pages; it is shown

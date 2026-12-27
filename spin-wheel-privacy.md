@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Spin Wheel & Spin to Win Popup"
 app: "Spin Wheel & Spin to Win Popup"
-updated: 25 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "25 December 2026 — the app has a new name (it was Spin Wheel & Coupons: Spinwise); section 3 now says that the site owner can create the wheel's coupon codes with one press and that the app checks typed codes in the site's Wix coupons. No visitor information is involved."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."
   - "8 December 2026 — first version."
@@ -54,7 +55,7 @@ The app uses **no analytics, tracking or advertising services** and, apart from 
 spins, coupons, statistics, emails and contacts all stay with Wix's own services described above. On the app's own
 demo pages only, a demo panel script is loaded from this website (beliaevdm.github.io); it sends and stores nothing.
 
-**Our own server (from 2 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 2 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

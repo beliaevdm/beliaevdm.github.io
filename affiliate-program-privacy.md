@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Affiliate Program & Partners"
 app: "Affiliate Program & Partners"
-updated: 22 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "22 December 2026 — first version."
 ---
 ## 3. Information the app processes
@@ -52,7 +53,7 @@ anonymous counts were already sent today (event names and a date; section 7).
 
 **Our own server:** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the
 dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept
-is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 The app uses **no analytics, tracking or advertising services** of its own and sends no visitor data outside Wix. The app
 does not make payments: site owners pay their partners themselves, by the method they agree on.

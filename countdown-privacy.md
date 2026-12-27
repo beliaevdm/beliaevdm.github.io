@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Countdown Timer & Coming Soon"
 app: "Countdown Timer & Coming Soon"
-updated: 23 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "23 December 2026 — the app is now called “Countdown Timer & Coming Soon” (before: “Countdown Timer & Coming Soon”). Named more exactly: the logo and social links of a countdown, the start time, and the small technical notes kept in the browser tab. What is collected about visitors has not changed."
   - "16 December 2026 — the number of waitlist sign-ups one visitor can send in a short time is now limited; for this the visitor's network address is used in the server's memory for up to an hour and is not stored. A visitor who closes the sticky countdown bar keeps it closed for the rest of that browser tab (`sessionStorage`)."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
@@ -49,7 +50,7 @@ In the site owner's dashboard, `localStorage` remembers whether a short review r
 The app uses **no third-party analytics, tracking or advertising services**. From visitors' browsers it loads only the background image and the logo the site owner chose (normally from Wix
 media); Google Calendar and the owner's social pages open only when a visitor clicks them.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

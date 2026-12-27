@@ -4,6 +4,7 @@ title: "Privacy Policy — Product Image Background AI"
 app: "Product Image Background AI"
 updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's dashboard can tell our own server that it failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies). Visitors' information is not affected."
   - "27 December 2026 — the app is now called Product Image Background AI (before: AI Product Images & Photos). A finished image can also be added as the product's main photo, and the owner can pick a photo from the Media Manager to work from; it is handled like a product photo, on the owner's computer."
   - "18 December 2026 — the anonymous counts and the help form start on 28 December 2026 (not 27 December), so that they come a full 14 days after they were announced here on 14 December."
   - "14 December 2026 — from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps, announced this on 12 December 2026). Visitors' information is not affected."
@@ -52,7 +53,7 @@ background-removal model (BiRefNet, open source) from **Hugging Face** and the O
 each checked against a fixed checksum; these downloads carry no store data. AI backdrops are made through **Wix's AI
 models API** (run by **Runware**) as described above. Everything else stays inside Wix.
 
-**Our own server (from 28 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 28 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's dashboard can also send this server an anonymous signal when it fails: the app's name, its version and the kind of error (section 7). Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — QR Code Generator & Dynamic QR"
 app: "QR Code Generator & Dynamic QR"
-updated: 24 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "24 December 2026 — new functions of the dashboard described: the app opens the printed address of an editable code to check that it works, reads the site's list of redirects, and remembers in the owner's browser which first steps are done. Visitors' information is not affected."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "31 October 2026 — rewritten in the common format used for all our apps (roles, legal bases, rights, retention and how changes are announced)."
@@ -36,7 +37,7 @@ it is cleared when the tab is closed. In the site owner's dashboard, `localStora
 The app uses **no third-party analytics, tracking, advertising or short-link services**. A logo in a code loads from the site's
 own Wix media. Links inside codes open only when someone scans or taps them.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

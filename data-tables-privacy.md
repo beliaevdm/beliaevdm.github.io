@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Size Charts & Data Tables"
 app: "Size Charts & Data Tables"
-updated: 24 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "24 December 2026 — the app's new name; \"Find your size\": measurements a visitor types into a size chart are compared with the chart in the visitor's own browser, never sent and never stored."
   - "20 December 2026 — a table can show a CMS collection of the site: with the site owner's choice, the app reads that collection's items (inside Wix) and keeps a copy in the site's own app collections to show the columns the owner leaves visible. New Wix permissions: read the site's data items and list its collections. Nothing leaves Wix and nothing is collected from visitors. The dashboard also reads a public file on our own website to tell the owner when a newer version of the app is ready; nothing about the site, the owner or visitors is sent with it."
   - "15 December 2026 — size guide on store product pages: the page asks the app's server for the size chart of the product shown (the product's ID only); a visitor's choice of centimetres or inches is remembered in their browser. No personal data."
@@ -52,7 +53,7 @@ The app uses **no third-party analytics, tracking or advertising services**. Fro
 open only when a visitor clicks them. A linked sheet is fetched by the app's server from the address the site owner
 gave; that provider's own terms apply to the sheet.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

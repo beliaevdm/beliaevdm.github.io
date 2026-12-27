@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Quiz Maker: Trivia Quizzes"
 app: "Quiz Maker: Trivia Quizzes"
-updated: 19 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "19 December 2026 — announced 14 days ahead: from 3 January 2027 each new lead also keeps how the visitor reached the quiz: the page address (without its query), campaign tags (UTM), the referring site's name and whether the visit came from an ad click. The site owner sees it on the Business plan."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 December 2026 — the site owner's dashboard also keeps in `localStorage` the dates when a note about the Premium plan was last shown or closed, so it is not shown too often (no visitor data, nothing is sent to us)."
@@ -51,7 +52,7 @@ Facebook, X and WhatsApp that open only when a visitor clicks them. If the site 
 Manager, Google Analytics or a Meta Pixel, the quiz passes them events about its own use inside the visitor's
 browser; it loads none of these services itself.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

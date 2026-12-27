@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Payment Button PayPal & Stripe"
 app: "Payment Button PayPal & Stripe"
-updated: 26 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "26 December 2026 — a payment link can belong to one price; a click row has a random number, so one press is counted once; the app's new name."
   - "21 December 2026 — first version."
 ---
@@ -46,8 +47,7 @@ it and never learns whether a payment was made.
 
 **Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send
 anonymous counts, and the dashboard's help form sends the email address and message the owner types, to a server we
-run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from
-visitors' browsers.
+run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

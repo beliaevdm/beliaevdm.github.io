@@ -15,6 +15,8 @@ concerns two groups of people:
   it is used and act as an independent controller. Wix is a separate controller for your Wix account.
 - **Site visitors** — people who visit a site where the app is installed. Whatever the app handles about visitors,
   it handles on behalf of the site owner and only as the owner's settings say. The site owner is the controller of
-  that information and we act as their processor. If the app collects visitors' information on your site (section 3
+  that information and we act as their processor. The one exception is the
+  anonymous error signals described in section 7, for which we are responsible ourselves. If the app collects
+  visitors' information on your site (section 3
   says whether it does), mention it in your own site's privacy policy. Visitors who have questions about their data
   should contact the site owner first; we help site owners answer such requests.

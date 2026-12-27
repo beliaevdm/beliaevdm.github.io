@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Accessibility Widget"
 app: "Accessibility Widget"
-updated: 23 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's dashboard can tell our own server that it failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies). Visitors' information is not affected."
   - "23 December 2026 — version 1.42: the dyslexia-friendly font now comes with the app instead of fonts.cdnfonts.com; the site owner can write an accessibility statement that visitors read in the toolbar (sections 3 and 5); the site check can go through the pages of the owner's own site and keeps its last result in the owner's browser (section 4). Nothing new is sent to us. The note about two events sent to Wix was removed: the app has not sent them since November 2026."
   - "15 December 2026 — version 1.36: the new Read Aloud tool uses the speech built into the visitor's browser (some browsers send the text to their maker's online voices — section 5); the site owner's page check keeps its open state and report link in that browser tab's sessionStorage (section 4). Nothing new is sent to us."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
@@ -41,7 +42,7 @@ into the visitor's own browser. Some browsers produce the voice on their maker's
 voices in Chrome, Microsoft's in Edge), so the text read out goes to that company under the browser's own privacy
 terms; we never receive it.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's dashboard can also send this server an anonymous signal when it fails: the app's name, its version and the kind of error (section 7). Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

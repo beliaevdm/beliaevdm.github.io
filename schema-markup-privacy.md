@@ -4,6 +4,7 @@ title: "Privacy Policy — Schema Markup Structured Data"
 app: "Schema Markup Structured Data"
 updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's dashboard can tell our own server that it failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies). Visitors' information is not affected."
   - "27 December 2026 — the app is now called Schema Markup Structured Data; changes the site owner has not published yet are kept in the owner's own browser (section 4); section 3 says that publishing also reads the site's own pages. Visitors' information is not affected."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."
   - "23 November 2026 — first version."
@@ -40,7 +41,7 @@ public schema.org vocabulary. Links in the dashboard open Google's Rich Results 
 a new window for the page the owner picks; the app itself sends nothing to them. Other links lead to the app's page
 on the Wix App Market.
 
-**Our own server (from 2 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 2 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's dashboard can also send this server an anonymous signal when it fails: the app's name, its version and the kind of error (section 7). Nothing is sent from visitors' browsers.
 
 ## 6. How long data is kept, and how to delete it
 

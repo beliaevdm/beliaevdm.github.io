@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Number Counter &#124; Stats Up"
 app: "Number Counter &#124; Stats Up"
-updated: 23 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "23 December 2026 — version 1.25: a number that updates itself keeps its start date, its step and the time zone of the browser it was set up in; the site's plan and main language kept by the app are named; the dashboard remembers in the site owner's own browser that the first steps are done. Visitors' information is not affected."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "9 November 2026 — first version."
@@ -34,7 +35,7 @@ The app uses **no third-party analytics, tracking or advertising services** and 
 number fonts are fonts already installed on the visitor's device, and the icons are drawn by the app itself. Links in
 the dashboard lead to the app's page on the Wix App Market.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 

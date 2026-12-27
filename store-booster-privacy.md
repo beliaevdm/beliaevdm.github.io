@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Trust Badges BOGO & Bundles"
 app: "Trust Badges BOGO & Bundles"
-updated: 26 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "26 December 2026 — the app is now called Trust Badges BOGO & Bundles (its dashboard still says Shopwise). What it reads, keeps and sends did not change."
   - "20 December 2026 — announced 14 days ahead: from 3 January 2027 the site owner's dashboard sends anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' data is not affected."
   - "5 December 2026 — version 1.28: the visitor's browser keeps a copy of the store's Shopwise settings and of the offers of the last 12 products the visitor opened, so a repeat view shows them at once; nothing new is sent to or stored by the app."
@@ -63,7 +64,7 @@ dashboard, `localStorage` remembers whether a short review request for this app 
 
 **Our own server (from 3 January 2027):** the site owner's dashboard sends anonymous counts, and the dashboard's help
 form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described
-in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 The app uses **no analytics, tracking or advertising services** of its own and sends no visitor or store data outside Wix. Product
 pictures are shown from Wix's image servers. Discounts are applied by the store's own checkout.

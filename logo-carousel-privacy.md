@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Logo Carousel & Client Logos"
 app: "Logo Carousel & Client Logos"
-updated: 23 December 2026
+updated: 27 December 2026
 changes:
+  - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "23 December 2026 — version 1.16: the dashboard remembers in the site owner's own browser that the first steps are done and since when a carousel has been live; the site's plan and main language kept by the app are named. Visitors' information is not affected."
   - "12 December 2026 — announced 14 days ahead: from 27 December 2026 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types. Visitors' information is not affected."
   - "15 November 2026 — first version."
@@ -37,7 +38,7 @@ as the visitor's IP address and browser type) under its own policy. The sample l
 drawn by the app itself. A logo the owner links to another page opens that page only when the visitor clicks it.
 Links in the dashboard lead to the app's page on the Wix App Market.
 
-**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. Nothing is sent from visitors' browsers.
+**Our own server (from 27 December 2026):** the site owner's dashboard and the settings panel in the editor send anonymous counts, and the dashboard's help form sends the message the owner types, to a server we run on Cloudflare — what is sent and what is kept is described in sections 7, 9 and 10. From 11 January 2027 the app's part on the site and its dashboard can also send this server an anonymous signal when they fail: the app's name, its version and the kind of error (section 7). Nothing else is sent to it from visitors' browsers — no site or page address, nothing about the visitor, no cookie.
 
 ## 6. How long data is kept, and how to delete it
 
