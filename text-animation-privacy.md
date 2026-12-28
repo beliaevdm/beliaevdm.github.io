@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Text Animation Scrolling Text"
 app: "Text Animation Scrolling Text"
-updated: 27 December 2026
+updated: 28 December 2026
 changes:
+  - "28 December 2026 — section 3 says that the site owner's dashboard looks at the site's own published pages to see whether the owner's text is on them. Nothing of it is kept, and visitors' information is not affected."
   - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "18 December 2026 — announced 15 days ahead: from 2 January 2027 the site owner's dashboard and the settings panel in the editor send anonymous counts (which Premium or review prompt was shown or clicked — no site, owner or visitor data) to our own server, and the dashboard gets a help form that sends us the email address and message the owner types (sections 4 and 5 here; sections 7, 9 and 10, shared by all our apps). Visitors' information is not affected."
   - "9 December 2026 — first version."
@@ -14,7 +15,9 @@ changes:
 to them, and the effect, motion and design settings (font, sizes, colours, alignment). They are stored inside the
 element on the site page, as the element's own settings, not in a database of ours. The app's Wix collections hold
 only the site's plan answer and one marker of when the owner first changed an element (used to time a short review
-request in the dashboard).
+request in the dashboard). While the owner has the dashboard open, the app's server also reads a few of the site's own published
+pages, the way any visitor sees them, only to see whether an element with the owner's words is on them; nothing of these
+pages is kept.
 
 **Visitors:** the app collects **no personal data from visitors**. The text is drawn in the visitor's browser from the
 element's settings. Only when the element uses a paid look does the browser ask the app's server once which plan the
@@ -25,7 +28,8 @@ a strip, clicking a link) is sent anywhere by the app.
 
 The app **does not set any cookies**. In the visitor's browser it uses `localStorage` to keep the site's plan answer
 for 12 hours, so a repeat view shows the same look at once; it holds no information about the visitor. In the site
-owner's dashboard, `localStorage` remembers whether a short review request was already shown. From 2 January 2027 the
+owner's dashboard, `localStorage` remembers whether a short review request was already shown and on which page of the site
+the owner's text was last seen. From 2 January 2027 the
 dashboard and the editor's settings panel also keep in `localStorage` which anonymous counts were already sent today
 (event names and a date; section 7).
 
