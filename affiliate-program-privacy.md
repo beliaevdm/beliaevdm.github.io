@@ -2,8 +2,9 @@
 layout: privacy
 title: "Privacy Policy — Affiliate Program & Partners"
 app: "Affiliate Program & Partners"
-updated: 27 December 2026
+updated: 28 December 2026
 changes:
+  - "28 December 2026 — a click on a partner's link no longer stores the page it was made on."
   - "27 December 2026 — announced 14 days ahead: from 11 January 2027 the app's part on the site and its dashboard can tell our own server that they failed (the app's name, its version and the kind of error — no site, owner or visitor data, no cookies)."
   - "22 December 2026 — first version."
 ---
@@ -17,8 +18,9 @@ and payouts. Stored in the site's Wix collections.
 later the payment details the partner types for their payouts (for example a PayPal address or a bank account). Stored in
 the site's Wix collections. The site owner sees them in the dashboard; other partners and visitors never do.
 
-**Visitors who open a partner's link:** the partner the link belongs to, the page, the time, and the visitor identifier
-Wix gives to every visitor of a site. No name, email address or network address is stored with a click. **A click is
+**Visitors who open a partner's link:** the partner the link belongs to, the time, and the visitor identifier Wix gives
+to every visitor of a site. No page address, name, email address or network address is stored with a click (clicks recorded
+before 28 December 2026 also hold the page, until they are deleted: section 6). **A click is
 recorded only when the visitor's cookie choice on the site allows advertising**; after a refusal nothing is recorded.
 
 **Buyers:** to decide which partner brought an order, the app reads the store's orders: order number and date, items'
